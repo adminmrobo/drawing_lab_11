@@ -33,8 +33,9 @@ T(2, 2, "all", "3/2", "다섯 명의 실루엣 시트", "코스튬을 입은 다
   "B — 원리 빼기: 모두 같은 망토",
   [("A에서 다섯 명을 검은 실루엣만으로 알아보나", "#s1"), ("B에서 헷갈리는 짝이 생겼나", "#s1"), ("A에서 다섯 명이 서로 다른 실루엣 방법을 썼나", "#s3")],
   "Character silhouette sheet: five solid black full-body silhouettes in a row on a white background — the Drawing Teacher with a giant paintbrush staff rising above her head, Haru (two hair buns) with an oversized round shield, Sia with a smooth floor-length cape and long straight hair, Moa (frilled headband, ribbon) with a big butterfly-wing ribbon sticking out on both sides of her back, the Professor (spiky hair) with a long flowing scarf and a big backpack. Pure flat black, no inner lines.",
-  "everyone wears the same plain knee-length cape and holds nothing; keep their hair shapes, the solid black silhouettes and the pure white background.",
-  "다섯 명의 코스튬 실루엣 시트 — 붓·방패·긴 망토·나비 리본·스카프로 서로 다른 덩어리", "같은 시트에서 모두 같은 무릎 길이 망토를 입혀 덩어리가 비슷해진 실루엣")
+  "Pure white background. Character silhouette sheet: five flat solid black full-body silhouettes standing in a row with white space between them, like cut-out paper shapes. All five wear the same plain knee-length cape and hold nothing, so only their hair shapes differ: a straight bob; long hair with two round buns on top; long straight hair to the waist; long wavy hair with a frilled headband and a small ribbon; short spiky hair. Only the silhouettes are black, everything else is white. No colors, no faces, no inner lines.",
+  "다섯 명의 코스튬 실루엣 시트 — 붓·방패·긴 망토·나비 리본·스카프로 서로 다른 덩어리", "모두 같은 무릎 길이 망토를 입혀 덩어리가 비슷해진 실루엣(새 대화에서 참고 그림 없이)", new=True,
+  tip="B를 A 그림에 이어 고쳐 그리게 하면 화면 전체가 검게 번지는 일이 두 번 있었습니다. B는 새 대화에서 참고 그림 없이 만드세요.")
 T(3, 1, "moa", "2/3", "회색으로 형태만", "회색 한 가지로 칠한 조형 그림(A)에 색과 극적인 그림자를 더합니다(B). 3부 1단계처럼 형태를 판단하기가 어떻게 달라지는지 봅니다.",
   "B — 원리 어기기: 색과 그림자를 한꺼번에",
   [("A가 색·그림자 없이 회색 한 가지인가", "#s1"), ("B에서 형태보다 색·빛에 눈이 먼저 가나", "#s1"), ("A·B 모두 왼쪽 리본과 프릴 머리띠가 남았나", None)],

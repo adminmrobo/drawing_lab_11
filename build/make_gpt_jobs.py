@@ -4,6 +4,7 @@
 import os, sys, json, zipfile
 sys.path.insert(0, os.path.dirname(__file__))
 from make_requests import PROMPTS, WHO_OF, REFS, ROOT
+from content_make import SPEC
 OUTD = os.path.join(ROOT, "docs", "gpt_jobs")
 SHEET = {k: "out:ref_cos_" + k for k in ["teacher", "haru", "sia", "moa", "doctor"]}
 def refs_for(key):
@@ -14,7 +15,11 @@ def refs_for(key):
         r.append("out:ref_cos_" + key[7:])            # v2 설정 시트는 v1 설정 시트를 바탕으로 다듬는다
     if key.startswith(("b9_", "m9_")) and key != "b9_lineup":
         r += ["out:ref_v2_" + c for c in chars if c in SHEET]
-    if key[0] == "m" and key.endswith("b"):
+    sp = SPEC.get(key[:-1] + "a", {}) if key[0] == "m" else {}
+    if key[0] == "m" and key.endswith("b") and sp.get("new"):
+        if sp.get("who") == "all":
+            return []                                # 실루엣 시트 B는 참고 그림 없이(검게 번지는 일 방지)
+    elif key[0] == "m" and key.endswith("b"):
         r.append("out:" + key[:-1] + "a")           # B는 A 결과를 바탕으로 한 가지만 바꾼다
     for c in chars:
         if key.startswith("ref_"):

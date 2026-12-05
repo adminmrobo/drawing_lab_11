@@ -136,7 +136,7 @@ for no, tasks in MAKE.items():
         add(t["key"], no, f"{no}부 직접 만들기 A", sp["alt_a"], A, "anime", [k] if k in MODELS else MODELS)
         B = sp["b"] if sp.get("new") else A + "\nSame image. Change only: " + sp["b"]
         if sp.get("new"):
-            B = f"{head(ar)}\n{fill(sp['b'], k)}\n{ANI}\nCharacter identity: {CH[k]}.\n{END}"
+            B = (f"{head(ar)}\n{fill(sp['b'], k)}\n{ANI}\nCharacter identity: {CH[k]}.\n{END}" if k in MODELS else f"{head(ar)}\n{sp['b']}\n{END}")
         add(t["b_key"], no, f"{no}부 직접 만들기 B", sp["alt_b"], B, "anime", [k] if k in MODELS else MODELS)
 
 # ---------- 실패 그림 (일부러 실패하게 요청)
