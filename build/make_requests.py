@@ -118,6 +118,10 @@ for P in (P1, P2, P3, P4, P5, P9):
             if not en.startswith("Illustration"):
                 en = head(ar) + "\n" + en
             p = f"{en}\n{ANI}\nCharacter identity: {CH[k]}.\n{END}"
+            if key.startswith(("b2_1_", "b2_4_")):
+                p += "\nFINAL CHECK: every figure is a flat SOLID BLACK silhouette (no colors, no faces, no inner lines); the background is pure WHITE, not black or gray."
+            if key.startswith("b3_3_"):
+                p += "\nFINAL CHECK: both figures are the same adult character at exactly the same height and scale, about seven heads tall; no small, short or childlike figure anywhere."
             add(key, P["no"], f"{P['no']}부 {i}단계", fill(alt_t, k), p, "anime", [k])
             keys.append(key)
         BODY[(P["no"], i)] = (ar, keys)
