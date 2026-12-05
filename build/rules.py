@@ -3,7 +3,7 @@
 같은 내용을 9부 페이지가 보여 준다. 규칙 카드(하루·시아·모아)는 runway.py. 12편(작화선생의 인체 교실) 9부 규칙서와 gpt-image-guide 스킬이 이 파일을 이어받는다."""
 import json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VERSION = "2.0"
+VERSION = "2.1"
 DATE = "2026-12-05"
 
 BASELINE = [
@@ -61,11 +61,26 @@ CHECK = [
  ("pose", "Does the pose show the personality?", "자세에서 성격이 보이나?"),
 ]
 
+def final_sets():
+    """심사 결과(img_notes.RUNWAY)로 모델마다 최종 세트를 정한다. 심사 전이면 2세트."""
+    import runway
+    from img_notes import RUNWAY
+    out = {}
+    for k in runway.MODELS3:
+        a, b = RUNWAY.get(f"rw1_{k}"), RUNWAY.get(f"rw2_{k}")
+        if a and b:
+            s1, s2 = runway.score(a["marks"]), runway.score(b["marks"])
+            out[k] = (runway.final(s1, s2), s1, s2)
+        else:
+            out[k] = (2, None, None)
+    return out
+
 def as_markdown():
     import runway
+    FS = final_sets()
     L = [f"# DRAWING RULES — 연구실 런웨이 규칙 카드 v{VERSION} ({DATE})", "",
          "> 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 9부 「런웨이」. 하루(형태)·시아(표현)·모아(마감)가 패션모델이 되어 AI에게 건네는 규칙입니다. 영어 문장은 AI에게, 괄호 속 한국어는 사람이 읽는 요약입니다.",
-         "> 1세트(규칙 그대로)와 2세트(보강판)로 실제 그림을 만들어 X1·X2·X3·작화 선생님이 심사하고, 모델마다 합계가 높은 세트를 최종으로 고릅니다(같으면 2세트). 아래 카드는 2세트(보강판) 문장입니다.",
+         "> 1세트(규칙 그대로)와 2세트(보강판)로 실제 그림을 만들어 X1·X2·X3·작화 선생님이 심사하고, 모델마다 합계가 높은 세트를 최종으로 고릅니다(같으면 2세트). 아래 카드는 모델마다 심사에서 최종으로 뽑힌 세트의 문장입니다.",
          "> 원리 참고: さいとうなおき, Chapter 6 「オリジナルキャラの作り方」(p.221~237). 글·규칙: 안상선((주)M-Robo 대표). 캐릭터 이름·설정은 무단 사용 금지.", "",
          "## ① Baseline / 기준선"]
     L += [f"- {e}  \n  ({k})" for _, e, k in BASELINE]
@@ -73,8 +88,10 @@ def as_markdown():
     L += [f"- **{n}**: {e}  \n  ({k})" for n, e, k in FIXED.values()]
     for k in runway.MODELS3:
         role, src = runway.ROLE[k]
-        L += ["", f"## ③ {runway.NAME_EN[k]}'s card — {role} / {runway.NAME[k]}의 카드 ({src})"]
-        L += [f"{i+1}. {r[1]}  \n   ({r[2]} · 1세트 문장: \"{r[0]}\")" for i, r in enumerate(runway.CARD[k])]
+        st, s1, s2 = FS[k]
+        res = f"심사 1세트 {s1}점 · 2세트 {s2}점 → {st}세트 선정" if s1 is not None else "심사 전 — 2세트를 최종 후보로"
+        L += ["", f"## ③ {runway.NAME_EN[k]}'s card — {role} / {runway.NAME[k]}의 카드 ({src}) — {res}"]
+        L += [f"{i+1}. {r[st-1]}  \n   ({r[2]} · {'2세트(보강판)' if st == 1 else '1세트'} 문장: \"{r[2-st+0] if st == 2 else r[1]}\")" for i, r in enumerate(runway.CARD[k])]
     L += ["", "## ④ Avoid these failures / 피할 실패"]
     L += [f"- {e}  ({k})" for _, e, k in FAILS]
     L += ["", "## ⑤ Before finishing / 끝내기 전 점검", "Check each line; if any answer is 'no', redraw only that part and check again."]
@@ -86,7 +103,7 @@ def as_json():
     return dict(name="ahnboat-lab-runway-drawing-rules", version=VERSION, date=DATE, source="구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 9부 런웨이",
                 baseline=[dict(id=i, rule=e, ko=k) for i, e, k in BASELINE],
                 characters={c: dict(name=n, marks=e, ko=k) for c, (n, e, k) in FIXED.items()},
-                cards={k: dict(model=runway.NAME_EN[k], role=runway.ROLE[k][0], lines=[dict(set1=r[0], set2=r[1], ko=r[2], fixed=r[3], learn=r[4]) for r in runway.CARD[k]],
+                cards={k: dict(model=runway.NAME_EN[k], role=runway.ROLE[k][0], final_set=final_sets()[k][0], lines=[dict(set1=r[0], set2=r[1], ko=r[2], fixed=r[3], learn=r[4]) for r in runway.CARD[k]],
                                identity=runway.IDENTITY[k][1]) for k in runway.MODELS3},
                 card_baseline=runway.BASE[1],
                 avoid=[dict(id=i, failure=e, ko=k) for i, e, k in FAILS],

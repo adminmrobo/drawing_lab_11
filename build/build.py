@@ -28,7 +28,7 @@ SERIES = "구조 먼저 그리기 연구실 11 · 캐릭터 디자인편"
 BOOK = "さいとうなおき, Chapter 6 「オリジナルキャラの作り方」(p.221~237)"
 E = html.escape
 PARTS = [P1, P2, P3, P4, P5, P6, PN, PR]
-from img_notes import ACTUAL, RESULT, RUNWAY
+from img_notes import ACTUAL, RESULT, RUNWAY, RUNWAY_LESSON
 ALT = dict(ACTUAL)
 MODELS = model.MODELS
 
@@ -398,7 +398,9 @@ def runway_block(kind):
             for st in (1, 2):
                 r = RUNWAY.get(f"rw{st}_{k}")
                 if r and r.get("notes"):
-                    notes += f"<h5>{E(runway.NAME[k])} · {st}세트</h5>" + talk([(j, "e13" if j != "teacher" else "e01", f"{lab} · {r['notes'][j]}") for j, lab, _ in runway.JUDGES if j in r["notes"]])
+                    notes += f"<h5>{E(runway.NAME[k])} · {st}세트</h5>" + talk([(j, "e13" if j != "teacher" else "e01", r['notes'][j]) for j, lab, _ in runway.JUDGES if j in r["notes"]])
+        if RUNWAY_LESSON:
+            notes += "<h5>박사의 해석 — 심사에서 배운 것</h5><ul>" + "".join(f"<li>{E(x)}</li>" for x in RUNWAY_LESSON) + "</ul>"
         out += notes + "<p class=\"hint\">심사위원: " + " · ".join(f"{lab}({E(d)})" for _, lab, d in runway.JUDGES) + "</p></div>"
         return out
     if kind == "final":
