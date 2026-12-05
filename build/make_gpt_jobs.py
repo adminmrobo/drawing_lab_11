@@ -13,7 +13,7 @@ def refs_for(key):
     r = []
     if key.startswith("ref_v2_"):
         r.append("out:ref_cos_" + key[7:])            # v2 설정 시트는 v1 설정 시트를 바탕으로 다듬는다
-    if key.startswith(("b9_", "m9_")) and key != "b9_lineup":
+    if key.startswith(("b8_", "m8_")) and key != "b8_lineup":
         r += ["out:ref_v2_" + c for c in chars if c in SHEET]
     sp = SPEC.get(key[:-1] + "a", {}) if key[0] == "m" else {}
     if key[0] == "m" and key.endswith("b") and sp.get("new"):
@@ -25,7 +25,7 @@ def refs_for(key):
         if key.startswith("ref_"):
             r += ["refs/" + x for x in REFS.get(c, [])]
             continue
-        if c in SHEET and not key.startswith(("cover", "r_")):   # 규칙 시험대는 A·B 모두 코스튬 시트 없이(공정한 비교)
+        if c in SHEET and not key.startswith("cover"):   # 런웨이 1·2세트는 같은 참고 그림(인물·코스튬 시트)을 쓴다
             r.append(SHEET[c])
         lst = REFS.get(c, [])
         r += ["refs/" + x for x in (lst[:1] if len(chars) > 2 else lst)]
@@ -51,7 +51,7 @@ readme = f"""구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 
 3) 목록 확인(비용 0):        python gpt_images.py --dry-run
 4) 2장만 시험:               python gpt_images.py --limit 2
 5) 전체:                     python gpt_images.py
-   - 축제 코스튬 설정 시트(ref_cos_*) 5장, 9부 v2 설정 시트(ref_v2_*) 5장과 각 A 그림이 먼저 만들어지고, 뒤 그림은 그 결과를 참고 그림으로 씁니다.\n   - 그림 수가 많으니({len(jobs)}장) --limit으로 나눠 돌려도 됩니다. 다시 실행하면 이미 만든 그림은 건너뜁니다.
+   - 축제 코스튬 설정 시트(ref_cos_*) 5장, 8부 v2 설정 시트(ref_v2_*) 5장과 각 A 그림이 먼저 만들어지고, 뒤 그림은 그 결과를 참고 그림으로 씁니다.\n   - 그림 수가 많으니({len(jobs)}장) --limit으로 나눠 돌려도 됩니다. 다시 실행하면 이미 만든 그림은 건너뜁니다.
    - 중간에 멈춰도 다시 실행하면 이미 만든 그림은 건너뜁니다.
    - 화질: --quality low / medium(기본) / high,  모델: --model gpt-image-2.5-sunburst(기본, 참고 그림 편집에 강함). 없으면 gpt-image-2.5-flare → gpt-image-2 순서로 자동으로 바꿉니다
 6) 끝나면 out 폴더와 log.csv를 zip으로 묶어 보내 주세요. 웹용 WebP 변환·16:9 자르기·페이지 반영은 이쪽에서 합니다.

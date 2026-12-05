@@ -1,8 +1,8 @@
 {
-  "name": "ahnboat-lab-drawing-rules",
-  "version": "1.1",
+  "name": "ahnboat-lab-runway-drawing-rules",
+  "version": "2.0",
   "date": "2026-12-05",
-  "source": "구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 8부",
+  "source": "구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 9부 런웨이",
   "baseline": [
     {
       "id": "adult",
@@ -62,90 +62,93 @@
       "ko": "흰 줄 있는 짙은 머리, 굵은 눈썹, 기본 둥근 안경"
     }
   },
-  "order": [
-    {
-      "id": "brief",
-      "rule": "Write the five-line brief first: one-line look, personality, body type, outfit, ONE signature color.",
-      "ko": "주문서 다섯 줄을 먼저 채운다"
+  "cards": {
+    "haru": {
+      "model": "Haru",
+      "role": "형태",
+      "lines": [
+        {
+          "set1": "Decide the silhouette first; one feature should stand out.",
+          "set2": "Exactly ONE dominant feature sticks out of the silhouette — her big round sky-blue shield on her right side; every other accessory stays small and inside the body outline.",
+          "ko": "튀는 곳은 하나",
+          "fixed": "'하나가 눈에 띄게'를 '방패 하나만 튀고 나머지는 몸 윤곽 안'으로",
+          "learn": "02_silhouette.html#s2"
+        },
+        {
+          "set1": "She should be recognizable as a silhouette.",
+          "set2": "Filled solid black, the outline alone must still show who she is: the two round buns on top of the head and the round shield.",
+          "ko": "검게 칠해도 알아보게",
+          "fixed": "'알아보게'를 '검게 칠해도 번 두 개와 방패가 보이게'로",
+          "learn": "02_silhouette.html#s1"
+        },
+        {
+          "set1": "Keep ornaments few and near the main feature.",
+          "set2": "Use about 5–9 small ornaments in total, all gathered within one hand's width of the shield; the tunic, sleeves and boots stay plain.",
+          "ko": "장식은 주인공 곁에 알맞게",
+          "fixed": "'적게'를 '5~9개, 방패에서 손 한 뼘 안'으로",
+          "learn": "03_shape.html#s4"
+        }
+      ],
+      "identity": "Identity — keep exactly: adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes."
     },
-    {
-      "id": "silhouette",
-      "rule": "Decide the silhouette before details: the character must be recognizable as a solid black shape.",
-      "ko": "세부보다 실루엣을 먼저 정한다"
+    "sia": {
+      "model": "Sia",
+      "role": "표현",
+      "lines": [
+        {
+          "set1": "Use three colors in a 70/25/5 balance.",
+          "set2": "Exactly three color roles: black base about 70% of the figure (cape, dress, hair), silver secondary about 25% (lining and tiny stars), violet accent about 5% (only the eyes and one small gem at the collar).",
+          "ko": "색은 세 가지, 70·25·5",
+          "fixed": "'70·25·5'에 어느 색이 어디인지를 붙임",
+          "learn": "04_color.html#s1"
+        },
+        {
+          "set1": "Base and secondary colors should differ in brightness.",
+          "set2": "Converted to grayscale, the black base and the silver secondary must stay clearly different: dark areas near black, silver areas clearly light gray.",
+          "ko": "흑백에서도 갈리게",
+          "fixed": "'밝기가 달라야'를 '흑백으로 바꿔도 검정과 밝은 회색으로 갈리게'로",
+          "learn": "04_color.html#s3"
+        },
+        {
+          "set1": "Show her personality with a pose.",
+          "set2": "Her torso faces the viewer, turned no more than 20 degrees, so the whole costume stays readable; only her arms and hands show her personality — arms crossed while holding the cape closed.",
+          "ko": "몸은 정면, 팔·손으로 성격",
+          "fixed": "'자세로'를 '몸통 20° 안쪽, 팔짱으로 망토를 여밈'으로",
+          "learn": "05_turn_pose.html#s4"
+        }
+      ],
+      "identity": "Identity — keep exactly: adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings."
     },
-    {
-      "id": "shape",
-      "rule": "Decide shapes in flat gray before colors and shading.",
-      "ko": "형태는 회색 한 가지로 정한다"
-    },
-    {
-      "id": "color",
-      "rule": "Then colors: three roles only.",
-      "ko": "색은 그다음, 세 가지 역할로"
-    },
-    {
-      "id": "turn",
-      "rule": "Then the back view.",
-      "ko": "그다음 뒷모습"
-    },
-    {
-      "id": "pose",
-      "rule": "Finally a pose that shows the personality.",
-      "ko": "마지막으로 성격이 보이는 자세"
+    "moa": {
+      "model": "Moa",
+      "role": "마감",
+      "lines": [
+        {
+          "set1": "Keep her identity marks.",
+          "set2": "Her identity marks stay unchanged and clearly visible in every view: ONE white frilled headband and ONE small white ribbon over her LEFT ear (viewer's right in the front view).",
+          "ko": "외형 고정값은 그대로",
+          "fixed": "'고정값을 지켜'를 '프릴 머리띠 하나, 왼쪽 귀 위 리본 하나'로",
+          "learn": "08_next_version.html#s1"
+        },
+        {
+          "set1": "Design the back as well.",
+          "set2": "Draw the back view next to the front at the same scale; the knot of the butterfly-wing ribbon and the back of the frilled headband must be visible and consistent with the front.",
+          "ko": "뒷모습까지",
+          "fixed": "'뒤도'를 '같은 크기의 뒷모습, 나비 리본 매듭과 머리띠 뒤쪽'으로",
+          "learn": "05_turn_pose.html#s1"
+        },
+        {
+          "set1": "Add small details that match her.",
+          "set2": "Add 2–4 small details that echo her identity marks — small white ribbons on the cuffs and on the watering-can handle; no generic gold buttons or lace.",
+          "ko": "디테일은 고정값의 메아리로",
+          "fixed": "'어울리는 디테일'을 '흰 리본 2~4개, 공통 금단추·레이스 금지'로",
+          "learn": "08_next_version.html#s2"
+        }
+      ],
+      "identity": "Identity — keep exactly: adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes."
     }
-  ],
-  "step_rules": [
-    {
-      "step": "silhouette",
-      "rule": "ONE dominant feature sticks out of the silhouette; every other accessory stays small and close to the body.",
-      "ko": "튀는 곳은 하나, 나머지는 작게 몸 가까이"
-    },
-    {
-      "step": "silhouette",
-      "rule": "Each character in a group uses a different silhouette method (one protrusion / one oversized part / outer spikes / smooth and plain / one flowing part).",
-      "ko": "여러 인물은 서로 다른 실루엣 방법을 쓴다"
-    },
-    {
-      "step": "shape",
-      "rule": "Ornaments: a moderate amount (about 5–9 on a small design), gathered near the main feature; the rest stays plain.",
-      "ko": "장식은 알맞은 양을 주인공 특징 곁에 모은다"
-    },
-    {
-      "step": "shape",
-      "rule": "Show personality through habitual actions and how things are worn, not through literal symbols.",
-      "ko": "성격은 낱말이 아니라 행동이 보이는 형태로"
-    },
-    {
-      "step": "color",
-      "rule": "Three color roles: base about 70%, secondary about 25%, accent about 5% (eyes or one small point). The signature color is the secondary color.",
-      "ko": "바탕 70 · 보조 25 · 강조 5, 대표색은 보조색"
-    },
-    {
-      "step": "color",
-      "rule": "Base and secondary colors must differ clearly in brightness so the design still reads in grayscale.",
-      "ko": "바탕과 보조는 흑백에서도 갈리게 밝기 차이를 둔다"
-    },
-    {
-      "step": "turn",
-      "rule": "Design the back too: hidden parts (back of the hair, cape back, straps, knots) must be consistent with the front.",
-      "ko": "뒷모습과 숨은 곳까지 앞모습과 맞게"
-    },
-    {
-      "step": "pose",
-      "rule": "Design sheets: body turned no more than about 20°, so the front design stays readable. Illustrations: a pose doing what the character is good at, or emphasizing what they cannot do.",
-      "ko": "디자인 그림은 20° 안쪽, 일러스트는 잘하는(못하는) 것을 하는 자세"
-    },
-    {
-      "step": "identity",
-      "rule": "Never remove or alter the identity marks listed above, even when the costume changes.",
-      "ko": "의상이 바뀌어도 외형 고정값은 지우거나 바꾸지 않는다"
-    },
-    {
-      "step": "version",
-      "rule": "Next version of a finished design: keep the identity marks, the dominant silhouette feature, the three color roles and the signature prop; refine only the lineart, small details (some echoing the identity marks), legwear and the arm-and-hand pose, with the torso still facing front on design sheets.",
-      "ko": "다음 버전은 고정값·실루엣 주인공·3색·대표 소품을 지키고 선·디테일·다리 차림·팔과 손만 다듬는다"
-    }
-  ],
+  },
+  "card_baseline": "Baseline — an adult woman in her twenties, about seven heads tall with adult proportions; the outfit exactly as described with nothing revealing; no text, letters, numbers or logos anywhere in the image.",
   "avoid": [
     {
       "id": "no_brief",

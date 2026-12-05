@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""9부 내용 (다음 버전 — Then → Now). 숫자는 설명용 예시값. 이 부는 판정하지 않는다(판정표는 1~5부 스무 단계)."""
+"""8부 내용 (다음 버전 — Then → Now). 숫자는 설명용 예시값. 이 부는 판정하지 않는다(판정표는 1~5부 스무 단계)."""
 from ui import R, S, CB
 from content_a import WHO5, WHOSEL
 
-P9 = dict(
- no=9, file="09_next_version.html", og="og_09.jpg", cover_key="cover_09",
- title="다음 버전 — Then → Now, 같은 캐릭터를 다듬는다", kicker="9부 · 마지막 부",
+PN = dict(
+ no=8, file="08_next_version.html", og="og_08.jpg", cover_key="cover_08",
+ title="다음 버전 — Then → Now, 같은 캐릭터를 다듬는다", kicker="8부 · 다음 버전",
  desc="완성한 축제 코스튬 다섯 벌을 '다음 버전'으로 다듬습니다. 지킬 것(외형 고정값·실루엣 주인공 특징·3색 역할·대표 소품)과 바꿀 것(선·작은 디테일·다리 차림·팔과 손의 자세)을 나누고, 고정값을 되풀이하는 디테일, 몸은 정면에 둔 채 팔·손으로 성격을 보이는 자세, v1과 v2를 나란히 놓고 고친 곳을 적는 법을 다섯 명 모두로 실험합니다.",
  lead="축제가 끝나고 내년 축제 포스터를 준비합니다. 다섯 벌의 코스튬은 그대로 두고 '다음 버전'으로 다듬기로 했습니다. 작화 선생님은 '알아보게 하는 것은 건드리지 말자'고 하고, 주판봇은 '지킬 것에 무게를 매겨 계산하자'고 합니다. 판정은 하지 않고, 두 사람이 함께 다듬습니다.",
  three=("같은 캐릭터를 다음 버전으로 다듬을 때 지킬 것과 바꿀 것, 고정값을 되풀이하는 디테일, 몸은 정면에 둔 채 팔·손으로 성격을 보이는 자세, 판(버전) 사이에 고친 곳을 기록하는 법을 배웁니다.",
@@ -124,7 +124,7 @@ P9 = dict(
        panel=dict(key="p9_diff", note="인물마다 바꾼 곳을 체크해 보세요 · 고친 곳 기록", ctrl=WHOSEL + "".join(CB("c_" + k, n + " 바꿈", True) for k, n in [("line", "선 정리"), ("detail", "작은 디테일"), ("legs", "다리 차림"), ("pose", "팔·손 자세")]) + CB("bad", "실루엣 주인공 특징까지 바꿈(잘못)")),
        solve=["다섯 명 모두 바꿀 것 네 가지를 다듬고 지킬 것 네 가지를 지키면, 바꾼 곳 4 · 지킨 점수 1.0으로 같은 크기만큼 다듬어진 다음 버전이 됩니다.",
               "한 사람만 실루엣 주인공 특징까지 바꾸면 그 사람만 0.7로 떨어져 두 줄 비교에서 바로 눈에 띕니다.",
-              "작업에서는 v2 설정 시트 옆에 판 번호·날짜·바꾼 곳 목록을 붙이고, 8부 규칙서의 ② 캐릭터 고정값과 함께 보관합니다."],
+              "작업에서는 v2 설정 시트 옆에 판 번호·날짜·바꾼 곳 목록을 붙이고, 9부 규칙 카드의 외형 고정값 줄과 함께 보관합니다."],
        img=("3/2", "{n}의 {c} — v1(작게, 왼쪽 위)과 v2(크게)를 나란히 놓고, 바꾼 곳 네 군데(선·디테일·다리 차림·팔과 손)를 가는 화살표로 짚은 비교 그림",
             "Illustration, wide 3:2. Comparison sheet: the first-version design (v1) of {WHO} small at the upper left, and the refined next version (v2) large in the center. BOTH figures wear the same festival costume ({COS}); do not draw any everyday outfit or lab coat. Four thin plain arrows (no text, no numbers) point from v1 to the four refined areas of v2: cleaner lines, small echo details, refined legwear ({LEGS}), and the personal arm-and-hand pose. Clean white background."),
        ai=("다섯 명의 v2를 AI로 하나씩 만들었더니 하루만 화풍이 달라졌습니다. 어떻게 맞출까요?",
@@ -137,9 +137,8 @@ P9 = dict(
           ("메아리 디테일", "새 디테일 8개 가운데 2~4개를 고정값에서(시아는 하나)", "디테일마다 어느 고정값에서 왔는지 적는다"),
           ("팔·손 자세", "차렷 3/10 → 팔·손 7/10(앞면 0.985) → 몸 전체 8/10(0.707)", "설정 시트는 몸은 정면, 팔과 손으로 성격"),
           ("v1·v2 기록", "두 줄로 세워 비교, 바꾼 곳 네 가지와 지킨 점수", "판 번호·날짜·바꾼 곳 목록을 설정 시트에 붙인다")],
- outro=[("doctor", "e08", "11편을 마칩니다. 주문서 한 장에서 시작해 규칙서와 다음 버전까지 왔네요."),
-        ("teacher", "e01", "아는 것과 이해하는 것은 달라요. v2를 그려 봤으니 이제 v3는 여러분 손으로 다듬어 보세요."),
-        ("jupanbot", "e16", "다음 12편에서는 이 다섯 명의 몸 비율을 제대로 재 볼게요!"),
-        ("fruitfly", "e09", "판정 결과는 목차에 있어. 선생님 7, 주판봇 7, 합작 6.")],
- prev=("08_drawing_rules.html", "← 8부 AI에게 건네는 드로잉 규칙"), next=("index.html", "목차로 →"),
+ outro=[("doctor", "e08", "다섯 벌의 다음 버전까지 완성했습니다. 이제 배운 것을 AI에게 건넬 차례입니다."),
+        ("haru", "e14", "그럼 저희가 모델이 될게요! 하루·시아·모아가 런웨이에서 규칙 카드를 건넬게요."),
+        ("teacher", "e01", "카드는 세 줄씩. 형태는 하루, 표현은 시아, 마감은 모아예요.")],
+ prev=("practice/index.html", "← 7부 실전 연습장"), next=("09_drawing_rules.html", "9부 런웨이 — AI에게 건네는 드로잉 규칙 →"),
 )

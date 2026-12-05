@@ -84,13 +84,13 @@ T(6, 2, "doctor", "2/3", "한 가지만 고치기", "일곱 가지 색으로 칠
   "Full-body design of {WHO} as an explorer using seven colors with similar areas: khaki jacket, red scarf, blue trousers, green backpack, yellow map, purple hat, orange boots. Clean white background.",
   "recolor with three roles only: dark khaki base about 70%, ochre secondary about 25% (backpack and scarf), a small red accent about 5%; keep every shape the same.",
   "박사 — 일곱 가지 색으로 얼룩덜룩한 탐험가(실패 ⑥)", "같은 그림의 색만 세 역할(짙은 카키·황토·빨강)로 고친 그림")
-T(9, 1, "haru", "3/2", "지킬 것을 하나 바꾸면", "v1과 같은 코스튬을 다듬은 하루의 v2(A)에서, 실루엣 주인공인 큰 방패만 긴 검으로 바꿉니다(B). 지킨 점수 1.0 → 0.6이 그림으로 어떻게 보이는지 봅니다.",
+T(8, 1, "haru", "3/2", "지킬 것을 하나 바꾸면", "v1과 같은 코스튬을 다듬은 하루의 v2(A)에서, 실루엣 주인공인 큰 방패만 긴 검으로 바꿉니다(B). 지킨 점수 1.0 → 0.6이 그림으로 어떻게 보이는지 봅니다.",
   "B — 원리 어기기: 실루엣 주인공 특징 바꾸기",
   [("A가 v1과 같은 캐릭터로 보이나(번·방패·3색)", "#s1"), ("B가 '다른 기사'처럼 보이나", "#s1"), ("B에서도 번 두 개와 남색 줄은 남았나", None)],
   "Left: the first-version design (v1) of {WHO} in the festival costume ({COS}), plain standing pose. Right: the refined next version (v2) of exactly the same costume: cleaner lineart, small echo details ({ECHO}), refined legwear ({LEGS}), and a personal arm-and-hand pose ({POSE2}), torso facing front. Clean white background.",
   "in the v2 figure only, replace the big round shield with a long thin sword held at her side; keep everything else the same.",
   "하루 — v1(왼쪽)과 같은 코스튬을 다듬은 v2(오른쪽)", "같은 그림에서 v2의 큰 방패만 긴 검으로 바꾼 그림")
-T(9, 2, "moa", "2/3", "메아리 디테일과 공통 디테일", "소매·물뿌리개에 작은 흰 리본을 되풀이한 모아의 v2(A)에서, 메아리 디테일을 모두 다섯 명 공통의 금색 단추와 레이스로 바꿉니다(B).",
+T(8, 2, "moa", "2/3", "메아리 디테일과 공통 디테일", "소매·물뿌리개에 작은 흰 리본을 되풀이한 모아의 v2(A)에서, 메아리 디테일을 모두 다섯 명 공통의 금색 단추와 레이스로 바꿉니다(B).",
   "B — 원리 빼기: 고정값과 상관없는 공통 디테일",
   [("A의 소매·물뿌리개 리본이 머리의 왼쪽 리본과 이어져 보이나", "#s2"), ("B의 디테일이 모아와 따로 노나", "#s2"), ("A·B 모두 나비 리본 실루엣이 그대로인가", "../02_silhouette.html#s3")],
   "Next-version (v2) design of {WHO} in the festival costume ({COS}): full body, torso facing front, {POSE2}; new small details that echo her identity marks: {ECHO}; legwear: {LEGS}. Clean white background.",

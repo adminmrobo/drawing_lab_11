@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
-"""8부 'AI에게 건네는 드로잉 규칙' 원본. python3 build/rules.py → rules/DRAWING_RULES.md, rules/drawing_rules.json
-같은 내용을 8부 페이지가 보여 준다. 12편(작화선생의 인체 교실) 9부 규칙서와 gpt-image-guide 스킬이 이 파일을 이어받는다."""
+"""9부 '런웨이 — AI에게 건네는 드로잉 규칙' 원본. python3 build/rules.py → rules/DRAWING_RULES.md, rules/drawing_rules.json
+같은 내용을 9부 페이지가 보여 준다. 규칙 카드(하루·시아·모아)는 runway.py. 12편(작화선생의 인체 교실) 9부 규칙서와 gpt-image-guide 스킬이 이 파일을 이어받는다."""
 import json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VERSION = "1.1"
+VERSION = "2.0"
 DATE = "2026-12-05"
 
 BASELINE = [
@@ -62,29 +62,33 @@ CHECK = [
 ]
 
 def as_markdown():
-    L = [f"# DRAWING RULES — 연구실 캐릭터 디자인 규칙서 v{VERSION} ({DATE})", "",
-         "> 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 8부. 그림 생성 AI에게 요청문과 함께 붙여 넣는 규칙서입니다. 영어 문장은 AI에게 주는 규칙, 한국어는 사람이 읽는 요약입니다.",
+    import runway
+    L = [f"# DRAWING RULES — 연구실 런웨이 규칙 카드 v{VERSION} ({DATE})", "",
+         "> 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 9부 「런웨이」. 하루(형태)·시아(표현)·모아(마감)가 패션모델이 되어 AI에게 건네는 규칙입니다. 영어 문장은 AI에게, 괄호 속 한국어는 사람이 읽는 요약입니다.",
+         "> 1세트(규칙 그대로)와 2세트(보강판)로 실제 그림을 만들어 X1·X2·X3·작화 선생님이 심사하고, 모델마다 합계가 높은 세트를 최종으로 고릅니다(같으면 2세트). 아래 카드는 2세트(보강판) 문장입니다.",
          "> 원리 참고: さいとうなおき, Chapter 6 「オリジナルキャラの作り方」(p.221~237). 글·규칙: 안상선((주)M-Robo 대표). 캐릭터 이름·설정은 무단 사용 금지.", "",
          "## ① Baseline / 기준선"]
     L += [f"- {e}  \n  ({k})" for _, e, k in BASELINE]
     L += ["", "## ② Character identity marks / 캐릭터 고정값"]
     L += [f"- **{n}**: {e}  \n  ({k})" for n, e, k in FIXED.values()]
-    L += ["", "## ③ Design order / 디자인 순서"]
-    L += [f"{i+1}. {e}  ({k})" for i, (_, e, k) in enumerate(ORDER)]
-    L += ["", "## ④ Rules per step / 단계별 규칙"]
-    L += [f"- [{s}] {e}  \n  ({k})" for s, e, k in STEP_RULES]
-    L += ["", "## ⑤ Avoid these failures / 금지·실패 패턴"]
+    for k in runway.MODELS3:
+        role, src = runway.ROLE[k]
+        L += ["", f"## ③ {runway.NAME_EN[k]}'s card — {role} / {runway.NAME[k]}의 카드 ({src})"]
+        L += [f"{i+1}. {r[1]}  \n   ({r[2]} · 1세트 문장: \"{r[0]}\")" for i, r in enumerate(runway.CARD[k])]
+    L += ["", "## ④ Avoid these failures / 피할 실패"]
     L += [f"- {e}  ({k})" for _, e, k in FAILS]
-    L += ["", "## ⑥ Self-check before answering / 점검 질문", "Before finalizing the image, check each question; if any answer is 'no', fix only that part and check again."]
+    L += ["", "## ⑤ Before finishing / 끝내기 전 점검", "Check each line; if any answer is 'no', redraw only that part and check again."]
     L += [f"- {e}  ({k})" for _, e, k in CHECK]
     return "\n".join(L) + "\n"
 
 def as_json():
-    return dict(name="ahnboat-lab-drawing-rules", version=VERSION, date=DATE, source="구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 8부",
+    import runway
+    return dict(name="ahnboat-lab-runway-drawing-rules", version=VERSION, date=DATE, source="구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 9부 런웨이",
                 baseline=[dict(id=i, rule=e, ko=k) for i, e, k in BASELINE],
                 characters={c: dict(name=n, marks=e, ko=k) for c, (n, e, k) in FIXED.items()},
-                order=[dict(id=i, rule=e, ko=k) for i, e, k in ORDER],
-                step_rules=[dict(step=s, rule=e, ko=k) for s, e, k in STEP_RULES],
+                cards={k: dict(model=runway.NAME_EN[k], role=runway.ROLE[k][0], lines=[dict(set1=r[0], set2=r[1], ko=r[2], fixed=r[3], learn=r[4]) for r in runway.CARD[k]],
+                               identity=runway.IDENTITY[k][1]) for k in runway.MODELS3},
+                card_baseline=runway.BASE[1],
                 avoid=[dict(id=i, failure=e, ko=k) for i, e, k in FAILS],
                 self_check=[dict(id=i, question=e, ko=k) for i, e, k in CHECK])
 

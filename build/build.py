@@ -5,8 +5,10 @@ python3 build/build.py 로 index.html, 01~06·08 페이지, practice/index.html,
 import json, os, html, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from content_a import P1, P2, P3
-from content_b import P4, P5, P6, P8, DIAG, FAILS
-from content_c import P9
+from content_b import P4, P5, P6, DIAG, FAILS
+from content_c import PN
+from content_d import PR
+import runway
 import model, rules
 from content_make import MAKE
 from make_requests import PROMPTS, CONV_OF, ATTACH_OF, BODY
@@ -25,8 +27,8 @@ CHARREPO = "https://github.com/adminmrobo/fruitfly-lab-expressions"
 SERIES = "구조 먼저 그리기 연구실 11 · 캐릭터 디자인편"
 BOOK = "さいとうなおき, Chapter 6 「オリジナルキャラの作り方」(p.221~237)"
 E = html.escape
-PARTS = [P1, P2, P3, P4, P5, P6, P8, P9]
-from img_notes import ACTUAL, RESULT
+PARTS = [P1, P2, P3, P4, P5, P6, PN, PR]
+from img_notes import ACTUAL, RESULT, RUNWAY
 ALT = dict(ACTUAL)
 MODELS = model.MODELS
 
@@ -61,7 +63,7 @@ ABBR = [("주문서", "캐릭터를 디자인하기 전에 적는 다섯 줄 —
         ("cos(코사인)", "몸을 튼 각도만큼 앞면 너비가 줄어드는 비율. 20° → 0.94, 60° → 0.5"),
         ("외형 고정값", "그 인물을 알아보게 하는, 어떤 옷에서도 바꾸지 않는 것. 하루의 번 두 개, 모아의 왼쪽 리본 등"),
         ("부분 수정(인페인팅)", "칠한 영역만 다시 그리고 나머지는 그대로 두는 AI 기능"),
-        ("드로잉 규칙서", "8부에서 만드는, AI 요청문 앞에 붙이는 규칙 모음. md·json 파일")]
+        ("런웨이 규칙 카드", "9부에서 하루(형태)·시아(표현)·모아(마감)가 AI에게 건네는 세 줄짜리 규칙. 1세트(그대로)·2세트(보강판)로 그려 심사한다. 규칙서는 md·json 파일")]
 
 KG = [
  ("method/six-steps", "Method", "디자인 여섯 단계", "Six-step character design process", "01_order.html", "#s1", "주문서→소체→실루엣→조형→색→2면도. 색부터 하면 +80분"),
@@ -88,17 +90,19 @@ KG = [
  ("application/failures", "Application", "디자인 실패 8종", "Eight design failures", "06_failure_lab.html", "#fails", "주문서 없음·같은 실루엣·튀는 곳 셋·장식 과다·고정값 사라짐·일곱 색·넓은 강조색·뒷모습 어긋남"),
  ("open/chibi-age", "OpenQuestion", "꼬마 체형과 나이", "Apparent age drift from chibi proportions", "06_failure_lab.html", "#drift", "꼬마 체형은 물건으로, 사람은 성인 나이와 두신으로"),
  ("application/practice", "Application", "실전 연습장", "Practice set", "practice/index.html", "#brief", "주문서 공방·실루엣 판독대·3색 저울·2면도 작업대"),
- ("application/rules", "Application", "AI에게 건네는 드로잉 규칙서", "Drawing rules for AI", "08_drawing_rules.html", "#s3", "기준선·고정값·순서·단계별 규칙·금지 패턴·점검 질문"),
- ("method/ab-test", "Method", "규칙 시험대", "A/B test of rules", "08_drawing_rules.html", "#s4", "다섯 명 × 규칙 없이·규칙 붙여"),
- ("method/keep-change", "Method", "지킬 것과 바꿀 것", "Keep vs. refine", "09_next_version.html", "#s1", "고정값 0.4 · 실루엣 0.3 · 3색 0.2 · 소품 0.1, 합 0.8 이상이면 같은 캐릭터"),
- ("concept/echo", "Concept", "메아리 디테일", "Echo details", "09_next_version.html", "#s2", "새 디테일 8개 가운데 2~4개를 고정값에서"),
- ("method/arm-pose", "Method", "몸은 정면, 팔·손으로 성격", "Arm-and-hand pose on design sheets", "09_next_version.html", "#s3", "성격 7/10, 앞면 cos 10° = 0.985"),
- ("method/version-log", "Method", "v1·v2 두 줄 비교와 기록", "Version comparison and change log", "09_next_version.html", "#s4", "바꾼 곳 네 가지와 지킨 점수를 판 번호와 함께"),
- ("analogy/logo", "Analogy", "로고 리뉴얼", "Logo refresh", "09_next_version.html", "#s1", "대표 색과 모양은 남기고 선만 다듬는다"),
+ ("application/rules", "Application", "런웨이 — AI에게 건네는 규칙 카드", "Runway rule cards for AI", "09_drawing_rules.html", "#s1", "기준선·고정값·순서·단계별 규칙·금지 패턴·점검 질문"),
+ ("method/ab-test", "Method", "1세트·2세트 심사", "Two-set rule test with judging", "09_drawing_rules.html", "#s3", "다섯 줄 × ○2 △1 ×0, 합계가 높은 세트(같으면 2세트)"),
+ ("method/sharpen", "Method", "흐릿한 줄을 숫자로", "Sharpening vague rules", "09_drawing_rules.html", "#s4", "형용사 → 숫자·보이는 결과·번호·끝내기 전 점검"),
+ ("method/keep-change", "Method", "지킬 것과 바꿀 것", "Keep vs. refine", "08_next_version.html", "#s1", "고정값 0.4 · 실루엣 0.3 · 3색 0.2 · 소품 0.1, 합 0.8 이상이면 같은 캐릭터"),
+ ("concept/echo", "Concept", "메아리 디테일", "Echo details", "08_next_version.html", "#s2", "새 디테일 8개 가운데 2~4개를 고정값에서"),
+ ("method/arm-pose", "Method", "몸은 정면, 팔·손으로 성격", "Arm-and-hand pose on design sheets", "08_next_version.html", "#s3", "성격 7/10, 앞면 cos 10° = 0.985"),
+ ("method/version-log", "Method", "v1·v2 두 줄 비교와 기록", "Version comparison and change log", "08_next_version.html", "#s4", "바꾼 곳 네 가지와 지킨 점수를 판 번호와 함께"),
+ ("analogy/logo", "Analogy", "로고 리뉴얼", "Logo refresh", "08_next_version.html", "#s1", "대표 색과 모양은 남기고 선만 다듬는다"),
  ("analogy/house", "Analogy", "집 짓기", "Building a house", "01_order.html", "#s1", "벽지부터 고르면 벽을 옮길 때 다시 바른다"),
  ("analogy/shadow-play", "Analogy", "그림자놀이", "Shadow play", "02_silhouette.html", "#s1", "바깥선만으로 알아본다"),
  ("analogy/outfit", "Analogy", "옷 코디", "Outfit coordination", "04_color.html", "#s1", "큰 옷 한 색, 중간 한 색, 포인트 한 색"),
- ("analogy/recipe", "Analogy", "요리 레시피", "Recipe", "08_drawing_rules.html", "#s1", "적어 두고 따라 해 본 뒤 맛을 비교한다"),
+ ("analogy/recipe", "Analogy", "조리법의 '적당히'", "Recipe", "09_drawing_rules.html", "#s4", "'소금 적당히'를 '1작은술'로"),
+ ("analogy/look-card", "Analogy", "런웨이의 룩 카드", "Runway look card", "09_drawing_rules.html", "#s1", "모델마다 한 장에 정리"),
 ]
 KG_EDGES = [("method/six-steps", "motivates", "method/brief"), ("method/brief", "motivates", "concept/head-ratio"), ("concept/head-ratio", "motivates", "method/gray-base"),
  ("method/gray-base", "motivates", "concept/silhouette"), ("concept/silhouette", "motivates", "concept/one-feature"), ("concept/one-feature", "motivates", "method/five-methods"), ("method/five-methods", "motivates", "method/many-drafts"),
@@ -108,7 +112,7 @@ KG_EDGES = [("method/six-steps", "motivates", "method/brief"), ("method/brief", 
  ("method/design-angle", "motivates", "method/diagnosis"), ("method/diagnosis", "usedIn", "application/failures"), ("concept/head-ratio", "explains", "open/chibi-age"),
  ("method/diagnosis", "usedIn", "application/rules"), ("application/rules", "usedIn", "method/ab-test"), ("concept/silhouette", "usedIn", "application/practice"), ("method/three-colors", "usedIn", "application/practice"),
  ("analogy/house", "explains", "method/six-steps"), ("analogy/shadow-play", "explains", "concept/silhouette"), ("analogy/outfit", "explains", "method/three-colors"), ("analogy/recipe", "explains", "application/rules"),
- ("method/ab-test", "motivates", "method/keep-change"), ("method/keep-change", "motivates", "concept/echo"), ("concept/echo", "motivates", "method/arm-pose"), ("method/arm-pose", "motivates", "method/version-log"),
+ ("method/version-log", "motivates", "application/rules"), ("application/rules", "usedIn", "method/sharpen"), ("analogy/look-card", "explains", "application/rules"), ("method/keep-change", "motivates", "concept/echo"), ("concept/echo", "motivates", "method/arm-pose"), ("method/arm-pose", "motivates", "method/version-log"),
  ("method/design-angle", "explains", "method/arm-pose"), ("concept/scale-up", "explains", "concept/echo"), ("analogy/logo", "explains", "method/keep-change"),
  ("concept/density", "explains", "concept/scale-up"), ("method/value-contrast", "explains", "concept/silhouette")]
 REFS = [
@@ -120,7 +124,7 @@ REFS = [
  dict(id="prev_09", title="구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편", author="안상선", year=2026, note="헤어를 좌표로, 배역을 거리로. https://adminmrobo.github.io/drawing_lab_09/"),
  dict(id="prev_series", title="구조 먼저 보는 캐릭터 그리기 연구실", author="안상선", year=2026, note="첫 시리즈. 구조·빛·주름 기초. https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/"),
 ]
-FOOT_LINKS = [("index.html", "목차")] + [(P["file"], f"{P['no']}부") for P in PARTS if P["no"] <= 6] + [("practice/index.html", "7부 연습장"), ("08_drawing_rules.html", "8부 드로잉 규칙"), ("09_next_version.html", "9부 다음 버전")]
+FOOT_LINKS = [("index.html", "목차")] + [(P["file"], f"{P['no']}부") for P in PARTS if P["no"] <= 6] + [("practice/index.html", "7부 연습장"), ("08_next_version.html", "8부 다음 버전"), ("09_drawing_rules.html", "9부 런웨이")]
 NOTE_NUM = "단계 시간(5·10·20·30·20·25분)과 다시 하기 규칙, 주문서 줄의 갈래 수(8·6·4·10·12), 정할 부위 식(2 + 4 × 두신)과 한 곳 3분, 부위별 면적, 실루엣 특징 여섯 개와 기준 0.35, 기억 몫(1 ÷ k), 좋은 안의 확률 0.3, 평가단의 의견 일치(9·6·5/10), 항목 점수와 가중치, 성격 표, 장식 범위(5~9개), 3색 계획과 기준 10, 밝기 기준 0.2, 시아의 부위 면적, 뒤집기 몫 60%, 간격 기준 0.4, 자세별 읽힘, 각도 기준 0.94(약 20°), 지킬 것의 무게(0.4·0.3·0.2·0.1)와 기준 0.8, 메아리 디테일 범위(2~4개), 평가단 점수, 초파리의 판정"
 NOTE_CAST = "등장인물은 모두 성인입니다. 하루·시아·모아는 20대, 작화 선생님은 30대 후반 여성, 박사는 30대 성인 남성입니다. 꼬마 체형은 아크릴 스탠드·피규어 같은 물건으로만 그렸습니다. 성격과 형태의 짝은 그림에서 쓰는 약속일 뿐, 실제 사람의 성격을 외모로 판단할 수는 없습니다."
 
@@ -265,12 +269,10 @@ def step(P, i, s):
     duo = f'<div class="duo">{whybox}{mathbox(s["math"])}</div>{calm}' if s.get("math") else f'<div style="margin:16px 0">{whybox}</div>'
     solve = "".join(f"<p>{E(x)}</p>" for x in s["solve"])
     img = gallery(no, i, s)
-    if s.get("id") == "s3" and P["no"] == 8:
-        img = rules_block()
-    if s.get("rulestest"):
-        img = rulestest_block()
-    if P["no"] == 9 and s.get("id") == "s4":
-        img = '<div class="g5 wide"><h4>다섯 명의 Then → Now — 위 줄 v1, 아래 줄 v2</h4>' + art("b9_lineup", PROMPTS["b9_lineup"][3], "3/2", PROMPTS["b9_lineup"][3]) + "</div>" + img
+    if s.get("runway"):
+        img = runway_block(s["runway"])
+    if P["no"] == 8 and s.get("file", P["file"]) == "08_next_version.html" and s.get("id") == "s4":
+        img = '<div class="g5 wide"><h4>다섯 명의 Then → Now — 위 줄 v1, 아래 줄 v2</h4>' + art("b8_lineup", PROMPTS["b8_lineup"][3], "3/2", PROMPTS["b8_lineup"][3]) + "</div>" + img
     q = s["quiz"]
     return f"""<section class="room" id="{s['id']}"><div class="wrap">
 <div class="roomno">{no}부 · {i}단계</div>
@@ -355,27 +357,65 @@ def gallery(no, i, s):
     cls = "g5 wide" if ar == "3/2" else "g5"
     return f'<div class="{cls}"><h4>모델 다섯 명의 그림</h4><div class="g5grid">{figs}</div></div>'
 
-def rules_block():
-    md = rules.as_markdown()
-    en = "\n".join([e for _, e, _ in rules.BASELINE] + [f"{n}: {e}" for n, e, _ in rules.FIXED.values()] + [e for _, e, _ in rules.ORDER] + [e for _, e, _ in rules.STEP_RULES]
-                   + ["Avoid: " + "; ".join(e for _, e, _ in rules.FAILS)] + ["Before finishing, check: " + " ".join(e for _, e, _ in rules.CHECK)])
-    def sec(t, rows):
-        return f"<h4>{E(t)}</h4><div class='tbl'><table><thead><tr><th>AI에게 주는 규칙(영어)</th><th>사람이 읽는 요약</th></tr></thead><tbody>" + "".join(f"<tr><td>{E(a)}</td><td>{E(b)}</td></tr>" for a, b in rows) + "</tbody></table></div>"
-    body = sec("① 기준선", [(e, k) for _, e, k in rules.BASELINE]) + sec("② 캐릭터 고정값", [(f"{n}: {e}", k) for n, e, k in rules.FIXED.values()])
-    body += sec("③ 디자인 순서", [(e, k) for _, e, k in rules.ORDER]) + sec("④ 단계별 규칙", [(f"[{s}] {e}", k) for s, e, k in rules.STEP_RULES])
-    body += sec("⑤ 금지·실패 패턴", [(e, k) for _, e, k in rules.FAILS]) + sec("⑥ 점검 질문", [(e, k) for _, e, k in rules.CHECK])
-    return f"""<div class="box" id="rules-full"><h4>드로잉 규칙서 v{rules.VERSION} ({rules.DATE}) — 전문</h4>
-<p><a class="btn" href="rules/DRAWING_RULES.md" download>DRAWING_RULES.md 내려받기</a> <a class="btn" href="rules/drawing_rules.json" download>drawing_rules.json 내려받기</a></p>
-<details><summary>규칙서 여섯 부분을 표로 보기 (펼치기)</summary>{body}</details>
-<div class="promptbox"><b>AI 요청문 앞에 붙일 영어 규칙 (복사해서 쓰세요)</b><pre>{E(en)}</pre><button type="button" class="btn copy">복사하기</button></div></div>"""
-
-def rulestest_block():
-    out = '<div class="g5 wide"><h4>규칙 시험대 — 다섯 명 × 규칙 없이(A) · 규칙 붙여(B)</h4>'
-    for k in MODELS:
-        a, b = f"r_{k}_a", f"r_{k}_b"
-        res = RESULT.get(a, "실제 결과: 아직 그림을 받지 않았습니다. 그림이 들어오면 점검 질문 여섯 개로 A·B를 채점해 달라진 것과 달라지지 않은 것을 이 자리에 적습니다.")
-        out += f'<div class="failcard"><h3>{E(model.NAME[k])} — {E(model.COSTUME[k][0])}</h3><div class="pair"><div>{art(a, PROMPTS[a][3], "3/2", "A · 규칙 없이")}</div><div>{art(b, PROMPTS[b][3], "3/2", "B · 규칙 붙여")}</div></div>{resbox(res)}</div>'
-    return out + "</div>"
+def runway_block(kind):
+    """9부 런웨이 블록: cards(카드 표) · set1/set2(그림 + 실제 요청문) · judge(심사표) · final(최종 선정·프롬프트·내려받기)"""
+    M3 = runway.MODELS3
+    if kind == "cards":
+        rows = ""
+        for k in M3:
+            role, src = runway.ROLE[k]
+            for i, r in enumerate(runway.CARD[k]):
+                rows += f"<tr><td>{E(runway.NAME[k])} · {E(role)}</td><td>{i+1}</td><td>{E(r[2])}</td><td>{E(r[0])}</td><td>{E(r[1])}</td><td>{E(r[3])}</td><td><a href=\"{r[4]}\">배운 곳</a></td></tr>"
+        return f'<div class="box"><h4>규칙 카드 세 장 — 1세트 문장과 2세트 문장</h4><div class="tbl"><table><thead><tr><th>모델</th><th>줄</th><th>요약</th><th>1세트(그대로)</th><th>2세트(보강판)</th><th>2세트에서 고친 점</th><th></th></tr></thead><tbody>{rows}</tbody></table></div><p class="hint">모든 카드 끝에는 그 모델의 외형 고정값 한 줄(4줄)과 기준선 한 줄(5줄)이 붙습니다.</p></div>'
+    if kind in ("set1", "set2"):
+        st = 1 if kind == "set1" else 2
+        out = f'<div class="g5 wide"><h4>{st}세트 — {"규칙 카드를 그대로 건넨 그림" if st == 1 else "보강한 규칙 카드로 만든 그림"}</h4>'
+        for k in M3:
+            key = f"rw{st}_{k}"
+            ar = "3/2" if k == "moa" else "2/3"
+            note = RUNWAY.get(key, {}).get("actual")
+            cap = PROMPTS[key][3] + (f" — 실제 모습: {note}" if note else "")
+            att = ATTACH_OF[CONV_OF[key]]
+            out += f"""<div class="failcard"><h3>{E(runway.NAME[k])} — {E(runway.ROLE[k][0])} 카드 · {st}세트</h3><div class="pair"><div>{art(key, PROMPTS[key][3], ar, cap)}</div>
+<div class="promptbox"><b>이 그림을 만든 요청문 그대로</b><p class="hint">첨부: {E(att)}</p><pre>{E(PROMPTS[key][4])}</pre><button type="button" class="btn copy">복사하기</button></div></div></div>"""
+        return out + "</div>"
+    if kind == "judge":
+        out = '<div class="box" id="judgetable"><h4>심사표 — 다섯 줄 × ○2 △1 ×0</h4>'
+        if not any(f"rw{st}_{k}" in RUNWAY for st in (1, 2) for k in M3):
+            out += "<p>아직 그림을 받지 않았습니다. 그림이 들어오면 X1(닮음)·X2(원리)·X3(자연스러움)·작화 선생님(놓친 규칙)이 실제 그림을 보고 줄마다 ○△×와 한 줄 평을 적습니다. 미리 정한 점수는 쓰지 않습니다.</p>"
+        head = "".join(f"<th>{E(x)}</th>" for x in runway.LINES5)
+        rows = ""
+        for k in M3:
+            for st in (1, 2):
+                r = RUNWAY.get(f"rw{st}_{k}")
+                if r:
+                    rows += f"<tr><td>{E(runway.NAME[k])}</td><td>{st}세트</td>" + "".join(f"<td>{m}</td>" for m in r["marks"]) + f"<td><b>{runway.score(r['marks'])}</b>/10</td></tr>"
+                else:
+                    rows += f"<tr><td>{E(runway.NAME[k])}</td><td>{st}세트</td>" + "<td>·</td>" * 5 + "<td>심사 전</td></tr>"
+        out += f'<div class="tbl"><table><thead><tr><th>모델</th><th>세트</th>{head}<th>합계</th></tr></thead><tbody>{rows}</tbody></table></div>'
+        notes = ""
+        for k in M3:
+            for st in (1, 2):
+                r = RUNWAY.get(f"rw{st}_{k}")
+                if r and r.get("notes"):
+                    notes += f"<h5>{E(runway.NAME[k])} · {st}세트</h5>" + talk([(j, "e13" if j != "teacher" else "e01", f"{lab} · {r['notes'][j]}") for j, lab, _ in runway.JUDGES if j in r["notes"]])
+        out += notes + "<p class=\"hint\">심사위원: " + " · ".join(f"{lab}({E(d)})" for _, lab, d in runway.JUDGES) + "</p></div>"
+        return out
+    if kind == "final":
+        out = '<div class="box" id="final"><h4>최종 선정 — 모델마다 합계가 높은 세트(같으면 2세트)</h4>'
+        for k in M3:
+            a, b = RUNWAY.get(f"rw1_{k}"), RUNWAY.get(f"rw2_{k}")
+            if a and b:
+                s1, s2 = runway.score(a["marks"]), runway.score(b["marks"])
+                st = runway.final(s1, s2)
+                why = f"1세트 {s1}점 · 2세트 {s2}점 → {st}세트" + (" (2세트가 나아지지 않았다)" if st == 1 else "")
+            else:
+                st, why = 2, "심사 전 — 2세트를 최종 후보로 둔다"
+            key = f"rw{st}_{k}"
+            out += f"""<div class="failcard"><h3>{E(runway.NAME[k])}의 최종 프롬프트 — {E(why)}</h3><div class="promptbox"><b>복사해서 여러분의 캐릭터로 바꿔 써 보세요 (4줄 고정값과 1~3줄의 예시를 바꿉니다)</b><pre>{E(PROMPTS[key][4])}</pre><button type="button" class="btn copy">복사하기</button></div></div>"""
+        out += f'<p><a class="btn" href="rules/DRAWING_RULES.md" download>DRAWING_RULES.md 내려받기</a> <a class="btn" href="rules/drawing_rules.json" download>drawing_rules.json 내려받기</a> <span class="hint">규칙서 v{rules.VERSION}: 기준선 · 다섯 명의 고정값 · 카드 세 장(2세트 문장) · 피할 실패 · 끝내기 전 점검</span></p></div>'
+        return out
+    return ""
 
 def failcard(f):
     return f"""<div class="failcard" id="{f['key'].split('_')[0]}"><h3>{E(f['title'])}</h3>
@@ -421,8 +461,8 @@ FLOW = [
  (5, "2면도와 자세", "뒷모습·전신·움직이는 자세에서 디자인이 무너진다", "뒤집기와 숨은 곳·빈 곳 채우기·자세·각도"),
  (6, "실패 사례 실험실", "원리를 알아도 그림은 실패한다", "진단 순서·실패 8종·꼬마 체형과 나이"),
  (7, "실전 연습장", "배운 것을 한 화면에서 함께 다뤄 본다", "주문서 공방·실루엣 판독대·3색 저울·2면도 작업대"),
- (8, "AI에게 건네는 드로잉 규칙", "AI에게는 매번 처음부터 설명해야 한다", "규칙서 여섯 부분·전문과 파일·규칙 시험대"),
- (9, "다음 버전", "다음 버전을 만들다 보면 다른 캐릭터가 되거나, 아무것도 바뀌지 않는다", "지킬 것과 바꿀 것·메아리 디테일·팔과 손 자세·v1과 v2 기록"),
+ (8, "다음 버전", "다음 버전을 만들다 보면 다른 캐릭터가 되거나, 아무것도 바뀌지 않는다", "지킬 것과 바꿀 것·메아리 디테일·팔과 손 자세·v1과 v2 기록"),
+ (9, "런웨이 — AI에게 건네는 드로잉 규칙", "배운 것을 AI에게는 매번 말로 건네야 하고, 흐릿한 말은 통하지 않는다", "규칙 카드 세 장·1세트·심사·2세트·최종 프롬프트"),
 ]
 def flow_strip(cur=None, pre=""):
     files = {P["no"]: P["file"] for P in PARTS}
@@ -483,23 +523,23 @@ def build_index():
              ("doctor", "e08", "5부 · 모델 박사", "2면도와 자세", "뒤집고 숨은 곳 정하기, 키를 올리면 빈 곳, 캐릭터다운 자세, 디자인 그림의 각도."),
              ("fruitfly", "e09", "6부 · 의도적 실패 8종", "실패 사례 실험실", "다섯 부를 진단 순서로 — 처음 걸리는 곳 하나를 찾는다."),
              ("x1", "e16", "7부", "실전 연습장", "주문서 공방·실루엣 판독대·3색 저울·2면도 작업대."),
-             ("jupanbot", "e16", "8부", "AI에게 건네는 드로잉 규칙", "규칙서 여섯 부분, 전문과 md·json 내려받기, 다섯 명 규칙 시험대."),
-             ("haru", "e14", "9부 · 마지막 부", "다음 버전 — Then → Now", "지킬 것과 바꿀 것, 메아리 디테일, 팔과 손 자세, v1과 v2를 두 줄로 비교.")]
-    files = [P["file"] for P in PARTS[:6]] + ["practice/index.html", "08_drawing_rules.html", "09_next_version.html"]
+             ("moa", "e14", "8부", "다음 버전 — Then → Now", "지킬 것과 바꿀 것, 메아리 디테일, 팔과 손 자세, v1과 v2를 두 줄로 비교."),
+             ("haru", "e19", "9부 · 마지막 부", "런웨이 — AI에게 건네는 드로잉 규칙", "하루·시아·모아가 모델이 되어 규칙 카드를 건네고, 두 세트를 심사해 최종 프롬프트를 독자에게.")]
+    files = [P["file"] for P in PARTS[:6]] + ["practice/index.html", "08_next_version.html", "09_drawing_rules.html"]
     cardh = "".join(f'<a class="card" href="{files[i]}">{face(k, e)}<span class="n">{E(n)}</span><h3>{E(h)}</h3><p>{E(p)}</p></a>' for i, (k, e, n, h, p) in enumerate(cards))
     who = "".join(f'<option value="{k}"{" selected" if k == "haru" else ""}>{model.NAME[k]}</option>' for k in MODELS)
     costab = "".join(f"<tr><td>{E(model.NAME[k])}</td><td>{E(model.COSTUME[k][0])}</td><td>{E(model.COSTUME[k][1])}</td><td>{E(model.METHOD[model.COSTUME[k][2]])}</td><td>{E(model.COSTUME[k][3][0])}</td></tr>" for k in MODELS)
     s += f"""<header class="hero"><div class="wrap"><span class="kicker">연구실 특별편 · 그리기와 렌더링 · 열한 번째 편</span>
 <h1>구조 먼저 그리기 연구실 11<br>캐릭터 디자인편 — 주문서에서 2면도까지</h1>
-<p class="lead">연구실 가을 축제에서 다섯 명이 판타지 직업 코스튬을 입기로 했습니다. 디자인은 <b>작화 선생님</b>(눈과 손)과 <b>주판봇</b>(숫자와 표)이 각자의 방식으로 하고, 누구의 방식이 더 쓸모 있었는지는 <b>초파리</b>가 단계마다 실험 결과로 판정합니다. 이번에는 작화 선생님도 모델입니다. 8부에서는 배운 원리를 <b>AI에게 건네는 드로잉 규칙서</b>로 묶고, 마지막 9부에서는 완성한 다섯 벌을 <b>다음 버전(Then → Now)</b>으로 다듬습니다.</p>
+<p class="lead">연구실 가을 축제에서 다섯 명이 판타지 직업 코스튬을 입기로 했습니다. 디자인은 <b>작화 선생님</b>(눈과 손)과 <b>주판봇</b>(숫자와 표)이 각자의 방식으로 하고, 누구의 방식이 더 쓸모 있었는지는 <b>초파리</b>가 단계마다 실험 결과로 판정합니다. 이번에는 작화 선생님도 모델입니다. 8부에서는 완성한 다섯 벌을 <b>다음 버전(Then → Now)</b>으로 다듬고, 마지막 9부 <b>런웨이</b>에서는 하루·시아·모아가 패션모델이 되어 배운 원리를 규칙 카드로 AI에게 건넵니다. AI가 따라 그린 두 세트를 X1·X2·X3·작화 선생님이 심사하고, 박사·주판봇·초파리가 최종 프롬프트를 독자에게 건네며 닫습니다.</p>
 <p class="byline">글 · 안상선 ((주)M-Robo 대표) · <a href="{AUTHOR_URL}">저자 소개</a> · {DATE} · {VER}</p></div></header>
 <section><div class="wrap">{three("캐릭터 디자인의 여섯 단계 — 주문서, 소체, 실루엣, 조형 정리, 색, 2면도 — 와 캐릭터다운 자세, 그리고 그 원리를 AI에게 건네는 규칙서를 배웁니다.", "디자인을 감으로만 하면 그릴 때마다 캐릭터가 바뀌고, 남에게(그리고 AI에게) 설명하기 어렵습니다. 공식으로만 하면 그 캐릭터다운 맛이 빠집니다. 두 관점을 함께 쓰면 둘 다 풀립니다.", "새 캐릭터·새 의상 디자인, 굿즈용 꼬마 캐릭터, 설정 시트, 팀에 디자인 맡기기, AI 그림 요청문과 검수에 씁니다.", ABBR)}</div></section>
 <section id="howto"><div class="wrap"><h2>읽는 순서와 시간</h2><div class="box"><ul style="margin:0;padding-left:20px">
 <li><b>처음부터 차례로</b>(권장): 부마다 실험을 눌러 보며 25~35분, 전체 4시간 안팎입니다.</li>
 <li><b>단계마다 같은 짜임</b>: 왜 이렇게 하나 → <b>작화 선생님의 풀이</b>와 <b>주판봇의 풀이</b> → 실험 → <b>초파리의 판정</b>(선생님 승 · 주판봇 승 · 합작) → <b>모델 다섯 명의 그림</b>.</li>
 <li><b>앞 편과의 관계</b>: 두 관점과 판정 방식은 <a href="{FACE_SITE}">10 얼굴 기본편</a>과 같습니다. 이 편만 봐도 읽히도록 낱말을 다시 설명합니다. 8부의 규칙서는 <a href="{NEXT_SITE}">12편(작화선생의 인체 교실)</a>이 이어받습니다.</li>
-<li><b>AI로 바로 쓰고 싶다면</b>: 1부 2단계(주문서) → 2부 2단계(튀는 곳 하나) → 4부 1단계(3색) → 8부. <b>굿즈를 만든다면</b>: 1부 3단계 → 2부 → 4부 3단계(흑백).</li>
-<li>1~6부와 9부마다 <b>프롬프트로 직접 만들어 보기 2개</b>, 8부에 <b>규칙 시험대</b>가 있습니다. 그림이 들어오면 A·B의 실제 차이를 그대로 적습니다.</li></ul></div></div></section>
+<li><b>AI로 바로 쓰고 싶다면</b>: 1부 2단계(주문서) → 2부 2단계(튀는 곳 하나) → 4부 1단계(3색) → 9부 런웨이. <b>굿즈를 만든다면</b>: 1부 3단계 → 2부 → 4부 3단계(흑백).</li>
+<li>1~6부와 8부마다 <b>프롬프트로 직접 만들어 보기 2개</b>, 9부 런웨이에 <b>1세트·2세트와 심사</b>가 있습니다. 그림이 들어오면 A·B의 실제 차이를 그대로 적습니다.</li></ul></div></div></section>
 <section id="play"><div class="wrap"><h2>디자인 조종판 — 같은 디자인, 두 가지 설명</h2>
 <p class="muted">인물·두신·보기 방식을 바꾸면, 작화 선생님은 말로, 주판봇은 숫자로 그 디자인을 설명합니다.</p>
 <div class="panel"><div class="ph"><b>디자인 조종판</b><small>인물·두신·보기 방식·코스튬·각도를 바꿔 보세요</small></div><div data-panel="p0_fig"></div><div class="ctrl"><label>인물 <select name="who">{who}</select></label><label>두신 <input type="range" name="heads" min="2" max="8" step="0.5" value="7"></label><label>보기 <select name="mode"><option value="color">색</option><option value="gray">회색(조형)</option><option value="black">검정(실루엣)</option></select></label><label><input type="checkbox" name="cos" checked> 축제 코스튬</label><label>몸을 튼 각도 <input type="range" name="turn" min="0" max="60" step="5" value="0"></label><label><input type="checkbox" name="back"> 뒷모습</label></div><div class="readout" aria-live="polite"></div></div></div></section>
@@ -522,14 +562,14 @@ def build_index():
 <tr><td>시아의 첫 배색</td><td>벗어난 정도 80 → 망토 하나로 4</td><td><a href="04_color.html#s1">4부 1단계</a></td></tr>
 <tr><td>모아의 크림–연두 밝기 차이</td><td>0.165 → 풀색으로 0.407</td><td><a href="04_color.html#s3">4부 3단계</a></td></tr>
 <tr><td>디자인 그림의 각도</td><td>cos 20° = 0.94, cos 45° = 0.71</td><td><a href="05_turn_pose.html#s4">5부 4단계</a></td></tr>
-<tr><td>다음 버전에서 방패만 검으로</td><td>같은 캐릭터 점수 1.0 → 0.9 (실루엣 주인공이면 0.6)</td><td><a href="09_next_version.html#s1">9부 1단계</a></td></tr>
+<tr><td>다음 버전에서 방패만 검으로</td><td>같은 캐릭터 점수 1.0 → 0.9 (실루엣 주인공이면 0.6)</td><td><a href="08_next_version.html#s1">8부 1단계</a></td></tr>
 </tbody></table></div></div></section>
 <section id="cast"><div class="wrap"><h2>등장인물</h2><div class="cast-grid">{''.join(f'<div class="who">{face(k, "e01")}<b>{E(CH[k][0])}</b><span>{E(CH[k][1])}</span></div>' for k in ["teacher","jupanbot","fruitfly","doctor","haru","sia","moa","x1","x2","x3"])}</div>
 <p class="hint" style="margin-top:10px">작화 선생님의 대화 얼굴은 10편에서 만든 설정 시트에서 잘라 냈습니다(설정 시트는 저장소 assets/refs/). {E(NOTE_CAST)}</p></div></section>
 <section id="source"><div class="wrap"><h2>원리와 출처</h2>
-<p>{E(BOOK)}에서 원리만 가져왔습니다. 캐릭터 디자인 여섯 단계(주문서·소체·실루엣·조형 정리·색·2면도), 꼬마 캐릭터로 시작하기, 실루엣을 만드는 방법, 3색(70·25·5)으로 좁히기, 대표색을 보조색으로, 캐릭터다운 자세(잘하는 것 또는 못하는 것), 그리고 맺음말의 '아는 것과 이해하는 것은 다르다'입니다. 책의 그림·문장·도식·구성 순서·예시 캐릭터는 옮기지 않았고, 같은 원리를 연구실의 성인 인물과 축제 코스튬으로 새로 만들었습니다. 책의 꼬마 체형 예시는 이 시리즈 규칙에 따라 아크릴 스탠드 같은 물건으로 바꿨습니다. 9부의 '다음 버전'은 회원님이 보내 준 참고 그림(같은 디자인을 다듬은 Then → Now 비교 등)에서 '같은 옷을 유지하고 선·디테일·다리 차림·자세로 다듬는다'는 원리만 가져왔고, 참고 그림의 인물·의상·디자인은 쓰지 않았습니다.</p>
+<p>{E(BOOK)}에서 원리만 가져왔습니다. 캐릭터 디자인 여섯 단계(주문서·소체·실루엣·조형 정리·색·2면도), 꼬마 캐릭터로 시작하기, 실루엣을 만드는 방법, 3색(70·25·5)으로 좁히기, 대표색을 보조색으로, 캐릭터다운 자세(잘하는 것 또는 못하는 것), 그리고 맺음말의 '아는 것과 이해하는 것은 다르다'입니다. 책의 그림·문장·도식·구성 순서·예시 캐릭터는 옮기지 않았고, 같은 원리를 연구실의 성인 인물과 축제 코스튬으로 새로 만들었습니다. 책의 꼬마 체형 예시는 이 시리즈 규칙에 따라 아크릴 스탠드 같은 물건으로 바꿨습니다. 8부의 '다음 버전'은 회원님이 보내 준 참고 그림(같은 디자인을 다듬은 Then → Now 비교 등)에서 '같은 옷을 유지하고 선·디테일·다리 차림·자세로 다듬는다'는 원리만 가져왔고, 참고 그림의 인물·의상·디자인은 쓰지 않았습니다.</p>
 <p>밝기 근사식의 무게는 ITU-R BT.709, 밝기 차이로 구별을 점검하는 원리는 W3C WCAG 2.1, AI 부분 수정은 Rombach 외(2022)를 참고해 쉽게 풀었습니다. 실루엣 특징·거리 기준·확률·가중치·장식 범위 등은 이 편이 원리를 보이려고 만든 예시 모형입니다.</p>
-<p>실험의 인형과 실루엣은 모두 페이지 안에서 숫자로 직접 그립니다. 그림 {len(PROMPTS)}장(축제 코스튬 설정 시트 5장·다음 버전 설정 시트 5장, 표지 10장은 16비트 RPG 픽셀풍, 본문 120장·다섯 명 단체 비교 1장·직접 만들기 28장·실패 8장·규칙 시험대 10장은 애니풍)의 요청문과 GPT 이미지 API 작업 꾸러미는 저장소 docs/에 있습니다. 그림이 들어오기 전에는 '그림 준비 중' 자리로 두며, 실험은 그림 없이도 모두 동작합니다.</p></div></section>
+<p>실험의 인형과 실루엣은 모두 페이지 안에서 숫자로 직접 그립니다. 그림 {len(PROMPTS)}장(축제 코스튬 설정 시트 5장·다음 버전 설정 시트 5장, 표지 10장은 16비트 RPG 픽셀풍, 본문 120장·다섯 명 단체 비교 1장·직접 만들기 28장·실패 8장·런웨이 1·2세트 6장은 애니풍)의 요청문과 GPT 이미지 API 작업 꾸러미는 저장소 docs/에 있습니다. 그림이 들어오기 전에는 '그림 준비 중' 자리로 두며, 실험은 그림 없이도 모두 동작합니다.</p></div></section>
 """
     s += kg_block("index", [P["file"] for P in PARTS] + ["practice/index.html"])
     s += footer()
@@ -582,9 +622,9 @@ def build_practice():
     s += f"""</div></section>
 <section id="wrap"><div class="wrap"><h2>마무리 — 네 작업대를 하나로 묶으면</h2>
 <div class="box"><p>주문서 공방에서 정한 다섯 줄이 실루엣 판독대의 주인공 특징이 되고, 3색 저울의 대표색이 되며, 2면도 작업대에서 앞뒤 디자인으로 굳습니다. 6부 진단 순서(주문서 → 실루엣 → 조형 → 색 → 2면도·자세)와 같은 차례입니다.</p>
-<p><b>실제 그림으로 이어 가기</b> — ① 주문서 다섯 줄을 영어 문장 다섯 개로 옮깁니다. ② 실루엣의 주인공 특징 하나를 크게 적습니다. ③ 3색 역할과 %를 적습니다. ④ 2면도를 요청할 때 뒤에서만 정할 것을 적습니다. ⑤ <a href="{pre}08_drawing_rules.html">8부 드로잉 규칙서</a>를 앞에 붙이고, 점검 질문 여섯 개로 결과를 확인합니다.</p>
+<p><b>실제 그림으로 이어 가기</b> — ① 주문서 다섯 줄을 영어 문장 다섯 개로 옮깁니다. ② 실루엣의 주인공 특징 하나를 크게 적습니다. ③ 3색 역할과 %를 적습니다. ④ 2면도를 요청할 때 뒤에서만 정할 것을 적습니다. ⑤ <a href="{pre}09_drawing_rules.html">9부 런웨이의 규칙 카드</a>를 앞에 붙이고, 다섯 줄로 결과를 채점합니다.</p>
 <p class="hint">주의할 점: 이 연습장의 기준값(거리 0.35, 비율 10, 밝기 0.2, 각도 0.94)과 모든 특징 값은 원리를 보이기 위한 예시입니다.</p></div>
-<div class="next"><a href="{pre}06_failure_lab.html">← 6부 실패 사례 실험실</a><a href="{pre}08_drawing_rules.html">8부 AI에게 건네는 드로잉 규칙 →</a></div></div></section>
+<div class="next"><a href="{pre}06_failure_lab.html">← 6부 실패 사례 실험실</a><a href="{pre}08_next_version.html">8부 다음 버전 →</a></div></div></section>
 """
     s += kg_block("practice_index", ["practice/index.html"])
     s += footer(pre)
@@ -597,6 +637,7 @@ if __name__ == "__main__":
     open(os.path.join(ROOT, "rules", "DRAWING_RULES.md"), "w", encoding="utf-8").write(rules.as_markdown())
     json.dump(rules.as_json(), open(os.path.join(ROOT, "rules", "drawing_rules.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     MX = model.export(); MX["DIAG"] = DIAG; MX["FAILAT"] = [f["at"] for f in FAILS]
+    MX["RW"] = {k: dict(name=runway.NAME[k], role=runway.ROLE[k][0], cards=[[r[0], r[1], r[2], r[3]] for r in runway.CARD[k]], fixed=list(runway.IDENTITY[k])) for k in runway.MODELS3}; MX["RW_BASE"] = list(runway.BASE); MX["RW_LINES"] = list(runway.LINES5)
     parts = []
     for f in JS:
         parts.append("var M=" + json.dumps(MX, ensure_ascii=False) + ";\n" if f == "@M" else open(os.path.join(ROOT, "build", f)).read())

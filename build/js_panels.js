@@ -186,19 +186,23 @@ P.p5_angle=function(h){function up(){var t=+rv(h,'t'),f=Math.cos(rad(t));var s=s
   out(h).innerHTML='몸을 '+t+'° 틀면 앞면 너비가 cos '+t+'° = <b>'+num(f,3)+'</b>배로 줄어듭니다. '+(f>=M.FRONT_OK?verdict(true,'디자인 그림으로 읽힙니다(0.94 이상, 약 20° 이하).'):verdict(false,'앞면 장식이 눌려 디자인이 잘 안 읽힙니다.'));}
   allIn(h,up);up();};
 
-/* 8-1 규칙은 왜 필요한가 — 점검표로 그림 한 장 채점하기 */
-var RCHK=['외형 고정값이 모두 남았다','성인으로 보인다(약 7두신)','검게 칠해도 누군지 보인다(튀는 곳 하나)','색이 세 가지로 정리됐다(70·25·5)','뒷모습까지 정해져 있다','성격이 보이는 자세다'];
-P.p8_check=function(h){function up(){var a=0,b=0;RCHK.forEach(function(_,i){if(rv(h,'a'+i))a++;if(rv(h,'b'+i))b++;});var s=svgOf(h,640,200);bg(s,640,200);
-  [['A 규칙 없이',a,'#9aa0a8'],['B 규칙 붙여',b,C.teal]].forEach(function(q,i){var y=50+i*60;ktxt(s,20,y+18,q[0],{size:13,fill:C.ink,weight:700});el('rect',{x:140,y:y,width:360,height:26,fill:'#eef2f6',rx:5},s);el('rect',{x:140,y:y,width:60*q[1],height:26,fill:q[2],rx:5},s);ktxt(s,512,y+18,q[1]+'/6',{size:14,fill:C.ink,weight:700});});
-  out(h).innerHTML='그림을 만들어 보고 직접 체크하세요. 점수는 그림을 본 사람이 정합니다. 결과는 매번 다르므로, 이 패널은 미리 정한 숫자를 보여 주지 않습니다.';}
+/* 9-1 런웨이 규칙 카드 보기 */
+P.pr_card=function(h){function up(){var k=rv(h,'who')||'haru',st=+(rv(h,'st')||1),R=M.RW[k];var s=svgOf(h,640,330);bg(s,640,330);
+  ktxt(s,20,30,R.name+' — '+R.role+' 카드 · '+st+'세트',{size:15,fill:C.ink,weight:700});
+  var lines=R.cards.map(function(c){return [c[2],c[st-1],c[3]];});lines.push(['외형 고정값',R.fixed[st-1],'']);lines.push(['기준선',M.RW_BASE[st-1],'']);
+  lines.forEach(function(L,i){var y=50+i*54;el('rect',{x:20,y:y,width:600,height:48,rx:8,fill:i<3?'#e6f4f2':'#f4f1ea',stroke:i<3?C.teal:'#c9b98f'},s);
+    ktxt(s,32,y+19,(i+1)+'. '+L[0],{size:12.5,fill:C.ink,weight:700});wtxt(s,32,y+37,L[1].length>92?L[1].slice(0,90)+'…':L[1],92,14,{size:11,fill:'#22305c'});});
+  var d=R.cards.map(function(c,i){return '<li><b>'+(i+1)+'줄</b> '+c[2]+(st===2?' — <i>고친 점: '+c[3]+'</i>':'')+'</li>';}).join('');
+  out(h).innerHTML=(st===1?'1세트는 배운 말을 그대로 옮긴 카드입니다.':'2세트는 흐릿한 말을 숫자와 보이는 결과로 고친 카드입니다. 줄 수는 같습니다.')+'<ul>'+d+'</ul>';}
   allIn(h,up);up();};
 
-/* 8-2 규칙서의 짜임 — 넣을 블록을 고르면 점검표 여섯 항목 가운데 몇 개를 덮는지 */
-var RBLK=[['base','① 기준선(성인·노출 없음·글자 없음·흰 바탕)',[1]],['fixed','② 캐릭터 고정값',[0]],['order','③ 디자인 순서',[2,3,4]],['sil','④-1 실루엣 규칙',[2]],['color','④-2 색 규칙',[3]],['turn','④-3 2면도 규칙',[4]],['pose','④-4 자세 규칙',[5]],['fail','⑤ 금지·실패 패턴',[0,1,2,3]],['ask','⑥ 점검 질문',[0,1,2,3,4,5]]];
-P.p8_build=function(h){function up(){var cov={};var n=0;RBLK.forEach(function(bk){if(rv(h,'k_'+bk[0])){n++;bk[2].forEach(function(i){cov[i]=1;});}});var c=Object.keys(cov).length;var s=svgOf(h,640,220);bg(s,640,220);
-  RCHK.forEach(function(t,i){var y=20+i*30,on=!!cov[i];el('rect',{x:20,y:y,width:22,height:22,rx:4,fill:on?C.teal:'#eef2f6'},s);ktxt(s,52,y+16,t,{size:12.5,fill:on?C.ink:C.muted});});
-  ktxt(s,440,90,c+'/6',{size:36,fill:c===6?C.green:C.orange,weight:700});ktxt(s,440,120,'점검 항목을 덮음',{size:12.5});
-  out(h).innerHTML='블록 '+n+'개로 점검 항목 <b>'+c+'/6</b>을 덮습니다. ⑥ 점검 질문만으로도 여섯 항목을 모두 묻지만, 질문만 있고 규칙이 없으면 AI는 "무엇이 맞는지"를 모릅니다. 규칙(②~⑤)과 질문(⑥)을 함께 넣습니다.';}
+/* 9-3 다섯 줄 채점 — ○2 △1 ×0, 합계가 높은 세트(같으면 2세트) */
+P.pr_score=function(h){function up(){var k=rv(h,'who')||'haru',t=[0,0];var s=svgOf(h,640,230);bg(s,640,230);
+  [1,2].forEach(function(st,j){for(var i=0;i<5;i++){var v=+rv(h,'s'+st+'_'+i);t[j]+=v;var x=150+i*80,y=40+j*80;el('rect',{x:x,y:y,width:70,height:44,rx:8,fill:v===2?'#e6f4f2':(v===1?'#fff4e0':'#fde8e6'),stroke:v===2?C.teal:(v===1?C.orange:C.red)},s);
+      ktxt(s,x+35,y+29,v===2?'○':(v===1?'△':'×'),{size:20,anchor:'middle',fill:C.ink,weight:700});if(j===0)ktxt(s,x+35,y-8,M.RW_LINES[i].split('(')[0],{size:10.5,anchor:'middle',fill:C.muted});}
+    ktxt(s,20,72+j*80,st+'세트',{size:14,fill:C.ink,weight:700});ktxt(s,560,72+j*80,t[j]+'/10',{size:18,fill:C.ink,weight:700});});
+  var f=t[0]>t[1]?1:2;ktxt(s,20,215,M.RW[k].name+'의 최종: '+f+'세트',{size:15,fill:C.green,weight:700});
+  out(h).innerHTML='1세트 <b>'+t[0]+'</b>점 · 2세트 <b>'+t[1]+'</b>점 → <b>'+f+'세트</b>를 최종으로 고릅니다'+(t[0]===t[1]?'(합계가 같으면 보강한 2세트).':'.')+' ×나 △를 매긴 줄이 다음에 고칠 문장입니다.';}
   allIn(h,up);up();};
 
 /* 6-1 진단 순서 */

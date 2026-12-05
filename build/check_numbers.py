@@ -62,5 +62,5 @@ eq("모두 지킴", m.keep_score(["fixed", "sil", "color", "prop"]), 1.0); eq("�
 eq("실루엣 바꿈", m.keep_score(["fixed", "color", "prop"]), 0.7); eq("실루엣·소품 바꿈", m.keep_score(["fixed", "color"]), 0.6)
 for k, want in [("teacher", 2), ("haru", 3), ("sia", 1), ("moa", 3), ("doctor", 2)]:
     eq("메아리 " + k, len(m.ECHO[k]), want)
-eq("cos 10", m.front(10), 0.985); eq("cos 45 (9부)", m.front(m.POSE3["full"][1]), 0.707)
+eq("cos 10", m.front(10), 0.985); eq("cos 45 (8부)", m.front(m.POSE3["full"][1]), 0.707)
 print("숫자 검산 통과" if ok else "숫자 검산 실패")

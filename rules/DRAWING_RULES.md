@@ -1,6 +1,7 @@
-# DRAWING RULES — 연구실 캐릭터 디자인 규칙서 v1.1 (2026-12-05)
+# DRAWING RULES — 연구실 런웨이 규칙 카드 v2.0 (2026-12-05)
 
-> 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 8부. 그림 생성 AI에게 요청문과 함께 붙여 넣는 규칙서입니다. 영어 문장은 AI에게 주는 규칙, 한국어는 사람이 읽는 요약입니다.
+> 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 9부 「런웨이」. 하루(형태)·시아(표현)·모아(마감)가 패션모델이 되어 AI에게 건네는 규칙입니다. 영어 문장은 AI에게, 괄호 속 한국어는 사람이 읽는 요약입니다.
+> 1세트(규칙 그대로)와 2세트(보강판)로 실제 그림을 만들어 X1·X2·X3·작화 선생님이 심사하고, 모델마다 합계가 높은 세트를 최종으로 고릅니다(같으면 2세트). 아래 카드는 2세트(보강판) 문장입니다.
 > 원리 참고: さいとうなおき, Chapter 6 「オリジナルキャラの作り方」(p.221~237). 글·규칙: 안상선((주)M-Robo 대표). 캐릭터 이름·설정은 무단 사용 금지.
 
 ## ① Baseline / 기준선
@@ -29,37 +30,31 @@
 - **the Professor**: adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)  
   (흰 줄 있는 짙은 머리, 굵은 눈썹, 기본 둥근 안경)
 
-## ③ Design order / 디자인 순서
-1. Write the five-line brief first: one-line look, personality, body type, outfit, ONE signature color.  (주문서 다섯 줄을 먼저 채운다)
-2. Decide the silhouette before details: the character must be recognizable as a solid black shape.  (세부보다 실루엣을 먼저 정한다)
-3. Decide shapes in flat gray before colors and shading.  (형태는 회색 한 가지로 정한다)
-4. Then colors: three roles only.  (색은 그다음, 세 가지 역할로)
-5. Then the back view.  (그다음 뒷모습)
-6. Finally a pose that shows the personality.  (마지막으로 성격이 보이는 자세)
+## ③ Haru's card — 형태 / 하루의 카드 (1~3부 — 주문서·실루엣·조형 정리)
+1. Exactly ONE dominant feature sticks out of the silhouette — her big round sky-blue shield on her right side; every other accessory stays small and inside the body outline.  
+   (튀는 곳은 하나 · 1세트 문장: "Decide the silhouette first; one feature should stand out.")
+2. Filled solid black, the outline alone must still show who she is: the two round buns on top of the head and the round shield.  
+   (검게 칠해도 알아보게 · 1세트 문장: "She should be recognizable as a silhouette.")
+3. Use about 5–9 small ornaments in total, all gathered within one hand's width of the shield; the tunic, sleeves and boots stay plain.  
+   (장식은 주인공 곁에 알맞게 · 1세트 문장: "Keep ornaments few and near the main feature.")
 
-## ④ Rules per step / 단계별 규칙
-- [silhouette] ONE dominant feature sticks out of the silhouette; every other accessory stays small and close to the body.  
-  (튀는 곳은 하나, 나머지는 작게 몸 가까이)
-- [silhouette] Each character in a group uses a different silhouette method (one protrusion / one oversized part / outer spikes / smooth and plain / one flowing part).  
-  (여러 인물은 서로 다른 실루엣 방법을 쓴다)
-- [shape] Ornaments: a moderate amount (about 5–9 on a small design), gathered near the main feature; the rest stays plain.  
-  (장식은 알맞은 양을 주인공 특징 곁에 모은다)
-- [shape] Show personality through habitual actions and how things are worn, not through literal symbols.  
-  (성격은 낱말이 아니라 행동이 보이는 형태로)
-- [color] Three color roles: base about 70%, secondary about 25%, accent about 5% (eyes or one small point). The signature color is the secondary color.  
-  (바탕 70 · 보조 25 · 강조 5, 대표색은 보조색)
-- [color] Base and secondary colors must differ clearly in brightness so the design still reads in grayscale.  
-  (바탕과 보조는 흑백에서도 갈리게 밝기 차이를 둔다)
-- [turn] Design the back too: hidden parts (back of the hair, cape back, straps, knots) must be consistent with the front.  
-  (뒷모습과 숨은 곳까지 앞모습과 맞게)
-- [pose] Design sheets: body turned no more than about 20°, so the front design stays readable. Illustrations: a pose doing what the character is good at, or emphasizing what they cannot do.  
-  (디자인 그림은 20° 안쪽, 일러스트는 잘하는(못하는) 것을 하는 자세)
-- [identity] Never remove or alter the identity marks listed above, even when the costume changes.  
-  (의상이 바뀌어도 외형 고정값은 지우거나 바꾸지 않는다)
-- [version] Next version of a finished design: keep the identity marks, the dominant silhouette feature, the three color roles and the signature prop; refine only the lineart, small details (some echoing the identity marks), legwear and the arm-and-hand pose, with the torso still facing front on design sheets.  
-  (다음 버전은 고정값·실루엣 주인공·3색·대표 소품을 지키고 선·디테일·다리 차림·팔과 손만 다듬는다)
+## ③ Sia's card — 표현 / 시아의 카드 (4·5부 — 색·밝기·자세와 각도)
+1. Exactly three color roles: black base about 70% of the figure (cape, dress, hair), silver secondary about 25% (lining and tiny stars), violet accent about 5% (only the eyes and one small gem at the collar).  
+   (색은 세 가지, 70·25·5 · 1세트 문장: "Use three colors in a 70/25/5 balance.")
+2. Converted to grayscale, the black base and the silver secondary must stay clearly different: dark areas near black, silver areas clearly light gray.  
+   (흑백에서도 갈리게 · 1세트 문장: "Base and secondary colors should differ in brightness.")
+3. Her torso faces the viewer, turned no more than 20 degrees, so the whole costume stays readable; only her arms and hands show her personality — arms crossed while holding the cape closed.  
+   (몸은 정면, 팔·손으로 성격 · 1세트 문장: "Show her personality with a pose.")
 
-## ⑤ Avoid these failures / 금지·실패 패턴
+## ③ Moa's card — 마감 / 모아의 카드 (5·8부 — 고정값·뒷모습·메아리 디테일)
+1. Her identity marks stay unchanged and clearly visible in every view: ONE white frilled headband and ONE small white ribbon over her LEFT ear (viewer's right in the front view).  
+   (외형 고정값은 그대로 · 1세트 문장: "Keep her identity marks.")
+2. Draw the back view next to the front at the same scale; the knot of the butterfly-wing ribbon and the back of the frilled headband must be visible and consistent with the front.  
+   (뒷모습까지 · 1세트 문장: "Design the back as well.")
+3. Add 2–4 small details that echo her identity marks — small white ribbons on the cuffs and on the watering-can handle; no generic gold buttons or lace.  
+   (디테일은 고정값의 메아리로 · 1세트 문장: "Add small details that match her.")
+
+## ④ Avoid these failures / 피할 실패
 - Starting without a brief: the outfit changes every time.  (주문서 없이 시작 — 그릴 때마다 의상이 바뀜)
 - Everyone has the same silhouette (same height, same mass).  (다섯 명의 실루엣이 똑같음)
 - Three or more protruding features: nothing is remembered.  (튀는 곳이 셋 이상)
@@ -70,8 +65,8 @@
 - Back view contradicts the front.  (뒷모습이 앞모습과 어긋남)
 - A living person drawn with chibi proportions or school-clothing words, looking younger than an adult.  (사람을 꼬마 체형·학교 옷 이름으로 그려 어려 보임)
 
-## ⑥ Self-check before answering / 점검 질문
-Before finalizing the image, check each question; if any answer is 'no', fix only that part and check again.
+## ⑤ Before finishing / 끝내기 전 점검
+Check each line; if any answer is 'no', redraw only that part and check again.
 - Are all identity marks of the character present and unchanged?  (외형 고정값이 모두 남았나?)
 - Does every person look like an adult about seven heads tall?  (모든 사람이 약 7두신 성인으로 보이나?)
 - Filled solid black, is the character still recognizable, with exactly one dominant feature?  (검게 칠해도 알아보고, 튀는 곳이 하나인가?)
