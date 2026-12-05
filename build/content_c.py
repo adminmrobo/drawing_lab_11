@@ -126,7 +126,7 @@ P9 = dict(
               "한 사람만 실루엣 주인공 특징까지 바꾸면 그 사람만 0.7로 떨어져 두 줄 비교에서 바로 눈에 띕니다.",
               "작업에서는 v2 설정 시트 옆에 판 번호·날짜·바꾼 곳 목록을 붙이고, 8부 규칙서의 ② 캐릭터 고정값과 함께 보관합니다."],
        img=("3/2", "{n}의 {c} — v1(작게, 왼쪽 위)과 v2(크게)를 나란히 놓고, 바꾼 곳 네 군데(선·디테일·다리 차림·팔과 손)를 가는 화살표로 짚은 비교 그림",
-            "Illustration, wide 3:2. Comparison sheet: the first-version design (v1) of {WHO} small at the upper left, and the refined next version (v2) large in the center, same festival costume ({COS}). Four thin plain arrows (no text, no numbers) point from v1 to the four refined areas of v2: cleaner lines, small echo details, refined legwear ({LEGS}), and the personal arm-and-hand pose. Clean white background."),
+            "Illustration, wide 3:2. Comparison sheet: the first-version design (v1) of {WHO} small at the upper left, and the refined next version (v2) large in the center. BOTH figures wear the same festival costume ({COS}); do not draw any everyday outfit or lab coat. Four thin plain arrows (no text, no numbers) point from v1 to the four refined areas of v2: cleaner lines, small echo details, refined legwear ({LEGS}), and the personal arm-and-hand pose. Clean white background."),
        ai=("다섯 명의 v2를 AI로 하나씩 만들었더니 하루만 화풍이 달라졌습니다. 어떻게 맞출까요?",
            "다섯 명의 v2를 한 장의 단체 비교 그림(위 v1 · 아래 v2)으로 먼저 만들고, 그 그림을 첨부해 한 사람씩 만듭니다. 'match the line quality and coloring of the attached v2 lineup'. 기준 그림이 있으면 사람마다 화풍이 흔들리지 않습니다."),
        limit="'바꾼 곳 네 가지'는 이 편이 정한 다듬기 범위입니다. 실제 리디자인에서는 나이·계절·이야기의 변화에 따라 더 크게 바꾸기도 하며, 그때는 지킬 것 목록부터 다시 정합니다.",
