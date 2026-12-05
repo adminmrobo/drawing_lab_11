@@ -1,0 +1,152 @@
+# 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 그림 요청 01_표지
+첨부할 참고 그림: ref_teacher_sheet.png, haru_anime_base.png, haru_sheet.png, sia_anime_base.png, sia_sheet.png, moa_anime_base.png, moa_sheet.png, doctor_sheet.png, jupanbot_ref_genspark_v0.png, fruitfly_sprites_6.png, pixel_style_ref_prev_cover.png, ref_cos_teacher.png (00번 결과), ref_cos_haru.png (00번 결과), ref_cos_sia.png (00번 결과), ref_cos_moa.png (00번 결과), ref_cos_doctor.png (00번 결과)
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## cover_index.webp  (목차 표지 · index.html · 최종 1600×900 WebP)
+설명: 연구실 화실 · 축제 포스터가 걸린 벽 앞에 코스튬을 입은 다섯 명이 나란히 서고, 주문서 표를 든 주판봇과 심판석의 초파리가 지켜보는 픽셀풍 표지
+
+Website top cover illustration, wide 16:9.
+Art style (required, always): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look.
+Match the characters' proportions and colors of the attached reference images exactly, drawn in this same pixel-art style.
+Bright daytime laboratory mood, soft natural sunlight through large windows, clean white walls, light lavender, mint and pink accents.
+Scene: a bright lab art studio decorated for an autumn festival; five characters stand in a row in their festival costumes in front of a big blank festival poster; AbaBot holds a clipboard, the Fruit Fly sits on a judge's stool.
+Characters:
+  Drawing Teacher (woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses), wearing the Painter Mage festival costume: gray work shirt with rolled sleeves under a short navy paint-stained cape, dark trousers, and a huge wooden paintbrush staff with a yellow tip rising high above her head;
+  Haru (adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes), wearing the Star Knight festival costume: white tunic with sky-blue trims and a short sky-blue cape, light white boots, and a big round sky-blue shield with a small pink star at the center;
+  Sia (adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings), wearing the Night Sky Mage festival costume: a smooth floor-length black cape with silver lining and tiny silver stars on the inside, a simple black dress, one small violet gem at the collar, no other ornaments;
+  Moa (adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes), wearing the Garden Fairy festival costume: cream dress with grass-green trims, a big grass-green butterfly-wing-shaped ribbon on her back sticking out on both sides, and a small orange watering can;
+  the Professor (adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)), wearing the Explorer festival costume: dark khaki explorer jacket and trousers, a big ochre backpack, a walking stick, and one long red-and-ochre scarf flowing in the wind;
+  AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, small tank treads);
+  the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, tiny white lab coat, translucent wings).
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
+Mood: festive, cheerful, bright
+No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no real brands.
+
+## cover_01.webp  (1부 표지 · 01_order.html · 최종 1600×900 WebP)
+설명: 연구실 화실 · 축제 포스터 앞에서 커다란 붓 지팡이를 든 작화 선생님, 주문서 표를 든 주판봇, 심판석의 초파리
+
+Website top cover illustration, wide 16:9.
+Art style (required, always): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look.
+Match the characters' proportions and colors of the attached reference images exactly, drawn in this same pixel-art style.
+Bright daytime laboratory mood, soft natural sunlight through large windows, clean white walls, light lavender, mint and pink accents.
+Scene: the Drawing Teacher in her Painter Mage costume pins a five-line brief card (blank lines, no text) on a corkboard; AbaBot holds a clipboard; the Fruit Fly watches from a stool.
+Characters:
+  Drawing Teacher (woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses), wearing the Painter Mage festival costume: gray work shirt with rolled sleeves under a short navy paint-stained cape, dark trousers, and a huge wooden paintbrush staff with a yellow tip rising high above her head;
+  AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, small tank treads);
+  the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, tiny white lab coat, translucent wings).
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
+Mood: bright, playful, curious
+No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no real brands.
+
+## cover_02.webp  (2부 표지 · 02_silhouette.html · 최종 1600×900 WebP)
+설명: 연구실 화실 · 벽에 비친 다섯 그림자 앞에서 방패를 든 하루, 확대경을 든 주판봇, 그림자를 가리키는 작화 선생님
+
+Website top cover illustration, wide 16:9.
+Art style (required, always): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look.
+Match the characters' proportions and colors of the attached reference images exactly, drawn in this same pixel-art style.
+Bright daytime laboratory mood, soft natural sunlight through large windows, clean white walls, light lavender, mint and pink accents.
+Scene: five black shadows of the costumed characters are cast on the studio wall by a lamp; Haru in her Star Knight costume points at her own shadow with the big shield; AbaBot looks through a magnifier.
+Characters:
+  Haru (adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes), wearing the Star Knight festival costume: white tunic with sky-blue trims and a short sky-blue cape, light white boots, and a big round sky-blue shield with a small pink star at the center;
+  Drawing Teacher (woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses), wearing the Painter Mage festival costume: gray work shirt with rolled sleeves under a short navy paint-stained cape, dark trousers, and a huge wooden paintbrush staff with a yellow tip rising high above her head;
+  AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, small tank treads);
+  the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, tiny white lab coat, translucent wings).
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
+Mood: bright, playful, curious
+No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no real brands.
+
+## cover_03.webp  (3부 표지 · 03_shape.html · 최종 1600×900 WebP)
+설명: 연구실 화실 · 회색으로 칠한 시안 세 장 앞에서 나비 리본을 단 모아, 점수표를 든 주판봇, 연필로 형태를 짚는 작화 선생님
+
+Website top cover illustration, wide 16:9.
+Art style (required, always): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look.
+Match the characters' proportions and colors of the attached reference images exactly, drawn in this same pixel-art style.
+Bright daytime laboratory mood, soft natural sunlight through large windows, clean white walls, light lavender, mint and pink accents.
+Scene: three gray shape-study drawings on easels; Moa in her Garden Fairy costume compares them; the Drawing Teacher points with a pencil; AbaBot holds a score sheet.
+Characters:
+  Moa (adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes), wearing the Garden Fairy festival costume: cream dress with grass-green trims, a big grass-green butterfly-wing-shaped ribbon on her back sticking out on both sides, and a small orange watering can;
+  Drawing Teacher (woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses), wearing the Painter Mage festival costume: gray work shirt with rolled sleeves under a short navy paint-stained cape, dark trousers, and a huge wooden paintbrush staff with a yellow tip rising high above her head;
+  AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, small tank treads).
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
+Mood: bright, playful, curious
+No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no real brands.
+
+## cover_04.webp  (4부 표지 · 04_color.html · 최종 1600×900 WebP)
+설명: 연구실 화실 · 커다란 팔레트 앞에서 긴 망토를 두른 시아, 색 비율 막대를 든 주판봇, 붓을 든 작화 선생님
+
+Website top cover illustration, wide 16:9.
+Art style (required, always): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look.
+Match the characters' proportions and colors of the attached reference images exactly, drawn in this same pixel-art style.
+Bright daytime laboratory mood, soft natural sunlight through large windows, clean white walls, light lavender, mint and pink accents.
+Scene: a huge palette and three big paint pots (black, silver, violet); Sia in her Night Sky Mage cape stands by them; AbaBot holds three color bars of different lengths.
+Characters:
+  Sia (adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings), wearing the Night Sky Mage festival costume: a smooth floor-length black cape with silver lining and tiny silver stars on the inside, a simple black dress, one small violet gem at the collar, no other ornaments;
+  AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, small tank treads);
+  Drawing Teacher (woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses), wearing the Painter Mage festival costume: gray work shirt with rolled sleeves under a short navy paint-stained cape, dark trousers, and a huge wooden paintbrush staff with a yellow tip rising high above her head.
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
+Mood: bright, playful, curious
+No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no real brands.
+
+## cover_05.webp  (5부 표지 · 05_turn_pose.html · 최종 1600×900 WebP)
+설명: 연구실 화실 · 앞모습과 뒷모습 그림을 나란히 건 이젤 앞에서 커다란 배낭을 멘 박사, 거울을 든 주판봇, 자세를 잡아 주는 작화 선생님
+
+Website top cover illustration, wide 16:9.
+Art style (required, always): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look.
+Match the characters' proportions and colors of the attached reference images exactly, drawn in this same pixel-art style.
+Bright daytime laboratory mood, soft natural sunlight through large windows, clean white walls, light lavender, mint and pink accents.
+Scene: two easels show a front view and a back view drawing; the Professor in his Explorer costume staggers under a huge backpack; AbaBot holds a mirror; the Drawing Teacher steadies him.
+Characters:
+  the Professor (adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)), wearing the Explorer festival costume: dark khaki explorer jacket and trousers, a big ochre backpack, a walking stick, and one long red-and-ochre scarf flowing in the wind;
+  AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, small tank treads);
+  Drawing Teacher (woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses), wearing the Painter Mage festival costume: gray work shirt with rolled sleeves under a short navy paint-stained cape, dark trousers, and a huge wooden paintbrush staff with a yellow tip rising high above her head.
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
+Mood: bright, playful, curious
+No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no real brands.
+
+## cover_06.webp  (6부 표지 · 06_failure_lab.html · 최종 1600×900 WebP)
+설명: 연구실 검수실 · 실패한 디자인 그림 여덟 장이 붙은 벽 앞에서 확대경을 든 초파리, 함께 들여다보는 작화 선생님과 주판봇
+
+Website top cover illustration, wide 16:9.
+Art style (required, always): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look.
+Match the characters' proportions and colors of the attached reference images exactly, drawn in this same pixel-art style.
+Bright daytime laboratory mood, soft natural sunlight through large windows, clean white walls, light lavender, mint and pink accents.
+Scene: an inspection room wall with eight pinned failed design sketches (no readable text); the Fruit Fly holds a giant magnifier; the Drawing Teacher and AbaBot inspect together.
+Characters:
+  the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, tiny white lab coat, translucent wings);
+  Drawing Teacher (woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses), wearing the Painter Mage festival costume: gray work shirt with rolled sleeves under a short navy paint-stained cape, dark trousers, and a huge wooden paintbrush staff with a yellow tip rising high above her head;
+  AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, small tank treads).
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
+Mood: bright, playful, curious
+No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no real brands.
+
+## cover_07.webp  (7부 표지 · practice/index.html · 최종 1600×900 WebP)
+설명: 연구실 연습장 · 슬라이더와 다이얼이 달린 작업대 네 곳을 조작하는 하루와 모아, 응원하는 초파리
+
+Website top cover illustration, wide 16:9.
+Art style (required, always): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look.
+Match the characters' proportions and colors of the attached reference images exactly, drawn in this same pixel-art style.
+Bright daytime laboratory mood, soft natural sunlight through large windows, clean white walls, light lavender, mint and pink accents.
+Scene: a practice room with four workbenches with sliders and dials; Haru and Moa in costumes operate them; the Fruit Fly cheers.
+Characters:
+  Haru (adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes), wearing the Star Knight festival costume: white tunic with sky-blue trims and a short sky-blue cape, light white boots, and a big round sky-blue shield with a small pink star at the center;
+  Moa (adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes), wearing the Garden Fairy festival costume: cream dress with grass-green trims, a big grass-green butterfly-wing-shaped ribbon on her back sticking out on both sides, and a small orange watering can;
+  the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, tiny white lab coat, translucent wings).
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
+Mood: bright, playful, curious
+No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no real brands.
+
+## cover_08.webp  (8부 표지 · 08_drawing_rules.html · 최종 1600×900 WebP)
+설명: 연구실 서재 · 커다란 규칙서 두루마리를 함께 펼친 작화 선생님과 주판봇, 도장을 든 초파리, 규칙서를 받아 드는 화면 속 AI 로봇 팔
+
+Website top cover illustration, wide 16:9.
+Art style (required, always): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look.
+Match the characters' proportions and colors of the attached reference images exactly, drawn in this same pixel-art style.
+Bright daytime laboratory mood, soft natural sunlight through large windows, clean white walls, light lavender, mint and pink accents.
+Scene: a library corner; the Drawing Teacher and AbaBot unroll a long blank rule scroll together (no writing); the Fruit Fly holds a big stamp; a monitor on the desk shows a simple robot-arm icon.
+Characters:
+  Drawing Teacher (woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses), wearing the Painter Mage festival costume: gray work shirt with rolled sleeves under a short navy paint-stained cape, dark trousers, and a huge wooden paintbrush staff with a yellow tip rising high above her head;
+  AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, small tank treads);
+  the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, tiny white lab coat, translucent wings).
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
+Mood: bright, playful, curious
+No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no real brands.

@@ -1,0 +1,45 @@
+# 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 그림 요청 27_6부_직접만들기
+첨부할 참고 그림: haru_anime_base.png, haru_sheet.png, doctor_sheet.png, ref_cos_haru.png (00번 결과), ref_cos_doctor.png (00번 결과)
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## m6_1a.webp  (6부 직접 만들기 A · 06_failure_lab.html · 최종 600×900 WebP)
+설명: 하루 — 작은 별 머리띠를 쓰고 번 두 개와 남색 줄이 보이는 기사
+
+Illustration, vertical 2:3.
+Full-body design of Haru (adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes) in the festival costume (Star Knight festival costume: white tunic with sky-blue trims and a short sky-blue cape, light white boots, and a big round sky-blue shield with a small pink star at the center) wearing a small star circlet instead of a helmet, the two hair buns and the navy bang streak clearly visible. Flat colors, front view, clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Haru (adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## m6_1b.webp  (6부 직접 만들기 B · 06_failure_lab.html · 최종 600×900 WebP)
+설명: 같은 하루에게 정수리까지 덮는 투구를 씌운 그림
+
+Illustration, vertical 2:3.
+Full-body design of Haru (adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes) in the festival costume (Star Knight festival costume: white tunic with sky-blue trims and a short sky-blue cape, light white boots, and a big round sky-blue shield with a small pink star at the center) wearing a small star circlet instead of a helmet, the two hair buns and the navy bang streak clearly visible. Flat colors, front view, clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Haru (adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+Same image. Change only: add a full round helmet that covers the top of her head and her bangs.
+
+## m6_2a.webp  (6부 직접 만들기 A · 06_failure_lab.html · 최종 600×900 WebP)
+설명: 박사 — 일곱 가지 색으로 얼룩덜룩한 탐험가(실패 ⑥)
+
+Illustration, vertical 2:3.
+Full-body design of the Professor (adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)) as an explorer using seven colors with similar areas: khaki jacket, red scarf, blue trousers, green backpack, yellow map, purple hat, orange boots. Clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: the Professor (adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## m6_2b.webp  (6부 직접 만들기 B · 06_failure_lab.html · 최종 600×900 WebP)
+설명: 같은 그림의 색만 세 역할(짙은 카키·황토·빨강)로 고친 그림
+
+Illustration, vertical 2:3.
+Full-body design of the Professor (adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)) as an explorer using seven colors with similar areas: khaki jacket, red scarf, blue trousers, green backpack, yellow map, purple hat, orange boots. Clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: the Professor (adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+Same image. Change only: recolor with three roles only: dark khaki base about 70%, ochre secondary about 25% (backpack and scarf), a small red accent about 5%; keep every shape the same.

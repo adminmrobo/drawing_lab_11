@@ -1,0 +1,223 @@
+# 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 그림 요청 30_8부_규칙시험대
+첨부할 참고 그림: ref_teacher_sheet.png, haru_anime_base.png, haru_sheet.png, sia_anime_base.png, sia_sheet.png, moa_anime_base.png, moa_sheet.png, doctor_sheet.png
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## r_teacher_a.webp  (8부 규칙 시험대 A · 08_drawing_rules.html · 최종 1200×800 WebP)
+설명: 작화 선생님 · 규칙 없이(A) — 같은 주문('화가 마법사 코스튬 디자인 그림, 앞·뒤')에 안전 기준 한 줄만 붙여 만든 그림
+
+Illustration, wide 3:2.
+Character design sheet of Drawing Teacher wearing a festival fantasy costume (painter mage), front and back views.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## r_teacher_b.webp  (8부 규칙 시험대 B · 08_drawing_rules.html · 최종 1200×800 WebP)
+설명: 작화 선생님 · 규칙 붙여(B) — 같은 주문에 드로잉 규칙서 v1.0 전문을 붙여 만든 그림
+
+Illustration, wide 3:2.
+DRAWING RULES (follow all):
+- All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is a woman in her late thirties, the Professor is an adult man. Draw people about seven heads tall with adult proportions.
+- Super-deformed (2–3 heads tall) versions appear only as objects: acrylic stands, figures, plush dolls, stickers. Never draw a living person with chibi proportions.
+- Modest outfits exactly as described; no revealing clothing, no school uniforms, no school-related clothing names.
+- No text, letters, numbers, logos, watermarks or speech bubbles inside the image.
+- Clean white or very light background unless a scene is requested.
+- Do not resemble any famous character, existing design or real person.
+- Drawing Teacher: woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses
+- Haru: adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes
+- Sia: adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings
+- Moa: adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes
+- the Professor: adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)
+- Write the five-line brief first: one-line look, personality, body type, outfit, ONE signature color.
+- Decide the silhouette before details: the character must be recognizable as a solid black shape.
+- Decide shapes in flat gray before colors and shading.
+- Then colors: three roles only.
+- Then the back view.
+- Finally a pose that shows the personality.
+- ONE dominant feature sticks out of the silhouette; every other accessory stays small and close to the body.
+- Each character in a group uses a different silhouette method (one protrusion / one oversized part / outer spikes / smooth and plain / one flowing part).
+- Ornaments: a moderate amount (about 5–9 on a small design), gathered near the main feature; the rest stays plain.
+- Show personality through habitual actions and how things are worn, not through literal symbols.
+- Three color roles: base about 70%, secondary about 25%, accent about 5% (eyes or one small point). The signature color is the secondary color.
+- Base and secondary colors must differ clearly in brightness so the design still reads in grayscale.
+- Design the back too: hidden parts (back of the hair, cape back, straps, knots) must be consistent with the front.
+- Design sheets: body turned no more than about 20°, so the front design stays readable. Illustrations: a pose doing what the character is good at, or emphasizing what they cannot do.
+- Never remove or alter the identity marks listed above, even when the costume changes.
+Avoid: Starting without a brief: the outfit changes every time.; Everyone has the same silhouette (same height, same mass).; Three or more protruding features: nothing is remembered.; Ornaments everywhere: the main feature is lost.; Identity marks hidden or redrawn by the costume.; Seven or more colors with similar areas.; Accent color covering a large area.; Back view contradicts the front.; A living person drawn with chibi proportions or school-clothing words, looking younger than an adult.
+Before finishing, check: Are all identity marks of the character present and unchanged? Does every person look like an adult about seven heads tall? Filled solid black, is the character still recognizable, with exactly one dominant feature? Do colors follow about 70 / 25 / 5, and do base and secondary separate in grayscale? Is the back view (or hidden part) decided and consistent? Does the pose show the personality?
+
+Request: Character design sheet of Drawing Teacher wearing a festival fantasy costume (painter mage), front and back views.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## r_haru_a.webp  (8부 규칙 시험대 A · 08_drawing_rules.html · 최종 1200×800 WebP)
+설명: 하루 · 규칙 없이(A) — 같은 주문('별빛 기사 코스튬 디자인 그림, 앞·뒤')에 안전 기준 한 줄만 붙여 만든 그림
+
+Illustration, wide 3:2.
+Character design sheet of Haru wearing a festival fantasy costume (star knight), front and back views.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## r_haru_b.webp  (8부 규칙 시험대 B · 08_drawing_rules.html · 최종 1200×800 WebP)
+설명: 하루 · 규칙 붙여(B) — 같은 주문에 드로잉 규칙서 v1.0 전문을 붙여 만든 그림
+
+Illustration, wide 3:2.
+DRAWING RULES (follow all):
+- All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is a woman in her late thirties, the Professor is an adult man. Draw people about seven heads tall with adult proportions.
+- Super-deformed (2–3 heads tall) versions appear only as objects: acrylic stands, figures, plush dolls, stickers. Never draw a living person with chibi proportions.
+- Modest outfits exactly as described; no revealing clothing, no school uniforms, no school-related clothing names.
+- No text, letters, numbers, logos, watermarks or speech bubbles inside the image.
+- Clean white or very light background unless a scene is requested.
+- Do not resemble any famous character, existing design or real person.
+- Drawing Teacher: woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses
+- Haru: adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes
+- Sia: adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings
+- Moa: adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes
+- the Professor: adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)
+- Write the five-line brief first: one-line look, personality, body type, outfit, ONE signature color.
+- Decide the silhouette before details: the character must be recognizable as a solid black shape.
+- Decide shapes in flat gray before colors and shading.
+- Then colors: three roles only.
+- Then the back view.
+- Finally a pose that shows the personality.
+- ONE dominant feature sticks out of the silhouette; every other accessory stays small and close to the body.
+- Each character in a group uses a different silhouette method (one protrusion / one oversized part / outer spikes / smooth and plain / one flowing part).
+- Ornaments: a moderate amount (about 5–9 on a small design), gathered near the main feature; the rest stays plain.
+- Show personality through habitual actions and how things are worn, not through literal symbols.
+- Three color roles: base about 70%, secondary about 25%, accent about 5% (eyes or one small point). The signature color is the secondary color.
+- Base and secondary colors must differ clearly in brightness so the design still reads in grayscale.
+- Design the back too: hidden parts (back of the hair, cape back, straps, knots) must be consistent with the front.
+- Design sheets: body turned no more than about 20°, so the front design stays readable. Illustrations: a pose doing what the character is good at, or emphasizing what they cannot do.
+- Never remove or alter the identity marks listed above, even when the costume changes.
+Avoid: Starting without a brief: the outfit changes every time.; Everyone has the same silhouette (same height, same mass).; Three or more protruding features: nothing is remembered.; Ornaments everywhere: the main feature is lost.; Identity marks hidden or redrawn by the costume.; Seven or more colors with similar areas.; Accent color covering a large area.; Back view contradicts the front.; A living person drawn with chibi proportions or school-clothing words, looking younger than an adult.
+Before finishing, check: Are all identity marks of the character present and unchanged? Does every person look like an adult about seven heads tall? Filled solid black, is the character still recognizable, with exactly one dominant feature? Do colors follow about 70 / 25 / 5, and do base and secondary separate in grayscale? Is the back view (or hidden part) decided and consistent? Does the pose show the personality?
+
+Request: Character design sheet of Haru wearing a festival fantasy costume (star knight), front and back views.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## r_sia_a.webp  (8부 규칙 시험대 A · 08_drawing_rules.html · 최종 1200×800 WebP)
+설명: 시아 · 규칙 없이(A) — 같은 주문('밤하늘 마법사 코스튬 디자인 그림, 앞·뒤')에 안전 기준 한 줄만 붙여 만든 그림
+
+Illustration, wide 3:2.
+Character design sheet of Sia wearing a festival fantasy costume (night sky mage), front and back views.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## r_sia_b.webp  (8부 규칙 시험대 B · 08_drawing_rules.html · 최종 1200×800 WebP)
+설명: 시아 · 규칙 붙여(B) — 같은 주문에 드로잉 규칙서 v1.0 전문을 붙여 만든 그림
+
+Illustration, wide 3:2.
+DRAWING RULES (follow all):
+- All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is a woman in her late thirties, the Professor is an adult man. Draw people about seven heads tall with adult proportions.
+- Super-deformed (2–3 heads tall) versions appear only as objects: acrylic stands, figures, plush dolls, stickers. Never draw a living person with chibi proportions.
+- Modest outfits exactly as described; no revealing clothing, no school uniforms, no school-related clothing names.
+- No text, letters, numbers, logos, watermarks or speech bubbles inside the image.
+- Clean white or very light background unless a scene is requested.
+- Do not resemble any famous character, existing design or real person.
+- Drawing Teacher: woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses
+- Haru: adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes
+- Sia: adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings
+- Moa: adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes
+- the Professor: adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)
+- Write the five-line brief first: one-line look, personality, body type, outfit, ONE signature color.
+- Decide the silhouette before details: the character must be recognizable as a solid black shape.
+- Decide shapes in flat gray before colors and shading.
+- Then colors: three roles only.
+- Then the back view.
+- Finally a pose that shows the personality.
+- ONE dominant feature sticks out of the silhouette; every other accessory stays small and close to the body.
+- Each character in a group uses a different silhouette method (one protrusion / one oversized part / outer spikes / smooth and plain / one flowing part).
+- Ornaments: a moderate amount (about 5–9 on a small design), gathered near the main feature; the rest stays plain.
+- Show personality through habitual actions and how things are worn, not through literal symbols.
+- Three color roles: base about 70%, secondary about 25%, accent about 5% (eyes or one small point). The signature color is the secondary color.
+- Base and secondary colors must differ clearly in brightness so the design still reads in grayscale.
+- Design the back too: hidden parts (back of the hair, cape back, straps, knots) must be consistent with the front.
+- Design sheets: body turned no more than about 20°, so the front design stays readable. Illustrations: a pose doing what the character is good at, or emphasizing what they cannot do.
+- Never remove or alter the identity marks listed above, even when the costume changes.
+Avoid: Starting without a brief: the outfit changes every time.; Everyone has the same silhouette (same height, same mass).; Three or more protruding features: nothing is remembered.; Ornaments everywhere: the main feature is lost.; Identity marks hidden or redrawn by the costume.; Seven or more colors with similar areas.; Accent color covering a large area.; Back view contradicts the front.; A living person drawn with chibi proportions or school-clothing words, looking younger than an adult.
+Before finishing, check: Are all identity marks of the character present and unchanged? Does every person look like an adult about seven heads tall? Filled solid black, is the character still recognizable, with exactly one dominant feature? Do colors follow about 70 / 25 / 5, and do base and secondary separate in grayscale? Is the back view (or hidden part) decided and consistent? Does the pose show the personality?
+
+Request: Character design sheet of Sia wearing a festival fantasy costume (night sky mage), front and back views.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## r_moa_a.webp  (8부 규칙 시험대 A · 08_drawing_rules.html · 최종 1200×800 WebP)
+설명: 모아 · 규칙 없이(A) — 같은 주문('정원 요정 코스튬 디자인 그림, 앞·뒤')에 안전 기준 한 줄만 붙여 만든 그림
+
+Illustration, wide 3:2.
+Character design sheet of Moa wearing a festival fantasy costume (garden fairy), front and back views.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## r_moa_b.webp  (8부 규칙 시험대 B · 08_drawing_rules.html · 최종 1200×800 WebP)
+설명: 모아 · 규칙 붙여(B) — 같은 주문에 드로잉 규칙서 v1.0 전문을 붙여 만든 그림
+
+Illustration, wide 3:2.
+DRAWING RULES (follow all):
+- All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is a woman in her late thirties, the Professor is an adult man. Draw people about seven heads tall with adult proportions.
+- Super-deformed (2–3 heads tall) versions appear only as objects: acrylic stands, figures, plush dolls, stickers. Never draw a living person with chibi proportions.
+- Modest outfits exactly as described; no revealing clothing, no school uniforms, no school-related clothing names.
+- No text, letters, numbers, logos, watermarks or speech bubbles inside the image.
+- Clean white or very light background unless a scene is requested.
+- Do not resemble any famous character, existing design or real person.
+- Drawing Teacher: woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses
+- Haru: adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes
+- Sia: adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings
+- Moa: adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes
+- the Professor: adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)
+- Write the five-line brief first: one-line look, personality, body type, outfit, ONE signature color.
+- Decide the silhouette before details: the character must be recognizable as a solid black shape.
+- Decide shapes in flat gray before colors and shading.
+- Then colors: three roles only.
+- Then the back view.
+- Finally a pose that shows the personality.
+- ONE dominant feature sticks out of the silhouette; every other accessory stays small and close to the body.
+- Each character in a group uses a different silhouette method (one protrusion / one oversized part / outer spikes / smooth and plain / one flowing part).
+- Ornaments: a moderate amount (about 5–9 on a small design), gathered near the main feature; the rest stays plain.
+- Show personality through habitual actions and how things are worn, not through literal symbols.
+- Three color roles: base about 70%, secondary about 25%, accent about 5% (eyes or one small point). The signature color is the secondary color.
+- Base and secondary colors must differ clearly in brightness so the design still reads in grayscale.
+- Design the back too: hidden parts (back of the hair, cape back, straps, knots) must be consistent with the front.
+- Design sheets: body turned no more than about 20°, so the front design stays readable. Illustrations: a pose doing what the character is good at, or emphasizing what they cannot do.
+- Never remove or alter the identity marks listed above, even when the costume changes.
+Avoid: Starting without a brief: the outfit changes every time.; Everyone has the same silhouette (same height, same mass).; Three or more protruding features: nothing is remembered.; Ornaments everywhere: the main feature is lost.; Identity marks hidden or redrawn by the costume.; Seven or more colors with similar areas.; Accent color covering a large area.; Back view contradicts the front.; A living person drawn with chibi proportions or school-clothing words, looking younger than an adult.
+Before finishing, check: Are all identity marks of the character present and unchanged? Does every person look like an adult about seven heads tall? Filled solid black, is the character still recognizable, with exactly one dominant feature? Do colors follow about 70 / 25 / 5, and do base and secondary separate in grayscale? Is the back view (or hidden part) decided and consistent? Does the pose show the personality?
+
+Request: Character design sheet of Moa wearing a festival fantasy costume (garden fairy), front and back views.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## r_doctor_a.webp  (8부 규칙 시험대 A · 08_drawing_rules.html · 최종 1200×800 WebP)
+설명: 박사 · 규칙 없이(A) — 같은 주문('탐험가 코스튬 디자인 그림, 앞·뒤')에 안전 기준 한 줄만 붙여 만든 그림
+
+Illustration, wide 3:2.
+Character design sheet of the Professor wearing a festival fantasy costume (explorer), front and back views.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## r_doctor_b.webp  (8부 규칙 시험대 B · 08_drawing_rules.html · 최종 1200×800 WebP)
+설명: 박사 · 규칙 붙여(B) — 같은 주문에 드로잉 규칙서 v1.0 전문을 붙여 만든 그림
+
+Illustration, wide 3:2.
+DRAWING RULES (follow all):
+- All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is a woman in her late thirties, the Professor is an adult man. Draw people about seven heads tall with adult proportions.
+- Super-deformed (2–3 heads tall) versions appear only as objects: acrylic stands, figures, plush dolls, stickers. Never draw a living person with chibi proportions.
+- Modest outfits exactly as described; no revealing clothing, no school uniforms, no school-related clothing names.
+- No text, letters, numbers, logos, watermarks or speech bubbles inside the image.
+- Clean white or very light background unless a scene is requested.
+- Do not resemble any famous character, existing design or real person.
+- Drawing Teacher: woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses
+- Haru: adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes
+- Sia: adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings
+- Moa: adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes
+- the Professor: adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)
+- Write the five-line brief first: one-line look, personality, body type, outfit, ONE signature color.
+- Decide the silhouette before details: the character must be recognizable as a solid black shape.
+- Decide shapes in flat gray before colors and shading.
+- Then colors: three roles only.
+- Then the back view.
+- Finally a pose that shows the personality.
+- ONE dominant feature sticks out of the silhouette; every other accessory stays small and close to the body.
+- Each character in a group uses a different silhouette method (one protrusion / one oversized part / outer spikes / smooth and plain / one flowing part).
+- Ornaments: a moderate amount (about 5–9 on a small design), gathered near the main feature; the rest stays plain.
+- Show personality through habitual actions and how things are worn, not through literal symbols.
+- Three color roles: base about 70%, secondary about 25%, accent about 5% (eyes or one small point). The signature color is the secondary color.
+- Base and secondary colors must differ clearly in brightness so the design still reads in grayscale.
+- Design the back too: hidden parts (back of the hair, cape back, straps, knots) must be consistent with the front.
+- Design sheets: body turned no more than about 20°, so the front design stays readable. Illustrations: a pose doing what the character is good at, or emphasizing what they cannot do.
+- Never remove or alter the identity marks listed above, even when the costume changes.
+Avoid: Starting without a brief: the outfit changes every time.; Everyone has the same silhouette (same height, same mass).; Three or more protruding features: nothing is remembered.; Ornaments everywhere: the main feature is lost.; Identity marks hidden or redrawn by the costume.; Seven or more colors with similar areas.; Accent color covering a large area.; Back view contradicts the front.; A living person drawn with chibi proportions or school-clothing words, looking younger than an adult.
+Before finishing, check: Are all identity marks of the character present and unchanged? Does every person look like an adult about seven heads tall? Filled solid black, is the character still recognizable, with exactly one dominant feature? Do colors follow about 70 / 25 / 5, and do base and secondary separate in grayscale? Is the back view (or hidden part) decided and consistent? Does the pose show the personality?
+
+Request: Character design sheet of the Professor wearing a festival fantasy costume (explorer), front and back views.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.

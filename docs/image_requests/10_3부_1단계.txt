@@ -1,0 +1,53 @@
+# 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 그림 요청 10_3부_1단계
+첨부할 참고 그림: ref_teacher_sheet.png, haru_anime_base.png, haru_sheet.png, sia_anime_base.png, sia_sheet.png, moa_anime_base.png, moa_sheet.png, doctor_sheet.png, ref_cos_teacher.png (00번 결과), ref_cos_haru.png (00번 결과), ref_cos_sia.png (00번 결과), ref_cos_moa.png (00번 결과), ref_cos_doctor.png (00번 결과)
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## b3_1_teacher.webp  (3부 1단계 · 03_shape.html · 최종 600×900 WebP)
+설명: 작화 선생님의 화가 마법사 조형 정리 — 색과 그림자 없이 회색 한 가지로 칠한 전신, 소매·치마 길이·장식 모양 같은 세부만 선으로 정리한 그림
+
+Illustration, vertical 2:3.
+Shape study of Drawing Teacher (woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses) in the festival costume (Painter Mage festival costume: gray work shirt with rolled sleeves under a short navy paint-stained cape, dark trousers, and a huge wooden paintbrush staff with a yellow tip rising high above her head): full body, front view, everything filled with a single flat mid-gray, no colors, no shading, clean outlines only showing the costume details (sleeves, hem length, ornaments, the giant paintbrush staff above the head). Clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Drawing Teacher (woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## b3_1_haru.webp  (3부 1단계 · 03_shape.html · 최종 600×900 WebP)
+설명: 하루의 별빛 기사 조형 정리 — 색과 그림자 없이 회색 한 가지로 칠한 전신, 소매·치마 길이·장식 모양 같은 세부만 선으로 정리한 그림
+
+Illustration, vertical 2:3.
+Shape study of Haru (adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes) in the festival costume (Star Knight festival costume: white tunic with sky-blue trims and a short sky-blue cape, light white boots, and a big round sky-blue shield with a small pink star at the center): full body, front view, everything filled with a single flat mid-gray, no colors, no shading, clean outlines only showing the costume details (sleeves, hem length, ornaments, the oversized round shield). Clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Haru (adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## b3_1_sia.webp  (3부 1단계 · 03_shape.html · 최종 600×900 WebP)
+설명: 시아의 밤하늘 마법사 조형 정리 — 색과 그림자 없이 회색 한 가지로 칠한 전신, 소매·치마 길이·장식 모양 같은 세부만 선으로 정리한 그림
+
+Illustration, vertical 2:3.
+Shape study of Sia (adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings) in the festival costume (Night Sky Mage festival costume: a smooth floor-length black cape with silver lining and tiny silver stars on the inside, a simple black dress, one small violet gem at the collar, no other ornaments): full body, front view, everything filled with a single flat mid-gray, no colors, no shading, clean outlines only showing the costume details (sleeves, hem length, ornaments, the smooth floor-length cape). Clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Sia (adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## b3_1_moa.webp  (3부 1단계 · 03_shape.html · 최종 600×900 WebP)
+설명: 모아의 정원 요정 조형 정리 — 색과 그림자 없이 회색 한 가지로 칠한 전신, 소매·치마 길이·장식 모양 같은 세부만 선으로 정리한 그림
+
+Illustration, vertical 2:3.
+Shape study of Moa (adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes) in the festival costume (Garden Fairy festival costume: cream dress with grass-green trims, a big grass-green butterfly-wing-shaped ribbon on her back sticking out on both sides, and a small orange watering can): full body, front view, everything filled with a single flat mid-gray, no colors, no shading, clean outlines only showing the costume details (sleeves, hem length, ornaments, the butterfly-wing ribbon on the back). Clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Moa (adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## b3_1_doctor.webp  (3부 1단계 · 03_shape.html · 최종 600×900 WebP)
+설명: 박사의 탐험가 조형 정리 — 색과 그림자 없이 회색 한 가지로 칠한 전신, 소매·치마 길이·장식 모양 같은 세부만 선으로 정리한 그림
+
+Illustration, vertical 2:3.
+Shape study of the Professor (adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)) in the festival costume (Explorer festival costume: dark khaki explorer jacket and trousers, a big ochre backpack, a walking stick, and one long red-and-ochre scarf flowing in the wind): full body, front view, everything filled with a single flat mid-gray, no colors, no shading, clean outlines only showing the costume details (sleeves, hem length, ornaments, the long flowing scarf). Clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: the Professor (adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.

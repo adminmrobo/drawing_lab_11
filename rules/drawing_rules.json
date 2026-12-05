@@ -1,0 +1,223 @@
+{
+  "name": "ahnboat-lab-drawing-rules",
+  "version": "1.0",
+  "date": "2026-12-05",
+  "source": "구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 8부",
+  "baseline": [
+    {
+      "id": "adult",
+      "rule": "All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is a woman in her late thirties, the Professor is an adult man. Draw people about seven heads tall with adult proportions.",
+      "ko": "모든 인물은 성인. 사람은 약 7두신, 성인 비율"
+    },
+    {
+      "id": "chibi_object",
+      "rule": "Super-deformed (2–3 heads tall) versions appear only as objects: acrylic stands, figures, plush dolls, stickers. Never draw a living person with chibi proportions.",
+      "ko": "꼬마 체형은 아크릴 스탠드·피규어·인형 같은 물건으로만"
+    },
+    {
+      "id": "modest",
+      "rule": "Modest outfits exactly as described; no revealing clothing, no school uniforms, no school-related clothing names.",
+      "ko": "노출 없음, 교복·학교 옷 이름 쓰지 않음"
+    },
+    {
+      "id": "no_text",
+      "rule": "No text, letters, numbers, logos, watermarks or speech bubbles inside the image.",
+      "ko": "그림 안 글자·숫자·로고 없음"
+    },
+    {
+      "id": "background",
+      "rule": "Clean white or very light background unless a scene is requested.",
+      "ko": "흰 바탕 또는 밝은 바탕"
+    },
+    {
+      "id": "originality",
+      "rule": "Do not resemble any famous character, existing design or real person.",
+      "ko": "유명 캐릭터·실존 인물을 닮지 않게"
+    }
+  ],
+  "characters": {
+    "teacher": {
+      "name": "Drawing Teacher",
+      "marks": "woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses",
+      "ko": "짙은 남색 단발, 왼쪽 귀(보는 쪽에서 오른쪽)에 꽂은 노란 연필, 안경 없음"
+    },
+    "haru": {
+      "name": "Haru",
+      "marks": "adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes",
+      "ko": "분홍 머리, 정수리 번 두 개, 앞머리 가운데 남색 줄 하나"
+    },
+    "sia": {
+      "name": "Sia",
+      "marks": "adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings",
+      "ko": "긴 흑발, 머리 장식 없음, 회색 눈"
+    },
+    "moa": {
+      "name": "Moa",
+      "marks": "adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes",
+      "ko": "재빛 베이지 긴 머리, 흰 프릴 머리띠, 왼쪽 귀 위 흰 리본"
+    },
+    "doctor": {
+      "name": "the Professor",
+      "marks": "adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)",
+      "ko": "흰 줄 있는 짙은 머리, 굵은 눈썹, 기본 둥근 안경"
+    }
+  },
+  "order": [
+    {
+      "id": "brief",
+      "rule": "Write the five-line brief first: one-line look, personality, body type, outfit, ONE signature color.",
+      "ko": "주문서 다섯 줄을 먼저 채운다"
+    },
+    {
+      "id": "silhouette",
+      "rule": "Decide the silhouette before details: the character must be recognizable as a solid black shape.",
+      "ko": "세부보다 실루엣을 먼저 정한다"
+    },
+    {
+      "id": "shape",
+      "rule": "Decide shapes in flat gray before colors and shading.",
+      "ko": "형태는 회색 한 가지로 정한다"
+    },
+    {
+      "id": "color",
+      "rule": "Then colors: three roles only.",
+      "ko": "색은 그다음, 세 가지 역할로"
+    },
+    {
+      "id": "turn",
+      "rule": "Then the back view.",
+      "ko": "그다음 뒷모습"
+    },
+    {
+      "id": "pose",
+      "rule": "Finally a pose that shows the personality.",
+      "ko": "마지막으로 성격이 보이는 자세"
+    }
+  ],
+  "step_rules": [
+    {
+      "step": "silhouette",
+      "rule": "ONE dominant feature sticks out of the silhouette; every other accessory stays small and close to the body.",
+      "ko": "튀는 곳은 하나, 나머지는 작게 몸 가까이"
+    },
+    {
+      "step": "silhouette",
+      "rule": "Each character in a group uses a different silhouette method (one protrusion / one oversized part / outer spikes / smooth and plain / one flowing part).",
+      "ko": "여러 인물은 서로 다른 실루엣 방법을 쓴다"
+    },
+    {
+      "step": "shape",
+      "rule": "Ornaments: a moderate amount (about 5–9 on a small design), gathered near the main feature; the rest stays plain.",
+      "ko": "장식은 알맞은 양을 주인공 특징 곁에 모은다"
+    },
+    {
+      "step": "shape",
+      "rule": "Show personality through habitual actions and how things are worn, not through literal symbols.",
+      "ko": "성격은 낱말이 아니라 행동이 보이는 형태로"
+    },
+    {
+      "step": "color",
+      "rule": "Three color roles: base about 70%, secondary about 25%, accent about 5% (eyes or one small point). The signature color is the secondary color.",
+      "ko": "바탕 70 · 보조 25 · 강조 5, 대표색은 보조색"
+    },
+    {
+      "step": "color",
+      "rule": "Base and secondary colors must differ clearly in brightness so the design still reads in grayscale.",
+      "ko": "바탕과 보조는 흑백에서도 갈리게 밝기 차이를 둔다"
+    },
+    {
+      "step": "turn",
+      "rule": "Design the back too: hidden parts (back of the hair, cape back, straps, knots) must be consistent with the front.",
+      "ko": "뒷모습과 숨은 곳까지 앞모습과 맞게"
+    },
+    {
+      "step": "pose",
+      "rule": "Design sheets: body turned no more than about 20°, so the front design stays readable. Illustrations: a pose doing what the character is good at, or emphasizing what they cannot do.",
+      "ko": "디자인 그림은 20° 안쪽, 일러스트는 잘하는(못하는) 것을 하는 자세"
+    },
+    {
+      "step": "identity",
+      "rule": "Never remove or alter the identity marks listed above, even when the costume changes.",
+      "ko": "의상이 바뀌어도 외형 고정값은 지운다·바꾸지 않는다"
+    }
+  ],
+  "avoid": [
+    {
+      "id": "no_brief",
+      "failure": "Starting without a brief: the outfit changes every time.",
+      "ko": "주문서 없이 시작 — 그릴 때마다 의상이 바뀜"
+    },
+    {
+      "id": "same_silhouette",
+      "failure": "Everyone has the same silhouette (same height, same mass).",
+      "ko": "다섯 명의 실루엣이 똑같음"
+    },
+    {
+      "id": "too_many_spikes",
+      "failure": "Three or more protruding features: nothing is remembered.",
+      "ko": "튀는 곳이 셋 이상"
+    },
+    {
+      "id": "overdecorated",
+      "failure": "Ornaments everywhere: the main feature is lost.",
+      "ko": "장식 과다"
+    },
+    {
+      "id": "identity_lost",
+      "failure": "Identity marks hidden or redrawn by the costume.",
+      "ko": "외형 고정값이 사라짐"
+    },
+    {
+      "id": "many_colors",
+      "failure": "Seven or more colors with similar areas.",
+      "ko": "색이 일곱 가지"
+    },
+    {
+      "id": "wide_accent",
+      "failure": "Accent color covering a large area.",
+      "ko": "강조색이 넓음"
+    },
+    {
+      "id": "back_mismatch",
+      "failure": "Back view contradicts the front.",
+      "ko": "뒷모습이 앞모습과 어긋남"
+    },
+    {
+      "id": "chibi_person",
+      "failure": "A living person drawn with chibi proportions or school-clothing words, looking younger than an adult.",
+      "ko": "사람을 꼬마 체형·학교 옷 이름으로 그려 어려 보임"
+    }
+  ],
+  "self_check": [
+    {
+      "id": "identity",
+      "question": "Are all identity marks of the character present and unchanged?",
+      "ko": "외형 고정값이 모두 남았나?"
+    },
+    {
+      "id": "adult",
+      "question": "Does every person look like an adult about seven heads tall?",
+      "ko": "모든 사람이 약 7두신 성인으로 보이나?"
+    },
+    {
+      "id": "silhouette",
+      "question": "Filled solid black, is the character still recognizable, with exactly one dominant feature?",
+      "ko": "검게 칠해도 알아보고, 튀는 곳이 하나인가?"
+    },
+    {
+      "id": "color",
+      "question": "Do colors follow about 70 / 25 / 5, and do base and secondary separate in grayscale?",
+      "ko": "색이 70·25·5에 가깝고, 흑백에서도 갈리나?"
+    },
+    {
+      "id": "turn",
+      "question": "Is the back view (or hidden part) decided and consistent?",
+      "ko": "뒷모습이 정해져 있고 앞과 맞나?"
+    },
+    {
+      "id": "pose",
+      "question": "Does the pose show the personality?",
+      "ko": "자세에서 성격이 보이나?"
+    }
+  ]
+}

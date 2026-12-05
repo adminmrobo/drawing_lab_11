@@ -1,0 +1,53 @@
+# 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 그림 요청 17_4부_4단계
+첨부할 참고 그림: ref_teacher_sheet.png, haru_anime_base.png, haru_sheet.png, sia_anime_base.png, sia_sheet.png, moa_anime_base.png, moa_sheet.png, doctor_sheet.png, ref_cos_teacher.png (00번 결과), ref_cos_haru.png (00번 결과), ref_cos_sia.png (00번 결과), ref_cos_moa.png (00번 결과), ref_cos_doctor.png (00번 결과)
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## b4_4_teacher.webp  (4부 4단계 · 04_color.html · 최종 600×900 WebP)
+설명: 작화 선생님의 화가 마법사 — 넓은 부위의 색을 바꿔 3색 비율을 다시 맞춘 완성 배색 전신
+
+Illustration, vertical 2:3.
+Final flat-color design of Drawing Teacher (woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses) in the festival costume (Painter Mage festival costume: gray work shirt with rolled sleeves under a short navy paint-stained cape, dark trousers, and a huge wooden paintbrush staff with a yellow tip rising high above her head) after rebalancing: the largest garment area switched to the base color so the palette reads clearly as about 70% base, 25% secondary, 5% accent. Clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Drawing Teacher (woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## b4_4_haru.webp  (4부 4단계 · 04_color.html · 최종 600×900 WebP)
+설명: 하루의 별빛 기사 — 넓은 부위의 색을 바꿔 3색 비율을 다시 맞춘 완성 배색 전신
+
+Illustration, vertical 2:3.
+Final flat-color design of Haru (adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes) in the festival costume (Star Knight festival costume: white tunic with sky-blue trims and a short sky-blue cape, light white boots, and a big round sky-blue shield with a small pink star at the center) after rebalancing: the largest garment area switched to the base color so the palette reads clearly as about 70% base, 25% secondary, 5% accent. Clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Haru (adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## b4_4_sia.webp  (4부 4단계 · 04_color.html · 최종 600×900 WebP)
+설명: 시아의 밤하늘 마법사 — 넓은 부위의 색을 바꿔 3색 비율을 다시 맞춘 완성 배색 전신
+
+Illustration, vertical 2:3.
+Final flat-color design of Sia (adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings) in the festival costume (Night Sky Mage festival costume: a smooth floor-length black cape with silver lining and tiny silver stars on the inside, a simple black dress, one small violet gem at the collar, no other ornaments) after rebalancing: the largest garment area switched to the base color so the palette reads clearly as about 70% base, 25% secondary, 5% accent. Clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Sia (adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## b4_4_moa.webp  (4부 4단계 · 04_color.html · 최종 600×900 WebP)
+설명: 모아의 정원 요정 — 넓은 부위의 색을 바꿔 3색 비율을 다시 맞춘 완성 배색 전신
+
+Illustration, vertical 2:3.
+Final flat-color design of Moa (adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes) in the festival costume (Garden Fairy festival costume: cream dress with grass-green trims, a big grass-green butterfly-wing-shaped ribbon on her back sticking out on both sides, and a small orange watering can) after rebalancing: the largest garment area switched to the base color so the palette reads clearly as about 70% base, 25% secondary, 5% accent. Clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Moa (adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## b4_4_doctor.webp  (4부 4단계 · 04_color.html · 최종 600×900 WebP)
+설명: 박사의 탐험가 — 넓은 부위의 색을 바꿔 3색 비율을 다시 맞춘 완성 배색 전신
+
+Illustration, vertical 2:3.
+Final flat-color design of the Professor (adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)) in the festival costume (Explorer festival costume: dark khaki explorer jacket and trousers, a big ochre backpack, a walking stick, and one long red-and-ochre scarf flowing in the wind) after rebalancing: the largest garment area switched to the base color so the palette reads clearly as about 70% base, 25% secondary, 5% accent. Clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: the Professor (adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.

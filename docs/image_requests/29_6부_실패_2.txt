@@ -1,0 +1,47 @@
+# 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 그림 요청 29_6부_실패_2
+첨부할 참고 그림: haru_anime_base.png, haru_sheet.png, doctor_sheet.png, sia_anime_base.png, sia_sheet.png, ref_cos_haru.png (00번 결과), ref_cos_sia.png (00번 결과), ref_cos_doctor.png (00번 결과)
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## f5_identity.webp  (6부 실패 그림 · 06_failure_lab.html · 최종 600×900 WebP)
+설명: 둥근 투구가 정수리를 덮어 하루의 번 두 개와 앞머리 남색 줄이 보이지 않는 기사
+
+Illustration, vertical 2:3.
+Full-body design of Haru as a star knight wearing a full round helmet that completely covers the top of her head and her bangs (so her two hair buns and the navy bang streak are hidden).
+This is an intentional design failure for a teaching page; keep everything else clean and well drawn.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Haru (adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## f6_colors.webp  (6부 실패 그림 · 06_failure_lab.html · 최종 600×900 WebP)
+설명: 일곱 가지 색이 비슷한 면적으로 칠해져 얼룩덜룩한 박사의 탐험가 차림
+
+Illustration, vertical 2:3.
+Full-body design of the Professor as an explorer using seven colors with similar areas: khaki jacket, red scarf, blue trousers, green backpack, yellow map, purple hat, orange boots.
+This is an intentional design failure for a teaching page; keep everything else clean and well drawn.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: the Professor (adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## f7_accent.webp  (6부 실패 그림 · 06_failure_lab.html · 최종 600×900 WebP)
+설명: 망토 전체가 보라로 칠해져 검정 대표색이 머리카락에만 남은 시아
+
+Illustration, vertical 2:3.
+Full-body design of Sia as a night sky mage where violet covers the whole cape and dress, and black remains only in her hair.
+This is an intentional design failure for a teaching page; keep everything else clean and well drawn.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Sia (adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## f8_back.webp  (6부 실패 그림 · 06_failure_lab.html · 최종 1200×675 WebP)
+설명: 앞모습에는 배낭 끈이 있는데 뒷모습에는 배낭이 없고 스카프도 반대쪽으로 떨어진 박사
+
+Illustration, wide 16:9.
+Front and back views of the Professor in his explorer costume side by side, inconsistent on purpose: the front view shows backpack straps and the scarf on his left, but the back view has no backpack and the scarf falls on the other side.
+This is an intentional design failure for a teaching page; keep everything else clean and well drawn.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: the Professor (adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.

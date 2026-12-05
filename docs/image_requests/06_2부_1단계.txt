@@ -1,0 +1,48 @@
+# 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 그림 요청 06_2부_1단계
+첨부할 참고 그림: ref_teacher_sheet.png, haru_anime_base.png, haru_sheet.png, sia_anime_base.png, sia_sheet.png, moa_anime_base.png, moa_sheet.png, doctor_sheet.png, ref_cos_teacher.png (00번 결과), ref_cos_haru.png (00번 결과), ref_cos_sia.png (00번 결과), ref_cos_moa.png (00번 결과), ref_cos_doctor.png (00번 결과)
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## b2_1_teacher.webp  (2부 1단계 · 02_silhouette.html · 최종 1200×800 WebP)
+설명: 작화 선생님의 실루엣 비교 — 왼쪽은 평소 옷을 입은 작화 선생님의 검은 실루엣, 오른쪽은 화가 마법사 코스튬을 입은 검은 실루엣
+
+Illustration, wide 3:2. Two solid black silhouettes of Drawing Teacher (woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses) side by side on a white background: left, wearing her/his everyday lab outfit; right, wearing the festival costume (Painter Mage festival costume: gray work shirt with rolled sleeves under a short navy paint-stained cape, dark trousers, and a huge wooden paintbrush staff with a yellow tip rising high above her head). Pure flat black shapes with no inner lines, the identity hair shapes still readable in the outline.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Drawing Teacher (woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## b2_1_haru.webp  (2부 1단계 · 02_silhouette.html · 최종 1200×800 WebP)
+설명: 하루의 실루엣 비교 — 왼쪽은 평소 옷을 입은 하루의 검은 실루엣, 오른쪽은 별빛 기사 코스튬을 입은 검은 실루엣
+
+Illustration, wide 3:2. Two solid black silhouettes of Haru (adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes) side by side on a white background: left, wearing her/his everyday lab outfit; right, wearing the festival costume (Star Knight festival costume: white tunic with sky-blue trims and a short sky-blue cape, light white boots, and a big round sky-blue shield with a small pink star at the center). Pure flat black shapes with no inner lines, the identity hair shapes still readable in the outline.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Haru (adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## b2_1_sia.webp  (2부 1단계 · 02_silhouette.html · 최종 1200×800 WebP)
+설명: 시아의 실루엣 비교 — 왼쪽은 평소 옷을 입은 시아의 검은 실루엣, 오른쪽은 밤하늘 마법사 코스튬을 입은 검은 실루엣
+
+Illustration, wide 3:2. Two solid black silhouettes of Sia (adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings) side by side on a white background: left, wearing her/his everyday lab outfit; right, wearing the festival costume (Night Sky Mage festival costume: a smooth floor-length black cape with silver lining and tiny silver stars on the inside, a simple black dress, one small violet gem at the collar, no other ornaments). Pure flat black shapes with no inner lines, the identity hair shapes still readable in the outline.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Sia (adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## b2_1_moa.webp  (2부 1단계 · 02_silhouette.html · 최종 1200×800 WebP)
+설명: 모아의 실루엣 비교 — 왼쪽은 평소 옷을 입은 모아의 검은 실루엣, 오른쪽은 정원 요정 코스튬을 입은 검은 실루엣
+
+Illustration, wide 3:2. Two solid black silhouettes of Moa (adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes) side by side on a white background: left, wearing her/his everyday lab outfit; right, wearing the festival costume (Garden Fairy festival costume: cream dress with grass-green trims, a big grass-green butterfly-wing-shaped ribbon on her back sticking out on both sides, and a small orange watering can). Pure flat black shapes with no inner lines, the identity hair shapes still readable in the outline.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Moa (adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## b2_1_doctor.webp  (2부 1단계 · 02_silhouette.html · 최종 1200×800 WebP)
+설명: 박사의 실루엣 비교 — 왼쪽은 평소 옷을 입은 박사의 검은 실루엣, 오른쪽은 탐험가 코스튬을 입은 검은 실루엣
+
+Illustration, wide 3:2. Two solid black silhouettes of the Professor (adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)) side by side on a white background: left, wearing her/his everyday lab outfit; right, wearing the festival costume (Explorer festival costume: dark khaki explorer jacket and trousers, a big ochre backpack, a walking stick, and one long red-and-ochre scarf flowing in the wind). Pure flat black shapes with no inner lines, the identity hair shapes still readable in the outline.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: the Professor (adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
