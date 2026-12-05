@@ -207,3 +207,38 @@ P.p6_diag=function(h){function up(){var i=+rv(h,'f'),at=M.FAILAT[i];var s=svgOf(
     el('rect',{x:20,y:y,width:600,height:40,rx:8,fill:k===at?'#fdeceb':'#fbfcfd',stroke:col,'stroke-width':k===at?2:1},s);ktxt(s,34,y+25,d,{size:12.5,fill:k>at?'#9aa5b1':C.ink,weight:k===at?700:'normal'});ktxt(s,606,y+25,st,{size:12,anchor:'end',fill:col,weight:700});});
   out(h).innerHTML='이 사례는 <b>'+M.DIAG[at].split(' — ')[0]+'</b>에서 처음 걸립니다. 아래 실패 카드에서 그림과 고치는 문장 조각을 확인하세요.';}
   allIn(h,up);up();};
+
+/* 9부 다음 버전 — v1/v2 인형: v2는 선을 가늘게, 메아리 디테일을 고정값 색으로, 팔·손 자세 */
+function figV(s,cx,by,H,who,v2,o){o=o||{};var q={who:who,costume:true,mode:'color'};if(v2){q.deco=o.deco==null?8:o.deco;q.pose=o.pose||'good';q.turn=o.turn==null?10:o.turn;}else{q.deco=4;}
+  for(var k in o)if(k!=='deco'&&k!=='pose'&&k!=='turn')q[k]=o[k];var g=figArt(s,cx,by,H,q);
+  if(v2&&o.echo){var hd=H/7,rr=rng(3);for(var i=0;i<o.echo;i++){var x=cx+(rr()-0.5)*hd*1.1,y=by-H+hd*(1.6+rr()*2.6);el('path',{d:'M'+P2(x,y-hd*0.12)+' L'+P2(x+hd*0.1,y+hd*0.1)+' L'+P2(x-hd*0.1,y+hd*0.1)+'Z',fill:HAIRC[who]||'#e78aa8',stroke:'#3a3f47','stroke-width':0.8},s);}}
+  return g;}
+function keepScore(kept){var t=0;M.KEEP.forEach(function(k){if(kept[k[0]])t+=k[2];});return Math.round(t*1000)/1000;}
+P.p9_keep=function(h){function up(){var k=whoSel(h),kept={};M.KEEP.forEach(function(q){kept[q[0]]=rv(h,'k_'+q[0]);});var sc=keepScore(kept),v2=rv(h,'v2');var s=svgOf(h,640,320);bg(s,640,320);
+  figV(s,100,300,260,k,false);ktxt(s,100,316,'v1',{size:12,anchor:'middle'});
+  var meth=M.COSTUME[k][2],o={};if(!kept.fixed)o.who='none';if(!kept.sil){o.parts={};o.parts[meth]=false;o.parts[meth==='top'?'big':'top']=true;}if(!kept.color)o.pal=['#8a5cc7','#3b8f6a','#f2c230'];
+  var who2=kept.fixed?k:'none';figV(s,250,300,260,who2,v2,Object.assign(o,{echo:v2?2:0}));ktxt(s,250,316,v2?'v2':'v1 그대로',{size:12,anchor:'middle'});
+  M.KEEP.forEach(function(q,i){var y=60+i*34;el('rect',{x:360,y:y,width:22,height:22,rx:4,fill:kept[q[0]]?C.teal:'#eef2f6'},s);ktxt(s,392,y+16,q[1]+' ('+q[2]+')',{size:12.5,fill:kept[q[0]]?C.ink:C.muted});});
+  ktxt(s,360,230,'같은 캐릭터 점수 '+num(sc,2),{size:16,fill:sc>=M.KEEP_OK?C.green:C.red,weight:700});ktxt(s,360,256,sc>=M.KEEP_OK?'→ 같은 캐릭터의 다음 버전':'→ 다른 캐릭터로 읽힘',{size:13,fill:sc>=M.KEEP_OK?C.green:C.red});
+  out(h).innerHTML='지킨 것의 무게를 더하면 <b>'+num(sc,2)+'</b>입니다(0.8 이상이면 같은 캐릭터, 예시 기준). 바꿀 것(선·디테일·다리 차림·팔과 손)은 점수를 깎지 않습니다.';}
+  allIn(h,up);up();};
+P.p9_echo=function(h){function up(){var k=whoSel(h),e=+rv(h,'e');var s=svgOf(h,640,320);bg(s,640,320);figV(s,140,305,280,k,true,{echo:e,deco:M.V2_DETAILS-e});
+  var st=e<M.ECHO_LO?['따로 논다',C.orange]:e>M.ECHO_HI?['단조롭다',C.red]:['한 사람으로 묶인다',C.green];
+  el('rect',{x:300,y:110,width:320,height:22,fill:'#eef2f6',rx:4},s);el('rect',{x:300+M.ECHO_LO*40,y:110,width:(M.ECHO_HI-M.ECHO_LO)*40,height:22,fill:'#d7efe2',rx:4},s);el('circle',{cx:300+e*40,cy:121,r:9,fill:st[1]},s);
+  ktxt(s,300,95,'새 디테일 8개 가운데 메아리 '+e+'개 (알맞은 범위 '+M.ECHO_LO+'~'+M.ECHO_HI+', 예시)',{size:12.5,fill:C.ink});ktxt(s,300,170,st[0],{size:20,fill:st[1],weight:700});
+  ktxt(s,300,210,NM(k)+'의 v2 메아리 '+M.ECHO[k].length+'개:',{size:12.5,fill:C.ink,weight:700});M.ECHO[k].forEach(function(q,i){ktxt(s,300,234+i*20,'· '+q,{size:12,fill:C.ink});});
+  out(h).innerHTML='세모 표시가 고정값의 색을 되풀이한 메아리 디테일입니다. '+(k==='sia'?'시아는 실루엣 방법이 "반대로 매끈하게"라 일부러 하나만 둡니다.':'메아리가 고정값과 이어져, 디테일이 늘어도 한 사람으로 묶여 보입니다.');}
+  allIn(h,up);up();};
+P.p9_pose=function(h){function up(){var k=whoSel(h),p=rv(h,'p'),q=M.POSE3[p],f=Math.cos(rad(q[1]));var s=svgOf(h,640,320);bg(s,640,320);
+  figV(s,140,305,280,k,true,{echo:2,pose:p==='stand'?'stand':'good',turn:q[1]});ktxt(s,290,60,NM(k)+' — '+q[0],{size:14,fill:C.ink,weight:700});
+  if(p!=='stand')wtxt(s,290,88,'팔·손: '+M.POSE2[k],26,18,{size:12.5,fill:C.ink});
+  for(var i=0;i<10;i++)el('circle',{cx:300+i*28,cy:150,r:10,fill:i<q[2]?C.teal:'#e3e8ee'},s);ktxt(s,290,188,'성격 읽힘 '+q[2]+'/10 (예시)',{size:12.5,fill:C.ink});
+  ktxt(s,290,226,'앞면 너비 cos '+q[1]+'° = '+num(f,3),{size:14,fill:f>=M.FRONT_OK?C.green:C.red,weight:700});
+  out(h).innerHTML=(f>=M.FRONT_OK&&q[2]>=7?verdict(true,'디자인도 보이고 성격도 보입니다.'):f<M.FRONT_OK?verdict(false,'성격은 보이지만 앞면이 눌려 디자인 그림으로는 쓰기 어렵습니다.'):verdict(false,'디자인은 보이지만 성격이 잘 안 보입니다.'));}
+  allIn(h,up);up();};
+P.p9_diff=function(h){function up(){var k=whoSel(h),bad=rv(h,'bad'),n=0;M.CHANGE.forEach(function(c){if(rv(h,'c_'+c[0]))n++;});var s=svgOf(h,640,330);bg(s,640,330);
+  ktxt(s,14,24,'v1',{size:12,fill:C.muted,weight:700});ktxt(s,14,184,'v2',{size:12,fill:C.ink,weight:700});
+  M.MODELS.forEach(function(w,i){var cx=80+i*120;figV(s,cx,150,130,w,false);var o={echo:2};if(w===k){o.deco=n>=2?8:4;if(bad){var m=M.COSTUME[w][2];o.parts={};o.parts[m]=false;o.parts[m==='top'?'big':'top']=true;}}
+    figV(s,cx,312,140,w,w!==k||n>0,o);ktxt(s,cx,326,NM(w),{size:11,anchor:'middle',fill:w===k?C.orange:C.muted,weight:w===k?700:'normal'});});
+  var sc=bad?0.7:1.0;out(h).innerHTML='<b>'+NM(k)+'</b> — 바꾼 곳 <b>'+n+'/4</b>, 지킨 점수 <b>'+num(sc,1)+'</b>. '+(bad?verdict(false,'실루엣 주인공 특징까지 바꿔 두 줄 비교에서 혼자 다른 캐릭터처럼 보입니다.'):n===4?verdict(true,'다른 네 명과 같은 크기만큼 다듬어졌습니다.'):'다른 네 명은 네 가지를 모두 다듬었습니다. 나머지도 체크해 보세요.');}
+  allIn(h,up);up();};

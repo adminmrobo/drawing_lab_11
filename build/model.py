@@ -171,9 +171,33 @@ FRONT_OK = 0.94
 def front(theta):
     return math.cos(math.radians(theta))
 
+# 9부 다음 버전(Then → Now): 지킬 것의 무게 — 지킨 무게의 합이 0.8 이상이면 '같은 캐릭터의 다음 버전'으로 읽힌다(예시)
+KEEP = [("fixed", "외형 고정값", 0.4), ("sil", "실루엣 주인공 특징", 0.3), ("color", "3색 역할", 0.2), ("prop", "대표 소품", 0.1)]
+CHANGE = [("line", "선 정리"), ("detail", "작은 디테일"), ("legs", "다리 차림"), ("pose", "팔·손 자세")]
+KEEP_OK = 0.8
+def keep_score(kept):
+    return round(sum(w for k, _, w in KEEP if k in kept), 3)
+# 9부 2단계: 새로 더한 디테일 8개 가운데 고정값을 되풀이한 것(메아리) — 2~4개가 알맞다(예시)
+V2_DETAILS = 8
+ECHO_LO, ECHO_HI = 2, 4
+ECHO = {
+ "teacher": ["붓 끝과 같은 노란 단추", "소매 끝 물감 얼룩"],
+ "haru": ["망토 여밈의 별 두 개(번 두 개)", "남색 테두리선(앞머리 남색 줄)", "방패 가운데 분홍 별"],
+ "sia": ["망토 여밈의 은색 별 하나"],
+ "moa": ["소매 끝 작은 흰 리본", "물뿌리개 손잡이의 흰 리본", "치마 끝 프릴(프릴 머리띠)"],
+ "doctor": ["배낭 끈의 청록 나침반(청록 안경)", "스카프 끝 흰 줄(머리의 흰 줄)"],
+}
+LEGS = {"teacher": "물감이 튄 짙은 바지 끝단과 낮은 구두", "haru": "하늘색 별 버클이 달린 흰 부츠", "sia": "검은 타이츠와 무릎 아래 검은 부츠",
+        "moa": "연두 리본을 맨 크림색 무릎 양말", "doctor": "빨간 끈의 등산화"}
+POSE2 = {"teacher": "붓을 어깨에 걸치고 한 손은 허리에", "haru": "주먹을 들어 올린 씩씩한 손", "sia": "망토를 여민 채 팔짱",
+         "moa": "한 손을 볼 가까이, 물뿌리개는 허리춤에", "doctor": "한 손으로 안경을 고쳐 쓰고 다른 손은 배낭 끈에"}
+# 9부 3단계: 자세별 (몸 각도, 성격 읽힘 /10, 예시)
+POSE3 = {"stand": ("차렷", 0, 3), "arms": ("몸은 정면, 팔·손만 개인 자세", 10, 7), "full": ("몸 전체를 크게 튼 자세", 45, 8)}
+
 def export():
     return dict(MODELS=MODELS, NAME=NAME, COSTUME=COSTUME, METHOD=METHOD, STEPS6=STEPS6, ORDERS=ORDERS, BRIEF=BRIEF, TEACHER_BRIEF=TEACHER_BRIEF,
                 MIN_PER_PART=MIN_PER_PART, AREA=AREA, AREAN=AREAN, LAYERS=LAYERS, SILF=SILF, SIL_PLAIN=SIL_PLAIN, SIL_COST=SIL_COST, SIL_OK=SIL_OK,
                 P_GOOD=P_GOOD, AGREE=AGREE, CRIT=CRIT, WEIGHT=WEIGHT, OPTIONS=OPTIONS, TRAIT=TRAIT, DENS_LO=DENS_LO, DENS_HI=DENS_HI,
                 PLAN3=PLAN3, LUM_GAP=LUM_GAP, FIX3=FIX3, SIA_PARTS=SIA_PARTS, HARU_FIXED_PINK=HARU_FIXED_PINK, MIRROR_SHARE=MIRROR_SHARE, HIDDEN=HIDDEN,
-                POSE=POSE, GOOD_AT=GOOD_AT, FRONT_OK=FRONT_OK)
+                POSE=POSE, GOOD_AT=GOOD_AT, FRONT_OK=FRONT_OK,
+                KEEP=KEEP, CHANGE=CHANGE, KEEP_OK=KEEP_OK, V2_DETAILS=V2_DETAILS, ECHO_LO=ECHO_LO, ECHO_HI=ECHO_HI, ECHO=ECHO, LEGS=LEGS, POSE2=POSE2, POSE3=POSE3)

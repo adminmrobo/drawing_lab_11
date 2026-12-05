@@ -12,7 +12,8 @@ ITEMS = [("og_index", "cover_index", "구조 먼저 그리기 연구실 11 · �
  ("og_05", "cover_05", "5부 2면도와 자세", "뒷모습·빈 곳·자세·각도", ["doctor", "teacher", "jupanbot"]),
  ("og_06", "cover_06", "6부 실패 사례 실험실", "캐릭터 디자인 실패 8종", ["fruitfly", "teacher", "jupanbot"]),
  ("og_07", "cover_07", "7부 실전 연습장", "주문서·실루엣·3색·2면도", ["haru", "moa", "fruitfly"]),
- ("og_08", "cover_08", "8부 AI에게 건네는 드로잉 규칙", "규칙서와 규칙 시험대", ["teacher", "jupanbot", "fruitfly"])]
+ ("og_08", "cover_08", "8부 AI에게 건네는 드로잉 규칙", "규칙서와 규칙 시험대", ["teacher", "jupanbot", "fruitfly"]),
+ ("og_09", "cover_09", "9부 다음 버전 — Then → Now", "지킬 것·메아리 디테일·팔과 손·v1과 v2", ["haru", "moa", "doctor"])]
 os.makedirs(os.path.join(ROOT, "assets", "og"), exist_ok=True)
 for key, cover, t1, t2, cast in ITEMS:
     cp = os.path.join(ROOT, "assets", "img", cover + ".webp")

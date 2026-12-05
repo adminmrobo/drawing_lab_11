@@ -1,4 +1,4 @@
-# DRAWING RULES — 연구실 캐릭터 디자인 규칙서 v1.0 (2026-12-05)
+# DRAWING RULES — 연구실 캐릭터 디자인 규칙서 v1.1 (2026-12-05)
 
 > 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 8부. 그림 생성 AI에게 요청문과 함께 붙여 넣는 규칙서입니다. 영어 문장은 AI에게 주는 규칙, 한국어는 사람이 읽는 요약입니다.
 > 원리 참고: さいとうなおき, Chapter 6 「オリジナルキャラの作り方」(p.221~237). 글·규칙: 안상선((주)M-Robo 대표). 캐릭터 이름·설정은 무단 사용 금지.
@@ -55,7 +55,9 @@
 - [pose] Design sheets: body turned no more than about 20°, so the front design stays readable. Illustrations: a pose doing what the character is good at, or emphasizing what they cannot do.  
   (디자인 그림은 20° 안쪽, 일러스트는 잘하는(못하는) 것을 하는 자세)
 - [identity] Never remove or alter the identity marks listed above, even when the costume changes.  
-  (의상이 바뀌어도 외형 고정값은 지운다·바꾸지 않는다)
+  (의상이 바뀌어도 외형 고정값은 지우거나 바꾸지 않는다)
+- [version] Next version of a finished design: keep the identity marks, the dominant silhouette feature, the three color roles and the signature prop; refine only the lineart, small details (some echoing the identity marks), legwear and the arm-and-hand pose, with the torso still facing front on design sheets.  
+  (다음 버전은 고정값·실루엣 주인공·3색·대표 소품을 지키고 선·디테일·다리 차림·팔과 손만 다듬는다)
 
 ## ⑤ Avoid these failures / 금지·실패 패턴
 - Starting without a brief: the outfit changes every time.  (주문서 없이 시작 — 그릴 때마다 의상이 바뀜)

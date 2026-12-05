@@ -1,4 +1,4 @@
-# 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 그림 요청 30_8부_규칙시험대
+# 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 그림 요청 36_8부_규칙시험대
 첨부할 참고 그림: ref_teacher_sheet.png, haru_anime_base.png, haru_sheet.png, sia_anime_base.png, sia_sheet.png, moa_anime_base.png, moa_sheet.png, doctor_sheet.png
 한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
 
@@ -10,7 +10,7 @@ Character design sheet of Drawing Teacher wearing a festival fantasy costume (pa
 No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
 
 ## r_teacher_b.webp  (8부 규칙 시험대 B · 08_drawing_rules.html · 최종 1200×800 WebP)
-설명: 작화 선생님 · 규칙 붙여(B) — 같은 주문에 드로잉 규칙서 v1.0 전문을 붙여 만든 그림
+설명: 작화 선생님 · 규칙 붙여(B) — 같은 주문에 드로잉 규칙서 v1.1 전문을 붙여 만든 그림
 
 Illustration, wide 3:2.
 DRAWING RULES (follow all):
@@ -40,6 +40,7 @@ DRAWING RULES (follow all):
 - Design the back too: hidden parts (back of the hair, cape back, straps, knots) must be consistent with the front.
 - Design sheets: body turned no more than about 20°, so the front design stays readable. Illustrations: a pose doing what the character is good at, or emphasizing what they cannot do.
 - Never remove or alter the identity marks listed above, even when the costume changes.
+- Next version of a finished design: keep the identity marks, the dominant silhouette feature, the three color roles and the signature prop; refine only the lineart, small details (some echoing the identity marks), legwear and the arm-and-hand pose, with the torso still facing front on design sheets.
 Avoid: Starting without a brief: the outfit changes every time.; Everyone has the same silhouette (same height, same mass).; Three or more protruding features: nothing is remembered.; Ornaments everywhere: the main feature is lost.; Identity marks hidden or redrawn by the costume.; Seven or more colors with similar areas.; Accent color covering a large area.; Back view contradicts the front.; A living person drawn with chibi proportions or school-clothing words, looking younger than an adult.
 Before finishing, check: Are all identity marks of the character present and unchanged? Does every person look like an adult about seven heads tall? Filled solid black, is the character still recognizable, with exactly one dominant feature? Do colors follow about 70 / 25 / 5, and do base and secondary separate in grayscale? Is the back view (or hidden part) decided and consistent? Does the pose show the personality?
 
@@ -54,7 +55,7 @@ Character design sheet of Haru wearing a festival fantasy costume (star knight),
 No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
 
 ## r_haru_b.webp  (8부 규칙 시험대 B · 08_drawing_rules.html · 최종 1200×800 WebP)
-설명: 하루 · 규칙 붙여(B) — 같은 주문에 드로잉 규칙서 v1.0 전문을 붙여 만든 그림
+설명: 하루 · 규칙 붙여(B) — 같은 주문에 드로잉 규칙서 v1.1 전문을 붙여 만든 그림
 
 Illustration, wide 3:2.
 DRAWING RULES (follow all):
@@ -84,6 +85,7 @@ DRAWING RULES (follow all):
 - Design the back too: hidden parts (back of the hair, cape back, straps, knots) must be consistent with the front.
 - Design sheets: body turned no more than about 20°, so the front design stays readable. Illustrations: a pose doing what the character is good at, or emphasizing what they cannot do.
 - Never remove or alter the identity marks listed above, even when the costume changes.
+- Next version of a finished design: keep the identity marks, the dominant silhouette feature, the three color roles and the signature prop; refine only the lineart, small details (some echoing the identity marks), legwear and the arm-and-hand pose, with the torso still facing front on design sheets.
 Avoid: Starting without a brief: the outfit changes every time.; Everyone has the same silhouette (same height, same mass).; Three or more protruding features: nothing is remembered.; Ornaments everywhere: the main feature is lost.; Identity marks hidden or redrawn by the costume.; Seven or more colors with similar areas.; Accent color covering a large area.; Back view contradicts the front.; A living person drawn with chibi proportions or school-clothing words, looking younger than an adult.
 Before finishing, check: Are all identity marks of the character present and unchanged? Does every person look like an adult about seven heads tall? Filled solid black, is the character still recognizable, with exactly one dominant feature? Do colors follow about 70 / 25 / 5, and do base and secondary separate in grayscale? Is the back view (or hidden part) decided and consistent? Does the pose show the personality?
 
@@ -98,7 +100,7 @@ Character design sheet of Sia wearing a festival fantasy costume (night sky mage
 No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
 
 ## r_sia_b.webp  (8부 규칙 시험대 B · 08_drawing_rules.html · 최종 1200×800 WebP)
-설명: 시아 · 규칙 붙여(B) — 같은 주문에 드로잉 규칙서 v1.0 전문을 붙여 만든 그림
+설명: 시아 · 규칙 붙여(B) — 같은 주문에 드로잉 규칙서 v1.1 전문을 붙여 만든 그림
 
 Illustration, wide 3:2.
 DRAWING RULES (follow all):
@@ -128,6 +130,7 @@ DRAWING RULES (follow all):
 - Design the back too: hidden parts (back of the hair, cape back, straps, knots) must be consistent with the front.
 - Design sheets: body turned no more than about 20°, so the front design stays readable. Illustrations: a pose doing what the character is good at, or emphasizing what they cannot do.
 - Never remove or alter the identity marks listed above, even when the costume changes.
+- Next version of a finished design: keep the identity marks, the dominant silhouette feature, the three color roles and the signature prop; refine only the lineart, small details (some echoing the identity marks), legwear and the arm-and-hand pose, with the torso still facing front on design sheets.
 Avoid: Starting without a brief: the outfit changes every time.; Everyone has the same silhouette (same height, same mass).; Three or more protruding features: nothing is remembered.; Ornaments everywhere: the main feature is lost.; Identity marks hidden or redrawn by the costume.; Seven or more colors with similar areas.; Accent color covering a large area.; Back view contradicts the front.; A living person drawn with chibi proportions or school-clothing words, looking younger than an adult.
 Before finishing, check: Are all identity marks of the character present and unchanged? Does every person look like an adult about seven heads tall? Filled solid black, is the character still recognizable, with exactly one dominant feature? Do colors follow about 70 / 25 / 5, and do base and secondary separate in grayscale? Is the back view (or hidden part) decided and consistent? Does the pose show the personality?
 
@@ -142,7 +145,7 @@ Character design sheet of Moa wearing a festival fantasy costume (garden fairy),
 No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
 
 ## r_moa_b.webp  (8부 규칙 시험대 B · 08_drawing_rules.html · 최종 1200×800 WebP)
-설명: 모아 · 규칙 붙여(B) — 같은 주문에 드로잉 규칙서 v1.0 전문을 붙여 만든 그림
+설명: 모아 · 규칙 붙여(B) — 같은 주문에 드로잉 규칙서 v1.1 전문을 붙여 만든 그림
 
 Illustration, wide 3:2.
 DRAWING RULES (follow all):
@@ -172,6 +175,7 @@ DRAWING RULES (follow all):
 - Design the back too: hidden parts (back of the hair, cape back, straps, knots) must be consistent with the front.
 - Design sheets: body turned no more than about 20°, so the front design stays readable. Illustrations: a pose doing what the character is good at, or emphasizing what they cannot do.
 - Never remove or alter the identity marks listed above, even when the costume changes.
+- Next version of a finished design: keep the identity marks, the dominant silhouette feature, the three color roles and the signature prop; refine only the lineart, small details (some echoing the identity marks), legwear and the arm-and-hand pose, with the torso still facing front on design sheets.
 Avoid: Starting without a brief: the outfit changes every time.; Everyone has the same silhouette (same height, same mass).; Three or more protruding features: nothing is remembered.; Ornaments everywhere: the main feature is lost.; Identity marks hidden or redrawn by the costume.; Seven or more colors with similar areas.; Accent color covering a large area.; Back view contradicts the front.; A living person drawn with chibi proportions or school-clothing words, looking younger than an adult.
 Before finishing, check: Are all identity marks of the character present and unchanged? Does every person look like an adult about seven heads tall? Filled solid black, is the character still recognizable, with exactly one dominant feature? Do colors follow about 70 / 25 / 5, and do base and secondary separate in grayscale? Is the back view (or hidden part) decided and consistent? Does the pose show the personality?
 
@@ -186,7 +190,7 @@ Character design sheet of the Professor wearing a festival fantasy costume (expl
 No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
 
 ## r_doctor_b.webp  (8부 규칙 시험대 B · 08_drawing_rules.html · 최종 1200×800 WebP)
-설명: 박사 · 규칙 붙여(B) — 같은 주문에 드로잉 규칙서 v1.0 전문을 붙여 만든 그림
+설명: 박사 · 규칙 붙여(B) — 같은 주문에 드로잉 규칙서 v1.1 전문을 붙여 만든 그림
 
 Illustration, wide 3:2.
 DRAWING RULES (follow all):
@@ -216,6 +220,7 @@ DRAWING RULES (follow all):
 - Design the back too: hidden parts (back of the hair, cape back, straps, knots) must be consistent with the front.
 - Design sheets: body turned no more than about 20°, so the front design stays readable. Illustrations: a pose doing what the character is good at, or emphasizing what they cannot do.
 - Never remove or alter the identity marks listed above, even when the costume changes.
+- Next version of a finished design: keep the identity marks, the dominant silhouette feature, the three color roles and the signature prop; refine only the lineart, small details (some echoing the identity marks), legwear and the arm-and-hand pose, with the torso still facing front on design sheets.
 Avoid: Starting without a brief: the outfit changes every time.; Everyone has the same silhouette (same height, same mass).; Three or more protruding features: nothing is remembered.; Ornaments everywhere: the main feature is lost.; Identity marks hidden or redrawn by the costume.; Seven or more colors with similar areas.; Accent color covering a large area.; Back view contradicts the front.; A living person drawn with chibi proportions or school-clothing words, looking younger than an adult.
 Before finishing, check: Are all identity marks of the character present and unchanged? Does every person look like an adult about seven heads tall? Filled solid black, is the character still recognizable, with exactly one dominant feature? Do colors follow about 70 / 25 / 5, and do base and secondary separate in grayscale? Is the back view (or hidden part) decided and consistent? Does the pose show the personality?
 

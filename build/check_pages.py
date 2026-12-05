@@ -1,7 +1,7 @@
 import asyncio, sys, os
 BASE=os.environ.get("BASE","file://"+os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+"/")
 from playwright.async_api import async_playwright
-PAGES=["index.html","01_order.html","02_silhouette.html","03_shape.html","04_color.html","05_turn_pose.html","06_failure_lab.html","practice/index.html","08_drawing_rules.html"]
+PAGES=["index.html","01_order.html","02_silhouette.html","03_shape.html","04_color.html","05_turn_pose.html","06_failure_lab.html","practice/index.html","08_drawing_rules.html","09_next_version.html"]
 async def main(shots=False):
     async with async_playwright() as p:
         b=await p.chromium.launch(executable_path="/usr/bin/google-chrome",args=["--no-sandbox"])

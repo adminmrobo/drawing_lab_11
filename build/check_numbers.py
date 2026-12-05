@@ -57,4 +57,10 @@ eq("몸 길이 2.5", m.body_len(2.5), 1.5); eq("몸 길이 7", m.body_len(7), 6)
 eq("간격 꼬마", 1.5 / 6, 0.25); eq("간격 7두신", 6 / 6, 1.0); eq("필요 개수", 6 / 0.25, 24); eq("0.4 개수", 6 / 0.4, 15)
 for t, want in [(15, 0.966), (20, 0.940), (30, 0.866), (45, 0.707), (60, 0.5)]:
     eq(f"cos {t}", m.front(t), want)
+# 9부
+eq("모두 지킴", m.keep_score(["fixed", "sil", "color", "prop"]), 1.0); eq("소품만 바꿈", m.keep_score(["fixed", "sil", "color"]), 0.9)
+eq("실루엣 바꿈", m.keep_score(["fixed", "color", "prop"]), 0.7); eq("실루엣·소품 바꿈", m.keep_score(["fixed", "color"]), 0.6)
+for k, want in [("teacher", 2), ("haru", 3), ("sia", 1), ("moa", 3), ("doctor", 2)]:
+    eq("메아리 " + k, len(m.ECHO[k]), want)
+eq("cos 10", m.front(10), 0.985); eq("cos 45 (9부)", m.front(m.POSE3["full"][1]), 0.707)
 print("숫자 검산 통과" if ok else "숫자 검산 실패")

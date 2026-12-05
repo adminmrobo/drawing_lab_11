@@ -1,0 +1,53 @@
+# 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 그림 요청 25_9부_3단계
+첨부할 참고 그림: ref_teacher_sheet.png, haru_anime_base.png, haru_sheet.png, sia_anime_base.png, sia_sheet.png, moa_anime_base.png, moa_sheet.png, doctor_sheet.png, ref_cos_teacher.png (00번 결과), ref_cos_haru.png (00번 결과), ref_cos_sia.png (00번 결과), ref_cos_moa.png (00번 결과), ref_cos_doctor.png (00번 결과), ref_v2_teacher.png (9부 설정 시트 결과), ref_v2_haru.png (9부 설정 시트 결과), ref_v2_sia.png (9부 설정 시트 결과), ref_v2_moa.png (9부 설정 시트 결과), ref_v2_doctor.png (9부 설정 시트 결과)
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## b9_3_teacher.webp  (9부 3단계 · 09_next_version.html · 최종 600×900 WebP)
+설명: 작화 선생님의 화가 마법사 v2 설정 그림 — 몸통은 정면에 가깝게 두고 팔·손으로만 성격을 보인 자세: 붓을 어깨에 걸치고 한 손은 허리에
+
+Illustration, vertical 2:3.
+Next-version (v2) design-sheet illustration of Drawing Teacher (woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses) in the refined festival costume (Painter Mage festival costume: gray work shirt with rolled sleeves under a short navy paint-stained cape, dark trousers, and a huge wooden paintbrush staff with a yellow tip rising high above her head), refined legwear (paint-splattered dark trouser hems and low black shoes). The torso faces the viewer almost straight (turned about 10 degrees) so the whole costume stays readable; only the arms and hands show the personality: the brush staff resting on her shoulder, the other hand on her hip. Clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Drawing Teacher (woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## b9_3_haru.webp  (9부 3단계 · 09_next_version.html · 최종 600×900 WebP)
+설명: 하루의 별빛 기사 v2 설정 그림 — 몸통은 정면에 가깝게 두고 팔·손으로만 성격을 보인 자세: 주먹을 들어 올린 씩씩한 손
+
+Illustration, vertical 2:3.
+Next-version (v2) design-sheet illustration of Haru (adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes) in the refined festival costume (Star Knight festival costume: white tunic with sky-blue trims and a short sky-blue cape, light white boots, and a big round sky-blue shield with a small pink star at the center), refined legwear (white boots with a small sky-blue star buckle). The torso faces the viewer almost straight (turned about 10 degrees) so the whole costume stays readable; only the arms and hands show the personality: one fist raised cheerfully. Clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Haru (adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## b9_3_sia.webp  (9부 3단계 · 09_next_version.html · 최종 600×900 WebP)
+설명: 시아의 밤하늘 마법사 v2 설정 그림 — 몸통은 정면에 가깝게 두고 팔·손으로만 성격을 보인 자세: 망토를 여민 채 팔짱
+
+Illustration, vertical 2:3.
+Next-version (v2) design-sheet illustration of Sia (adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings) in the refined festival costume (Night Sky Mage festival costume: a smooth floor-length black cape with silver lining and tiny silver stars on the inside, a simple black dress, one small violet gem at the collar, no other ornaments), refined legwear (black tights and knee-high black boots). The torso faces the viewer almost straight (turned about 10 degrees) so the whole costume stays readable; only the arms and hands show the personality: arms crossed while holding the cape closed. Clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Sia (adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## b9_3_moa.webp  (9부 3단계 · 09_next_version.html · 최종 600×900 WebP)
+설명: 모아의 정원 요정 v2 설정 그림 — 몸통은 정면에 가깝게 두고 팔·손으로만 성격을 보인 자세: 한 손을 볼 가까이, 물뿌리개는 허리춤에
+
+Illustration, vertical 2:3.
+Next-version (v2) design-sheet illustration of Moa (adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes) in the refined festival costume (Garden Fairy festival costume: cream dress with grass-green trims, a big grass-green butterfly-wing-shaped ribbon on her back sticking out on both sides, and a small orange watering can), refined legwear (cream knee socks tied with small grass-green ribbons). The torso faces the viewer almost straight (turned about 10 degrees) so the whole costume stays readable; only the arms and hands show the personality: one hand near her cheek, the watering can hanging at her hip. Clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: Moa (adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.
+
+## b9_3_doctor.webp  (9부 3단계 · 09_next_version.html · 최종 600×900 WebP)
+설명: 박사의 탐험가 v2 설정 그림 — 몸통은 정면에 가깝게 두고 팔·손으로만 성격을 보인 자세: 한 손으로 안경을 고쳐 쓰고 다른 손은 배낭 끈에
+
+Illustration, vertical 2:3.
+Next-version (v2) design-sheet illustration of the Professor (adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)) in the refined festival costume (Explorer festival costume: dark khaki explorer jacket and trousers, a big ochre backpack, a walking stick, and one long red-and-ochre scarf flowing in the wind), refined legwear (hiking boots with red laces). The torso faces the viewer almost straight (turned about 10 degrees) so the whole costume stays readable; only the arms and hands show the personality: one hand adjusting his round glasses, the other gripping a backpack strap. Clean white background.
+Art style: high-quality anime character-design illustration, clean confident lineart, flat colors or light two-tone cel shading, natural adult proportions (about seven heads tall for people).
+Match the attached reference images exactly (face shape, hair color, identity marks). Haru, Sia and Moa are adults in their twenties; the Drawing Teacher is a woman in her late thirties; the Professor is an adult man in his thirties.
+Character identity: the Professor (adult man in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses (teal square glasses only when in a very good mood)).
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, no school uniform, not resembling any famous character or any real person.

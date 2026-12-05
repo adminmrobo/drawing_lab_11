@@ -8,6 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = os.path.join(ROOT, "docs", "image_requests")
 from content_a import P1, P2, P3
 from content_b import P4, P5, P6, P8, FAILS
+from content_c import P9
 import model
 import rules
 
@@ -44,8 +45,15 @@ HIDDEN = {"teacher": "the back of the bob, paint stains on the cape back, the st
           "doctor": "the backpack straps and back panel, which side the scarf ends fall, whether the white hair streak shows from behind"}
 REFS = {"haru": ["haru_anime_base.png", "haru_sheet.png"], "sia": ["sia_anime_base.png", "sia_sheet.png"], "moa": ["moa_anime_base.png", "moa_sheet.png"],
         "doctor": ["doctor_sheet.png"], "teacher": ["ref_teacher_sheet.png"], "fly": ["fruitfly_sprites_6.png"], "bot": ["jupanbot_ref_genspark_v0.png"]}
-PAGE = {0: "index.html", 1: "01_order.html", 2: "02_silhouette.html", 3: "03_shape.html", 4: "04_color.html", 5: "05_turn_pose.html", 6: "06_failure_lab.html", 7: "practice/index.html", 8: "08_drawing_rules.html"}
+PAGE = {9: "09_next_version.html", 0: "index.html", 1: "01_order.html", 2: "02_silhouette.html", 3: "03_shape.html", 4: "04_color.html", 5: "05_turn_pose.html", 6: "06_failure_lab.html", 7: "practice/index.html", 8: "08_drawing_rules.html"}
 NAMEKO = model.NAME
+LEGS = {"teacher": "paint-splattered dark trouser hems and low black shoes", "haru": "white boots with a small sky-blue star buckle", "sia": "black tights and knee-high black boots",
+        "moa": "cream knee socks tied with small grass-green ribbons", "doctor": "hiking boots with red laces"}
+POSE2 = {"teacher": "the brush staff resting on her shoulder, the other hand on her hip", "haru": "one fist raised cheerfully", "sia": "arms crossed while holding the cape closed",
+         "moa": "one hand near her cheek, the watering can hanging at her hip", "doctor": "one hand adjusting his round glasses, the other gripping a backpack strap"}
+ECHO = {"teacher": "yellow buttons matching the yellow pencil and brush tip, small paint stains on the cuffs", "haru": "two small star studs on the cape clasp (echoing her two buns), navy piping (echoing her navy bang streak)",
+        "sia": "only one small silver star on the cape clasp, otherwise smooth", "moa": "small white ribbons on the cuffs and on the watering-can handle (echoing her left ribbon), a frilled hem",
+        "doctor": "a small teal compass on the backpack strap, a white stripe at the scarf ends (echoing his white hair streak)"}
 
 def who(k, costume=True):
     return CH[k] + ", wearing the " + (COS[k] if costume else OUT[k])
@@ -60,8 +68,8 @@ def head(ar):
 
 def fill(t, k):
     c = model.COSTUME[k]
-    return t.format(WHO=CH[k], COS=COS[k], PROP=PROP[k], METHOD=METHOD[c[2]], COLOR=COLOR[k], TRAIT=TRAIT[k], ACT=ACT[k], HIDDEN=HIDDEN[k],
-                    n=NAMEKO[k], c=c[0], p=c[1], m=model.METHOD[c[2]], col=c[3][0], act=ACTKO[k])
+    return t.format(WHO=CH[k], COS=COS[k], PROP=PROP[k], METHOD=METHOD[c[2]], COLOR=COLOR[k], TRAIT=TRAIT[k], ACT=ACT[k], HIDDEN=HIDDEN[k], LEGS=LEGS[k], POSE2=POSE2[k], ECHO=ECHO[k],
+                    n=NAMEKO[k], c=c[0], p=c[1], m=model.METHOD[c[2]], col=c[3][0], act=ACTKO[k], pose2=model.POSE2[k])
 
 # ---------- 00 설정 시트: 다섯 명의 축제 코스튬 앞·뒤
 for k in MODELS:
@@ -72,6 +80,7 @@ for k in MODELS:
 def cover(key, no, alt, scene, chars, mood):
     p = f"Website top cover illustration, wide 16:9.\n{PIX}\nScene: {scene}\nCharacters:\n  " + ";\n  ".join(who(c, c in MODELS) if c in MODELS else CH[c] for c in chars) + f".\n{SAFE}\nMood: {mood}\n{ENDC}"
     add(key, no, f"{no}부 표지" if no else "목차 표지", alt, p, "pixel", chars)
+cover("cover_09", 9, P9["cover_cap"], "a lab art studio; on the wall a row of five pinned first-version design drawings; below them the five characters stand in their refined next-version festival costumes, each with a personal hand pose; AbaBot holds a comparison ruler; the Fruit Fly watches.", ["teacher", "haru", "sia", "moa", "doctor", "bot", "fly"], "fresh, proud, bright")
 cover("cover_index", 0, "연구실 화실 · 축제 포스터가 걸린 벽 앞에 코스튬을 입은 다섯 명이 나란히 서고, 주문서 표를 든 주판봇과 심판석의 초파리가 지켜보는 픽셀풍 표지",
       "a bright lab art studio decorated for an autumn festival; five characters stand in a row in their festival costumes in front of a big blank festival poster; AbaBot holds a clipboard, the Fruit Fly sits on a judge's stool.", ["teacher", "haru", "sia", "moa", "doctor", "bot", "fly"], "festive, cheerful, bright")
 COVERS = [
@@ -91,7 +100,13 @@ for no, key, _, scene, chars in COVERS:
 
 # ---------- 본문: 1~5부 단계마다 다섯 명
 BODY = {}
-for P in (P1, P2, P3, P4, P5):
+# ---------- 9부 다음 버전 설정 시트(v2)와 단체 비교
+for k in MODELS:
+    p = f"Illustration, wide 3:2.\n{ANI}\nLayout: next-version (v2) character costume model sheet — full-body front view and back view side by side; the torso faces front, only the arms and hands show the personality in the front view ({POSE2[k]}).\nCharacter: {who(k)}.\nKeep exactly the same identity marks, the dominant silhouette feature ({PROP[k]}) and the three color roles as the attached first-version sheet; refine only: cleaner lineart, small echo details ({ECHO[k]}), legwear ({LEGS[k]}), and the arm-and-hand pose.\nPlain off-white background, soft even front light.\n{END}"
+    add(f"ref_v2_{k}", 9, "9부 v2 설정 시트", f"{NAMEKO[k]}의 다음 버전(v2) 설정 시트 — 같은 {model.COSTUME[k][0]} 코스튬을 선·메아리 디테일·다리 차림·팔과 손 자세로 다듬은 앞·뒤 전신", p, "anime", [k])
+p = "Illustration, wide 3:2.\nTwo-row lineup comparison on a white background, no text: the top row shows the five characters in their first-version (v1) festival costume designs, simple flat colors, all standing stiffly at attention; the bottom row shows the same five in the refined next version (v2) — the same costumes with cleaner lines, small echo details, individual legwear and a personal arm-and-hand pose each, torsos still facing front. Left to right in both rows: " + "; ".join(f"{CH[k]} — {COS[k]}" for k in MODELS) + f".\n{ANI}\n{END}"
+add("b9_lineup", 9, "9부 단체 비교", "다섯 명의 Then → Now — 위 줄 v1(차렷), 아래 줄 v2(같은 코스튬을 선·디테일·다리 차림·팔과 손 자세로 다듬음)", p, "anime", MODELS)
+for P in (P1, P2, P3, P4, P5, P9):
     for i, s in enumerate(P["steps"], 1):
         if not s.get("img"):
             continue
@@ -150,9 +165,11 @@ for k in MODELS:
     add(f"r_{k}_b", 8, "8부 규칙 시험대 B", f"{NAMEKO[k]} · 규칙 붙여(B) — 같은 주문에 드로잉 규칙서 v{rules.VERSION} 전문을 붙여 만든 그림", f"Illustration, wide 3:2.\n{RULE_EN}\n\nRequest: {base}\n{END}", "anime", [k])
 
 # ---------- 요청 묶음(대화 하나 = 파일 하나)
-GROUPS = [("00_설정시트", [f"ref_cos_{k}" for k in MODELS]), ("01_표지", ["cover_index"] + [c[1] for c in COVERS])]
+GROUPS = [("00_설정시트", [f"ref_cos_{k}" for k in MODELS]), ("01_표지", ["cover_index"] + [c[1] for c in COVERS] + ["cover_09"])]
 n = 2
 for (no, i), (ar, keys) in BODY.items():
+    if no == 9 and i == 1:
+        GROUPS.append((f"{n:02d}_9부_설정시트_단체비교", [f"ref_v2_{k}" for k in MODELS] + ["b9_lineup"])); n += 1
     GROUPS.append((f"{n:02d}_{no}부_{i}단계", keys)); n += 1
 for no, tasks in MAKE.items():
     GROUPS.append((f"{n:02d}_{no}부_직접만들기", [x for t in tasks for x in (t["key"], t["b_key"])])); n += 1
@@ -171,6 +188,8 @@ for g, keys in GROUPS:
             att.append("pixel_style_ref_prev_cover.png")
     if g != "00_설정시트" and "규칙시험대" not in g:
         att += [f"ref_cos_{c}.png (00번 결과)" for c in MODELS if any(c in WHO_OF[k] for k in keys)]
+    if any(k.startswith(("b9_", "m9_")) and not k.startswith("b9_lineup") for k in keys):
+        att += [f"ref_v2_{c}.png (9부 설정 시트 결과)" for c in MODELS if any(c in WHO_OF[k] for k in keys)]
     ATTACH_OF[g] = ", ".join(att) if att else "(첨부 없음)"
 
 def size_of(pr, st):

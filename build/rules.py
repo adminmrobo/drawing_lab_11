@@ -3,7 +3,7 @@
 같은 내용을 8부 페이지가 보여 준다. 12편(작화선생의 인체 교실) 9부 규칙서와 gpt-image-guide 스킬이 이 파일을 이어받는다."""
 import json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VERSION = "1.0"
+VERSION = "1.1"
 DATE = "2026-12-05"
 
 BASELINE = [
@@ -38,7 +38,8 @@ STEP_RULES = [
  ("color", "Base and secondary colors must differ clearly in brightness so the design still reads in grayscale.", "바탕과 보조는 흑백에서도 갈리게 밝기 차이를 둔다"),
  ("turn", "Design the back too: hidden parts (back of the hair, cape back, straps, knots) must be consistent with the front.", "뒷모습과 숨은 곳까지 앞모습과 맞게"),
  ("pose", "Design sheets: body turned no more than about 20°, so the front design stays readable. Illustrations: a pose doing what the character is good at, or emphasizing what they cannot do.", "디자인 그림은 20° 안쪽, 일러스트는 잘하는(못하는) 것을 하는 자세"),
- ("identity", "Never remove or alter the identity marks listed above, even when the costume changes.", "의상이 바뀌어도 외형 고정값은 지운다·바꾸지 않는다"),
+ ("identity", "Never remove or alter the identity marks listed above, even when the costume changes.", "의상이 바뀌어도 외형 고정값은 지우거나 바꾸지 않는다"),
+ ("version", "Next version of a finished design: keep the identity marks, the dominant silhouette feature, the three color roles and the signature prop; refine only the lineart, small details (some echoing the identity marks), legwear and the arm-and-hand pose, with the torso still facing front on design sheets.", "다음 버전은 고정값·실루엣 주인공·3색·대표 소품을 지키고 선·디테일·다리 차림·팔과 손만 다듬는다"),
 ]
 FAILS = [
  ("no_brief", "Starting without a brief: the outfit changes every time.", "주문서 없이 시작 — 그릴 때마다 의상이 바뀜"),
