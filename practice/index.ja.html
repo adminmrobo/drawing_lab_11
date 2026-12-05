@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "index.html", "en": "index.en.html", "zh": "index.zh.html", "ja": "index.ja.html", "uz": "index.uz.html", "ru": "index.ru.html", "vi": "index.vi.html"}, "cur": "ja", "auto": true, "key": "drawing_lab_11_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>構造を先に描く 研究室11 · キャラクターデザイン編 7部 — 実践の練習場</title>
+<meta name="description" content="注文書工房（5行を埋める）、シルエット判読台（黒く塗っても見分けられるように）、3色の秤（70・25・5と明るさ）、2面図の作業台（角度と後ろにしかないもの）の4つの場所で、1〜6部を一緒に練習します。">
+<meta property="og:type" content="article"><meta property="og:title" content="構造を先に描く 研究室11 · キャラクターデザイン編 7部 — 実践の練習場"><meta property="og:description" content="注文書工房（5行を埋める）、シルエット判読台（黒く塗っても見分けられるように）、3色の秤（70・25・5と明るさ）、2面図の作業台（角度と後ろにしかないもの）の4つの場所で、1〜6部を一緒に練習します。">
+<meta property="og:image" content="https://adminmrobo.github.io/drawing_lab_11/assets/og/og_07.jpg"><meta property="og:url" content="https://adminmrobo.github.io/drawing_lab_11/practice/index.html"><meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Ahn Sangsun">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/lab.css">
+<link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans JP",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}h1,h2,h3{word-break:auto-phrase!important}</style>
+<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style><!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix --></head>
+<body data-root="../">
+<div id="prog"></div>
+<nav class="top"><div class="row"><a class="logo" href="../index.html">構造を先に描く <i>· キャラクターデザイン編</i></a><div class="links"><a href="#brief">注文書工房</a><a href="#sil">シルエット判読台</a><a href="#col">3色の秤</a><a href="#turn">2面図の作業台</a><a href="#wrap">まとめ</a></div></div></nav>
+<div class="cover"><div class="frame" data-img="cover_07"><img class="art" src="../assets/img/cover_07.webp" alt="研究室の練習場 · スライダーとダイヤルのついた作業台4つを操作するハルとモア、応援するショウジョウバエ" width="1600" height="900" fetchpriority="high" decoding="async"></div></div>
+<header class="hero"><div class="wrap"><span class="kicker">7部 · 実践の練習場</span><h1>実践の練習場</h1>
+<p class="lead">4つの作業台を直接操作します。<span style="color:var(--green)">緑の操作盤</span>は与えられた環境（人物）、<span style="color:var(--blue)">青の操作盤</span>は自分の決定です。ミッションは直接操作して判定されます。</p>
+<p class="byline">文 · アン・サンソン ((株)M-Robo 代表) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">著者紹介</a> · 2026-12-05 · v1.1</p></div></header>
+<section id="practice"><div class="wrap">
+<div class="tabs" role="tablist"><button type="button" data-t="brief">注文書工房</button><button type="button" data-t="sil">シルエット判読台</button><button type="button" data-t="col">3色の秤</button><button type="button" data-t="turn">2面図の作業台</button></div>
+<div class="scene" id="brief"><h2>注文書工房 — 5行を埋める</h2><div class="box"><b>状況</b> — 人物が与えられます。注文書の5行を埋め、代表色をどの役割に置くか決めてください。5行が埋まると、残りの通りが1になります。</div>
+<div class="panel"><div class="ph"><b>操作盤</b><small>緑 = 与えられた環境 · 青 = 自分の決定</small></div>
+<div class="ctrl ctl-env"><label>人物 <select name="who"><option value="teacher">作画先生</option><option value="haru" selected>ハル</option><option value="sia">Sia</option><option value="moa">モア</option><option value="doctor">博士</option></select></label></div><div class="ctrl ctl-me"><label><input type="checkbox" name="f_one" checked> 一言で言うと</label><label><input type="checkbox" name="f_persona"> 性格</label><label><input type="checkbox" name="f_body"> 体型</label><label><input type="checkbox" name="f_outfit"> 衣装</label><label><input type="checkbox" name="f_color"> 代表色</label><label>代表色の置き場所 <select name="role"><option value="base">地色 70%</option><option value="assort">補助色 25%</option><option value="accent">強調 5%</option></select></label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>ミッション</h4><ol class="missions"><li>一人の注文書5行を埋める</li><li>代表色を補助色の位置に置く</li><li>5人全員の注文書を完成させる</li></ol></div>
+<p class="muted">学んだ所をもう一度: <a href="../01_order.html#s2">1部 2段階 注文書の5行</a> · <a href="../04_color.html#s2">4部 2段階 代表色の位置</a></p></div>
+<div class="scene" id="sil"><h2>シルエット判読台 — 黒く塗っても見分けられるように</h2><div class="box"><b>状況</b> — 人物が与えられます（他の4人はコスチュームのシルエット）。身長と髪型は外見の固定値なので変えられません。頭の上の突出・左の塊・右の塊・下の広がりを決め、最も似た人との距離を0.35以上、目立つ所（0.6以上）をちょうど一つにしてください。左右が同じ大きさで出た塊（モアの蝶のリボン）は飾り一つと数えます。</div>
+<div class="panel"><div class="ph"><b>操作盤</b><small>緑 = 与えられた環境 · 青 = 自分の決定</small></div>
+<div class="ctrl ctl-env"><label>人物 <select name="who"><option value="teacher">作画先生</option><option value="haru" selected>ハル</option><option value="sia">Sia</option><option value="moa">モア</option><option value="doctor">博士</option></select></label></div><div class="ctrl ctl-me"><label>頭の上の突出 <input type="range" name="top" min="0" max="1" step="0.05" value="0.1"></label><label>左の塊 <input type="range" name="L" min="0" max="1" step="0.05" value="0.2"></label><label>右の塊 <input type="range" name="R" min="0" max="1" step="0.05" value="0.2"></label><label>下の広がり <input type="range" name="hem" min="0" max="1" step="0.05" value="0.3"></label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>ミッション</h4><ol class="missions"><li>一人をシルエットだけで見分けられるように</li><li>目立つ所をちょうど一つに</li><li>5人全員が見分けられるように</li></ol></div>
+<p class="muted">学んだ所をもう一度: <a href="../02_silhouette.html#s1">2部 1段階 シルエットの判読</a> · <a href="../02_silhouette.html#s2">2部 2段階 目立つ所一つ</a></p></div>
+<div class="scene" id="col"><h2>3色の秤 — 70・25・5と明るさ</h2><div class="box"><b>状況</b> — 人物が与えられます。地・補助の面積を決めて、外れの度合いを10以下に、地と補助の明るさの差を0.2以上にしてください。白黒で重なったら「直した色」をオンにします。</div>
+<div class="panel"><div class="ph"><b>操作盤</b><small>緑 = 与えられた環境 · 青 = 自分の決定</small></div>
+<div class="ctrl ctl-env"><label>人物 <select name="who"><option value="teacher">作画先生</option><option value="haru" selected>ハル</option><option value="sia">Sia</option><option value="moa">モア</option><option value="doctor">博士</option></select></label></div><div class="ctrl ctl-me"><label>地 % <input type="range" name="b" min="30" max="90" step="1" value="50"></label><label>差し色 % <input type="range" name="a" min="5" max="60" step="1" value="40"></label><label><input type="checkbox" name="fix"> 直した色を使う（モア・博士）</label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>ミッション</h4><ol class="missions"><li>比率を10以下に合わせる</li><li>一人の比率と明るさをすべて合わせる</li><li>5人全員を合わせる</li></ol></div>
+<p class="muted">学んだ所をもう一度: <a href="../04_color.html#s1">4部 1段階 3色の比率</a> · <a href="../04_color.html#s3">4部 3段階 明るさ</a></p></div>
+<div class="scene" id="turn"><h2>2面図の作業台 — 角度と後ろにしかないもの</h2><div class="box"><b>状況</b> — 人物が与えられます。デザイン絵の角度を決め（正面の幅 0.94以上）、後ろからしか決められないものをすべてチェックしてください。</div>
+<div class="panel"><div class="ph"><b>操作盤</b><small>緑 = 与えられた環境 · 青 = 自分の決定</small></div>
+<div class="ctrl ctl-env"><label>人物 <select name="who"><option value="teacher">作画先生</option><option value="haru" selected>ハル</option><option value="sia">Sia</option><option value="moa">モア</option><option value="doctor">博士</option></select></label></div><div class="ctrl ctl-me"><label>体をひねった角度（°） <input type="range" name="t" min="0" max="60" step="5" value="40"></label><label class="hid0"><input type="checkbox" name="h0"> <span></span></label><label class="hid1"><input type="checkbox" name="h1"> <span></span></label><label class="hid2"><input type="checkbox" name="h2"> <span></span></label><label class="hid3"><input type="checkbox" name="h3"> <span></span></label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>ミッション</h4><ol class="missions"><li>デザイン絵の角度を20°以内に</li><li>一人の表と裏のデザインを完成させる</li><li>5人全員を完成させる</li></ol></div>
+<p class="muted">学んだ所をもう一度: <a href="../05_turn_pose.html#s1">5部 1段階 2面図</a> · <a href="../05_turn_pose.html#s4">5部 4段階 角度</a></p></div>
+</div></section>
+<section id="wrap"><div class="wrap"><h2>まとめ — 四つの作業台を一つにつなぐと</h2>
+<div class="box"><p>注文書工房で決めた5行がシルエット判読台の主人公の特徴になり、3色の秤の代表色になり、2面図の作業台で表と裏のデザインとして固まります。6部の診断の順序（注文書 → シルエット → 形 → 色 → 2面図・姿勢）と同じ順番です。</p>
+<p><b>実際の絵へつなぐ</b> — ① 注文書の5行を英語の文5つに置き換えます。② シルエットの主人公の特徴を一つ大きく書きます。③ 3色の役割と%を書きます。④ 2面図を頼むとき、後ろからしか決められないものを書きます。⑤ <a href="../09_drawing_rules.html">9部ランウェイの規則カード</a>を前に付け、5行で結果を採点します。</p>
+<p class="hint">ご注意：この練習場の基準値（距離0.35、比率10、明るさ0.2、角度0.94）とすべての特徴の値は、原理を示すための例示です。</p></div>
+<div class="next"><a href="../06_failure_lab.html">← 6部 失敗事例の実験室</a><a href="../08_next_version.html">8部 次のバージョン →</a></div></div></section>
+<section id="kg"><div class="wrap"><h2>知識索引 — このページの言葉探し</h2>
+<p class="muted">このページに出た概念・方法・たとえ・使いどころをまとめました。検索して、「解説を見る」で本文に戻れます。</p><div id="kg-mount"></div></div></section>
+<section id="export"><div class="wrap"><h2>オントロジー・書誌パッケージのダウンロード</h2>
+<p class="muted">知識索引を出典とともにファイルでダウンロードできます。書誌管理は BibTeX・RIS、オントロジー編集は Turtle、グラフツールは CSV、複数ページの統合は kg.json です。</p><div id="export-mount"></div></div></section>
+<script type="application/json" id="kg-raw">{"version": "1.3", "page": "practice_index", "series": "구조 먼저 그리기 연구실 11 · 캐릭터 디자인편", "nodes": [{"id": "lab:application/practice", "type": "Application", "label": {"ko": "실전 연습장", "en": "Practice set", "ja": "実践の練習場"}, "page": "practice/index.html", "anchor": "#brief", "definition": {"ko": "주문서 공방·실루엣 판독대·3색 저울·2면도 작업대", "ja": "注文書工房・シルエット判読台・3色の秤・2面図の作業台"}, "source": "lab:work/structure_first_drawing_11"}], "edges": []}</script>
+<script type="application/ld+json" id="kg-ld">{"@context": {"@vocab": "urn:lab:", "skos": "http://www.w3.org/2004/02/skos/core#", "schema": "https://schema.org/"}, "@graph": [{"@id": "urn:lab:application/practice", "@type": "Application", "skos:prefLabel": [{"@value": "실전 연습장", "@language": "ko"}, {"@value": "Practice set", "@language": "en"}], "skos:definition": "주문서 공방·실루엣 판독대·3색 저울·2면도 작업대", "schema:url": "https://adminmrobo.github.io/drawing_lab_11/practice/index.html#brief"}]}</script>
+<script type="application/json" id="refs-csl">[{"id": "saito_naoki_ch6", "title": "オリジナルキャラの作り方 — Chapter 6 (p.221~237): 01 キャラクターデザインの基礎知識 · 02 魅力的なキャラデザインのコツ", "author": "さいとうなおき", "year": "n.d.", "note": "캐릭터 디자인 여섯 단계(주문서·소체·실루엣·조형 정리·색·2면도), 미니 캐릭터로 시작, 3색으로 좁히기, 캐릭터다운 자세의 원리만 참고. 그림·문장·도식·구성 순서·예시 캐릭터는 옮기지 않음. 책 제목·출판사는 확인 중."}, {"id": "itu_bt709", "title": "Recommendation ITU-R BT.709 — Parameter values for the HDTV standards", "author": "ITU-R", "year": 2015, "note": "밝기 근사식의 무게(0.2126, 0.7152, 0.0722)"}, {"id": "w3c_wcag21", "title": "Web Content Accessibility Guidelines (WCAG) 2.1 — relative luminance", "author": "W3C", "year": 2018, "note": "밝기 차이로 구별되는지 보는 접근성 점검의 원리"}, {"id": "rombach_2022_ldm", "title": "High-Resolution Image Synthesis with Latent Diffusion Models", "author": "Robin Rombach et al.", "year": 2022, "note": "CVPR 2022. arXiv:2112.10752 — 글 지시로 그림을 만드는 확산 모델(부분 수정 포함)"}, {"id": "prev_10", "title": "구조 먼저 그리기 연구실 10 · 얼굴 기본편", "author": "안상선", "year": 2026, "note": "앞 편. 작화 선생님 대 주판봇의 두 관점. https://adminmrobo.github.io/drawing_lab_10/"}, {"id": "prev_09", "title": "구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편", "author": "안상선", "year": 2026, "note": "헤어를 좌표로, 배역을 거리로. https://adminmrobo.github.io/drawing_lab_09/"}, {"id": "prev_series", "title": "구조 먼저 보는 캐릭터 그리기 연구실", "author": "안상선", "year": 2026, "note": "첫 시리즈. 구조·빛·주름 기초. https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/"}]</script>
+<script type="application/json" id="page-meta">{"title": "practice_index", "series": "構造から描く 研究室 11 · キャラクターデザイン編", "creator": [{"name": "안상선", "role": "author", "affiliation": "(주)M-Robo"}], "date": "2026-12-05", "version": "v1.1", "license": "캐릭터·그림 무단 사용 금지", "series_ko": "구조 먼저 그리기 연구실 11 · 캐릭터 디자인편", "language": ["ja"], "translationOf": "index.html"}</script>
+<footer><div class="wrap">
+<h3>出典・参考</h3>
+<div class="tbl"><table><thead><tr><th>#</th><th>資料</th><th>どこに使ったか</th></tr></thead><tbody><tr><td>[1]</td><td>さいとうなおき (n.d.). オリジナルキャラの作り方 — Chapter 6 (p.221~237): 01 キャラクターデザインの基礎知識 · 02 魅力的なキャラデザインのコツ</td><td>キャラクターデザインの六段階（指示書・素体・シルエット・造形の整理・色・2面図）、ミニキャラから始める、3色に絞る、キャラクターらしいポーズの原理だけを参考にした。絵・文章・図・構成の順序・例のキャラクターは写していない。書名・出版社は確認中。</td></tr><tr><td>[2]</td><td>ITU-R (2015). Recommendation ITU-R BT.709 — Parameter values for the HDTV standards</td><td>明るさの近似式の重み（0.2126, 0.7152, 0.0722）</td></tr><tr><td>[3]</td><td>W3C (2018). Web Content Accessibility Guidelines (WCAG) 2.1 — relative luminance</td><td>明るさの差で見分けられるかを確かめる、アクセシビリティ点検の原理</td></tr><tr><td>[4]</td><td>Robin Rombach et al. (2022). High-Resolution Image Synthesis with Latent Diffusion Models</td><td>CVPR 2022. arXiv:2112.10752 — 文章の指示で絵を作る拡散モデル（部分修正を含む）</td></tr><tr><td>[5]</td><td>アン・サンソン（2026）. 構造から描く 研究室 10 · 顔の基本編</td><td>前の回。作画先生とアバボットという二つの視点。https://adminmrobo.github.io/drawing_lab_10/</td></tr><tr><td>[6]</td><td>アン・サンソン（2026）. 構造から描く 研究室 09 · ヘアキャスティング編</td><td>髪を座標で、配役を距離で。https://adminmrobo.github.io/drawing_lab_09/</td></tr><tr><td>[7]</td><td>アン・サンソン（2026）. 構造から見るキャラクター作画 研究室</td><td>最初のシリーズ。構造・光・しわの基礎。https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/</td></tr></tbody></table></div>
+<h3>例示値・説明用の数字</h3>
+<p>段階の時間（5・10・20・30・20・25分）とやり直しの規則、指示書の行の枝数（8・6・4・10・12）、決める部位の式（2 + 4 × 頭身）と1か所3分、部位ごとの面積、シルエットの特徴6つと基準0.35、記憶の取り分（1 ÷ k）、良い案の確率0.3、評価団の意見一致（9・6・5/10）、項目の点数と重み、性格の表、飾りの範囲（5〜9個）、3色の計画と基準10、明るさの基準0.2、シアの部位の面積、反転の取り分60%、間隔の基準0.4、ポーズ別の読みやすさ、角度の基準0.94（約20°）、守るものの重み（0.4・0.3・0.2・0.1）と基準0.8、こだま的ディテールの範囲（2〜4個）、評価団の点数、ショウジョウバエの判定は、すべて原理を示すための例の値です。実際のキャラクター・作品・道具ごとに違います。実験の人形とシルエットは、ページ内で数字を使って描いた簡単な図式です。</p>
+<p>登場人物はすべて成人です。ハル・シア・モアは20代、作画先生は30代後半の女性、博士は30代の成人男性です。小さな体形はアクリルスタンド・フィギュアのようなモノとしてだけ描きました。性格と形の組み合わせは絵で使う約束事にすぎず、実在の人の性格を外見で判断することはできません。</p>
+<p>キャラクター名・設定・絵は、著作権者アン・サンソンの許可なく使用できません。キャラクター画像：<a href="https://github.com/adminmrobo/fruitfly-lab-expressions">fruitfly-lab-expressions</a>.</p>
+<p>文 · アン・サンソン ((株)M-Robo 代表) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">著者紹介</a> · 2026-12-05 · v1.1</p>
+<p><a href="../index.html">目次</a> · <a href="../01_order.html">1部</a> · <a href="../02_silhouette.html">2部</a> · <a href="../03_shape.html">3部</a> · <a href="../04_color.html">4部</a> · <a href="../05_turn_pose.html">5部</a> · <a href="../06_failure_lab.html">6部</a> · <a href="../practice/index.html">7部 練習場</a> · <a href="../08_next_version.html">8部 次のバージョン</a> · <a href="../09_drawing_rules.html">9部 ランウェイ</a> · <a href="https://github.com/adminmrobo/drawing_lab_11">保存庫</a></p>
+</div></footer>
+<script src="../assets/panels.js"></script>
+</body></html>

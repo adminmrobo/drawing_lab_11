@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "index.html", "en": "index.en.html", "zh": "index.zh.html", "ja": "index.ja.html", "uz": "index.uz.html", "ru": "index.ru.html", "vi": "index.vi.html"}, "cur": "zh", "auto": true, "key": "drawing_lab_11_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>先画结构 研究室11 · 角色设计篇 第7部 — 实战练习场</title>
+<meta name="description" content="在脚本工坊（填写五行）、剪影判读台（涂黑也要能认出）、三色天平（70·25·5与明度）、两面图工作台（角度与背面独有之物）四个地方，一起练习第1~6部。">
+<meta property="og:type" content="article"><meta property="og:title" content="先画结构 研究室11 · 角色设计篇 第7部 — 实战练习场"><meta property="og:description" content="在脚本工坊（填写五行）、剪影判读台（涂黑也要能认出）、三色天平（70·25·5与明度）、两面图工作台（角度与背面独有之物）四个地方，一起练习第1~6部。">
+<meta property="og:image" content="https://adminmrobo.github.io/drawing_lab_11/assets/og/og_07.jpg"><meta property="og:url" content="https://adminmrobo.github.io/drawing_lab_11/practice/index.html"><meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Ahn Sangsun">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/lab.css">
+<link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans SC",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}</style>
+<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style><!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix --></head>
+<body data-root="../">
+<div id="prog"></div>
+<nav class="top"><div class="row"><a class="logo" href="../index.html">先画结构 <i>· 角色设计篇</i></a><div class="links"><a href="#brief">脚本工坊</a><a href="#sil">剪影判读台</a><a href="#col">三色天平</a><a href="#turn">两面图工作台</a><a href="#wrap">收尾</a></div></div></nav>
+<div class="cover"><div class="frame" data-img="cover_07"><img class="art" src="../assets/img/cover_07.webp" alt="研究室练习场 · 操作带滑块与旋钮的四个工作台的哈鲁与茉雅，以及为她们加油的果蝇研究员" width="1600" height="900" fetchpriority="high" decoding="async"></div></div>
+<header class="hero"><div class="wrap"><span class="kicker">第7部 · 实战练习场</span><h1>实战练习场</h1>
+<p class="lead">亲自操作四个工作台。<span style="color:var(--green)">绿色控制板</span>是给定的环境（人物），<span style="color:var(--blue)">蓝色控制板</span>是你自己的决定。任务必须亲自操作才会判定。</p>
+<p class="byline">撰文 安相善（M-Robo 公司 CEO） · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">作者简介</a> · 2026-12-05 · v1.1</p></div></header>
+<section id="practice"><div class="wrap">
+<div class="tabs" role="tablist"><button type="button" data-t="brief">脚本工坊</button><button type="button" data-t="sil">剪影判读台</button><button type="button" data-t="col">三色天平</button><button type="button" data-t="turn">两面图工作台</button></div>
+<div class="scene" id="brief"><h2>脚本工坊——填满五行</h2><div class="box"><b>情境</b>——给出人物。请填满脚本五行，并决定代表色放在哪个角色上。五行都填满后，剩余分支会变为 1。</div>
+<div class="panel"><div class="ph"><b>控制板</b><small>绿色 = 给定环境 · 蓝色 = 我的决定</small></div>
+<div class="ctrl ctl-env"><label>人物 <select name="who"><option value="teacher">画师老师</option><option value="haru" selected>小春</option><option value="sia">Sia</option><option value="moa">莫雅</option><option value="doctor">博士</option></select></label></div><div class="ctrl ctl-me"><label><input type="checkbox" name="f_one" checked> 一句话概括</label><label><input type="checkbox" name="f_persona"> 性格</label><label><input type="checkbox" name="f_body"> 体型</label><label><input type="checkbox" name="f_outfit"> 服装</label><label><input type="checkbox" name="f_color"> 代表色</label><label>代表色的位置 <select name="role"><option value="base">底色 70%</option><option value="assort">辅助 25%</option><option value="accent">强调 5%</option></select></label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>任务</h4><ol class="missions"><li>填满一个人的脚本五行</li><li>把代表色放在辅助色位置</li><li>五人全部完成脚本</li></ol></div>
+<p class="muted">回顾所学：<a href="../01_order.html#s2">第1部 第2阶段 脚本五行</a> · <a href="../04_color.html#s2">第4部 第2阶段 代表色的位置</a></p></div>
+<div class="scene" id="sil"><h2>剪影判读台——涂黑也要能认出</h2><div class="box"><b>情境</b>——给出人物（其他四人为庆典服装剪影）。身高与发型是外形固定值，不能改。请决定头顶突出、左侧与右侧块面、下方散开，使最接近的人之间距离达到 0.35 以上，且只有一处突出（0.6 以上）。左右大小相同冒出的块面（茉雅的蝴蝶结）算作一个装饰。</div>
+<div class="panel"><div class="ph"><b>控制板</b><small>绿色 = 给定环境 · 蓝色 = 我的决定</small></div>
+<div class="ctrl ctl-env"><label>人物 <select name="who"><option value="teacher">画师老师</option><option value="haru" selected>小春</option><option value="sia">Sia</option><option value="moa">莫雅</option><option value="doctor">博士</option></select></label></div><div class="ctrl ctl-me"><label>头顶突出 <input type="range" name="top" min="0" max="1" step="0.05" value="0.1"></label><label>左侧块面 <input type="range" name="L" min="0" max="1" step="0.05" value="0.2"></label><label>右侧块面 <input type="range" name="R" min="0" max="1" step="0.05" value="0.2"></label><label>下方散开 <input type="range" name="hem" min="0" max="1" step="0.05" value="0.3"></label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>任务</h4><ol class="missions"><li>只靠剪影认出一个人</li><li>突出之处只有一个</li><li>五人都能认出</li></ol></div>
+<p class="muted">回顾所学：<a href="../02_silhouette.html#s1">第2部 第1阶段 剪影判读</a> · <a href="../02_silhouette.html#s2">第2部 第2阶段 一处突出</a></p></div>
+<div class="scene" id="col"><h2>三色天平——70 · 25 · 5与明度</h2><div class="box"><b>情境</b>——给出人物。请决定底色与辅助色的面积，使偏离程度在 10 以下、底色与辅助色的明度差在 0.2 以上。若黑白下粘在一起，请打开“改色”。</div>
+<div class="panel"><div class="ph"><b>控制板</b><small>绿色 = 给定环境 · 蓝色 = 我的决定</small></div>
+<div class="ctrl ctl-env"><label>人物 <select name="who"><option value="teacher">画师老师</option><option value="haru" selected>小春</option><option value="sia">Sia</option><option value="moa">莫雅</option><option value="doctor">博士</option></select></label></div><div class="ctrl ctl-me"><label>底色 % <input type="range" name="b" min="30" max="90" step="1" value="50"></label><label>辅色 % <input type="range" name="a" min="5" max="60" step="1" value="40"></label><label><input type="checkbox" name="fix"> 写下改色（茉雅·博士）</label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>任务</h4><ol class="missions"><li>把比例降到 10 以下</li><li>一个人的比例与明度都达标</li><li>五人都达标</li></ol></div>
+<p class="muted">回顾所学：<a href="../04_color.html#s1">第4部 第1阶段 三色比例</a> · <a href="../04_color.html#s3">第4部 第3阶段 明度</a></p></div>
+<div class="scene" id="turn"><h2>两面图工作台——角度与背面独有之物</h2><div class="box"><b>情境</b>——给出人物。请决定设计图的角度（正面宽度 0.94 以上），并勾选所有只能在背面确定的内容。</div>
+<div class="panel"><div class="ph"><b>控制板</b><small>绿色 = 给定环境 · 蓝色 = 我的决定</small></div>
+<div class="ctrl ctl-env"><label>人物 <select name="who"><option value="teacher">画师老师</option><option value="haru" selected>小春</option><option value="sia">Sia</option><option value="moa">莫雅</option><option value="doctor">博士</option></select></label></div><div class="ctrl ctl-me"><label>身体扭转角度（°） <input type="range" name="t" min="0" max="60" step="5" value="40"></label><label class="hid0"><input type="checkbox" name="h0"> <span></span></label><label class="hid1"><input type="checkbox" name="h1"> <span></span></label><label class="hid2"><input type="checkbox" name="h2"> <span></span></label><label class="hid3"><input type="checkbox" name="h3"> <span></span></label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>任务</h4><ol class="missions"><li>设计图角度控制在 20° 以内</li><li>一个人的正背面设计完成</li><li>五人都完成</li></ol></div>
+<p class="muted">回顾所学：<a href="../05_turn_pose.html#s1">第5部 第1阶段 两面图</a> · <a href="../05_turn_pose.html#s4">第5部 第4阶段 角度</a></p></div>
+</div></section>
+<section id="wrap"><div class="wrap"><h2>收尾——把四个工作台合为一体</h2>
+<div class="box"><p>脚本工坊中定下的五行成为剪影判读台的主角特征，成为三色天平的代表色，并在两面图工作台中凝固为正背面的设计。这与第6部的诊断顺序（脚本 → 剪影 → 形体 → 色彩 → 两面图与姿态）相同。</p>
+<p><b>把它接到真实绘图中</b>——① 把脚本五行译成五句英文。② 把剪影的主角特征大写写下。③ 写下三色的角色与百分比。④ 请求两面图时，写下只能在背面确定的内容。⑤ 在前面附上<a href="../09_drawing_rules.html">第9部T台的规则卡</a>，再用五行给结果打分。</p>
+<p class="hint">注意：本练习场的标准值（距离 0.35、比例 10、明度 0.2、角度 0.94）以及所有特征数值，都只是为展示原理而设的示例。</p></div>
+<div class="next"><a href="../06_failure_lab.html">← 第6部 失败案例实验室</a><a href="../08_next_version.html">第8部 下一版本 →</a></div></div></section>
+<section id="kg"><div class="wrap"><h2>知识索引——查找本页的词</h2>
+<p class="muted">汇集了本页出现的概念、方法、比喻与用途。可以搜索，并通过“查看说明”返回正文。</p><div id="kg-mount"></div></div></section>
+<section id="export"><div class="wrap"><h2>下载本体·文献包</h2>
+<p class="muted">将知识索引连同出处一起下载为文件。文献管理用BibTeX·RIS，本体编辑用Turtle，图表工具用CSV，多页合并用kg.json。</p><div id="export-mount"></div></div></section>
+<script type="application/json" id="kg-raw">{"version": "1.3", "page": "practice_index", "series": "구조 먼저 그리기 연구실 11 · 캐릭터 디자인편", "nodes": [{"id": "lab:application/practice", "type": "Application", "label": {"ko": "실전 연습장", "en": "Practice set", "zh": "实战练习场"}, "page": "practice/index.html", "anchor": "#brief", "definition": {"ko": "주문서 공방·실루엣 판독대·3색 저울·2면도 작업대", "zh": "脚本工坊·剪影判读台·三色天平·两面图工作台"}, "source": "lab:work/structure_first_drawing_11"}], "edges": []}</script>
+<script type="application/ld+json" id="kg-ld">{"@context": {"@vocab": "urn:lab:", "skos": "http://www.w3.org/2004/02/skos/core#", "schema": "https://schema.org/"}, "@graph": [{"@id": "urn:lab:application/practice", "@type": "Application", "skos:prefLabel": [{"@value": "실전 연습장", "@language": "ko"}, {"@value": "Practice set", "@language": "en"}], "skos:definition": "주문서 공방·실루엣 판독대·3색 저울·2면도 작업대", "schema:url": "https://adminmrobo.github.io/drawing_lab_11/practice/index.html#brief"}]}</script>
+<script type="application/json" id="refs-csl">[{"id": "saito_naoki_ch6", "title": "オリジナルキャラの作り方 — Chapter 6 (p.221~237): 01 キャラクターデザインの基礎知識 · 02 魅力的なキャラデザインのコツ", "author": "さいとうなおき", "year": "n.d.", "note": "캐릭터 디자인 여섯 단계(주문서·소체·실루엣·조형 정리·색·2면도), 미니 캐릭터로 시작, 3색으로 좁히기, 캐릭터다운 자세의 원리만 참고. 그림·문장·도식·구성 순서·예시 캐릭터는 옮기지 않음. 책 제목·출판사는 확인 중."}, {"id": "itu_bt709", "title": "Recommendation ITU-R BT.709 — Parameter values for the HDTV standards", "author": "ITU-R", "year": 2015, "note": "밝기 근사식의 무게(0.2126, 0.7152, 0.0722)"}, {"id": "w3c_wcag21", "title": "Web Content Accessibility Guidelines (WCAG) 2.1 — relative luminance", "author": "W3C", "year": 2018, "note": "밝기 차이로 구별되는지 보는 접근성 점검의 원리"}, {"id": "rombach_2022_ldm", "title": "High-Resolution Image Synthesis with Latent Diffusion Models", "author": "Robin Rombach et al.", "year": 2022, "note": "CVPR 2022. arXiv:2112.10752 — 글 지시로 그림을 만드는 확산 모델(부분 수정 포함)"}, {"id": "prev_10", "title": "구조 먼저 그리기 연구실 10 · 얼굴 기본편", "author": "안상선", "year": 2026, "note": "앞 편. 작화 선생님 대 주판봇의 두 관점. https://adminmrobo.github.io/drawing_lab_10/"}, {"id": "prev_09", "title": "구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편", "author": "안상선", "year": 2026, "note": "헤어를 좌표로, 배역을 거리로. https://adminmrobo.github.io/drawing_lab_09/"}, {"id": "prev_series", "title": "구조 먼저 보는 캐릭터 그리기 연구실", "author": "안상선", "year": 2026, "note": "첫 시리즈. 구조·빛·주름 기초. https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/"}]</script>
+<script type="application/json" id="page-meta">{"title": "practice_index", "series": "先看结构画画实验室11·角色设计篇", "creator": [{"name": "안상선", "role": "author", "affiliation": "(주)M-Robo"}], "date": "2026-12-05", "version": "v1.1", "license": "캐릭터·그림 무단 사용 금지", "series_ko": "구조 먼저 그리기 연구실 11 · 캐릭터 디자인편", "language": ["zh"], "translationOf": "index.html"}</script>
+<footer><div class="wrap">
+<h3>出处·参考</h3>
+<div class="tbl"><table><thead><tr><th>#</th><th>资料</th><th>用在哪里</th></tr></thead><tbody><tr><td>[1]</td><td>さいとうなおき (n.d.). オリジナルキャラの作り方 — Chapter 6 (p.221~237): 01 キャラクターデザインの基礎知識 · 02 魅力的なキャラデザインのコツ</td><td>角色设计的六个步骤（人设·身体基底·剪影·造型整理·颜色·二视图）、从迷你角色开始、将三色收窄、只参考角色化姿势的原理。不搬用图画、文字、图示、构成顺序或示例角色。书名与出版社待确认。</td></tr><tr><td>[2]</td><td>ITU-R (2015). Recommendation ITU-R BT.709 — Parameter values for the HDTV standards</td><td>亮度近似式的权重（0.2126、0.7152、0.0722）</td></tr><tr><td>[3]</td><td>W3C (2018). Web Content Accessibility Guidelines (WCAG) 2.1 — relative luminance</td><td>通过亮度差异判断能否区分的无障碍检查原理</td></tr><tr><td>[4]</td><td>Robin Rombach et al. (2022). High-Resolution Image Synthesis with Latent Diffusion Models</td><td>CVPR 2022. arXiv:2112.10752——用文字指令生成图像的扩散模型（含局部修改）</td></tr><tr><td>[5]</td><td>安尚善（2026）. 先看结构画画实验室10·脸部基础篇</td><td>前篇。画师老师与算盘宝两种视角。https://adminmrobo.github.io/drawing_lab_10/</td></tr><tr><td>[6]</td><td>安尚善（2026）. 先看结构画画实验室09·发型投射篇</td><td>用坐标画头发，用距离定角色。https://adminmrobo.github.io/drawing_lab_09/</td></tr><tr><td>[7]</td><td>安尚善（2026）. 先看结构画角色实验室</td><td>第一系列。结构·光·褶皱的基础。https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/</td></tr></tbody></table></div>
+<h3>示例值与说明用数字</h3>
+<p>各步骤时长（5·10·20·30·20·25分钟）与重做规则、人设行的分支数（8·6·4·10·12）、决定部位的算式（2 + 4 × 头身）与每处3分钟、各部位面积、剪影特征六项与0.35的标准、记忆份额（1 ÷ k）、好方案的概率0.3、评审团意见一致（9·6·5/10）、项目分数与权重、性格表、装饰范围（5~9个）、三色计划与标准10、亮度标准0.2、西娅的部位面积、翻转份额60%、间隔标准0.4、各姿势的易读性、角度标准0.94（约20°）、保留事项的权重（0.4·0.3·0.2·0.1）与标准0.8、回声细节范围（2~4个）、评审团分数、果蝇的判定，均为展示原理的示例值。实际因角色、作品、工具而异。实验中的人偶与剪影是本页用数字直接绘制的简单示意图。</p>
+<p>登场人物都是成年人。Haru·西娅·茉雅为20多岁，画师老师为30多岁后半的女性，博士为30多岁的成年男性。小Q体型仅以亚克力立牌、手办等物件表现。性格与形态的搭配只是绘画中的约定，不能凭外貌判断真实人的性格。</p>
+<p>角色名称·设定·插图未经版权所有者安尚善许可不得使用。角色图：<a href="https://github.com/adminmrobo/fruitfly-lab-expressions">fruitfly-lab-expressions</a>。</p>
+<p>撰文 安相善（M-Robo 公司 CEO） · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">作者简介</a> · 2026-12-05 · v1.1</p>
+<p><a href="../index.html">目录</a> · <a href="../01_order.html">第1部</a> · <a href="../02_silhouette.html">第2部</a> · <a href="../03_shape.html">第3部</a> · <a href="../04_color.html">第4部</a> · <a href="../05_turn_pose.html">第5部</a> · <a href="../06_failure_lab.html">第6部</a> · <a href="../practice/index.html">第7部练习场</a> · <a href="../08_next_version.html">第8部 下一版本</a> · <a href="../09_drawing_rules.html">第9部 T台</a> · <a href="https://github.com/adminmrobo/drawing_lab_11">仓库</a></p>
+</div></footer>
+<script src="../assets/panels.js"></script>
+</body></html>
