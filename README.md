@@ -587,3 +587,6 @@ Bản kế hoạch: `docs/SPEC.md` · Rà soát persona: `docs/persona_review.md
 
 Văn bản · Ahn Sangsun (Giám đốc điều hành M-Robo) · [Giới thiệu tác giả](https://adminmrobo.github.io/who_am_i/who_am_i.html)
 Tên nhân vật, thiết lập và tranh thuộc bản quyền của tác giả Ahn Sangsun, không được sử dụng khi chưa có sự cho phép.
+
+## 구조 분해 페이지
+완성 그림 6장을 구조로 분해해 겹쳐 보고, 프롬프트로 옮겨 다시 만드는 페이지: `structure.html` (`python3 build/structure_page.py`로 생성, `build.py`를 다시 돌린 뒤에는 이 파일도 다시 실행)
