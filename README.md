@@ -184,7 +184,7 @@ Character names, settings, and drawings may not be used without the permission o
 |---|---|---|
 | 1 脚本与顺序 | 01_order.html | 六个阶段的顺序 · 脚本五行 · 从小型草图开始 · 灰色体型与图层 |
 | 2 剪影 | 02_silhouette.html | 涂黑也认得出是谁 · 一处突出 · 五种方法 · 三个以上方案 |
-| 3 조형 정리 | 03_shape.html | 只看形态 · 按加权分数选择 · 性格落到形态上 · 装饰的量 |
+| 3 造型整理 | 03_shape.html | 只看形态 · 按加权分数选择 · 性格落到形态上 · 装饰的量 |
 | 4 三种颜色 | 04_color.html | 70·25·5 · 代表色作辅助 · 先看明度 · 从大面积开始 |
 | 5 两面图与姿态 | 05_turn_pose.html | 翻过来确定隐藏之处 · 抬头后的空白 · 角色式姿态 · 设计图角度 |
 | 6 失败案例实验室 | 06_failure_lab.html | 诊断顺序 + 失败8种 + 小型体型与年龄 |
@@ -256,7 +256,7 @@ python3 build/make_gpt_jobs.py    # GPT 이미지 작업 꾸러미
 
 <a id="ja"></a>
 
-# Draw the structure first — Lab 11 · Character design — from request sheet to two-view
+# 構造から描く 研究室11 · キャラクターデザイン編 — 依頼文から二面図まで
 
 研究室の秋祭りで5人がファンタジーの職業コスチュームを着ます。同じデザインの課題を**作画先生**（目と手）と**アバボット**（数字と表）がそれぞれ違うやり方で解き、**ショウジョウバエ**が各段階を実験結果で判定します。判定結果は先生7・アバボット7・合作6です。8部では学んだ原理を**AIに渡す描画規則書**にまとめ、最後の9部では完成した5着を**次のバージョン（Then → Now）**で仕上げ直します。
 
@@ -268,7 +268,7 @@ python3 build/make_gpt_jobs.py    # GPT 이미지 작업 꾸러미
 |---|---|---|
 | 1 注文書と順序 | 01_order.html | 6段階の順序 · 注文書5行 · ミニ案から · 灰色の体型とレイヤー |
 | 2 シルエット | 02_silhouette.html | 黒く塗っても誰か · 目立つ所一つ · 5つの方法 · 3案以上 |
-| 3 조형 정리 | 03_shape.html | 形だけ見る · 加重点数で選ぶ · 性格を形に · 飾りの量 |
+| 3 Shape cleanup | 03_shape.html | 形だけ見る · 加重点数で選ぶ · 性格を形に · 飾りの量 |
 | 4 色3つ | 04_color.html | 70・25・5 · 代表色は補助に · 明るさを先に · 広い所から |
 | 5 2面図と姿勢 | 05_turn_pose.html | 裏返して隠れた所を決める · 頭身を上げると空いた所 · キャラクターらしい姿勢 · デザイン絵の角度 |
 | 6 失敗事例の実験室 | 06_failure_lab.html | 診断の順序 + 失敗8種 + ミニキャラの体型と年齢 |
@@ -352,7 +352,7 @@ Tadqiqot laboratoriyasi kuzgi festivalida besh kishi fantaziya kasblari kostyuml
 |---|---|---|
 | 1 Buyurtma varaqasi va tartib | 01_order.html | Olti bosqich tartibi · buyurtma varaqasining besh qatori · kichik eskizdan boshlash · kulrang tana va qatlamlar |
 | 2 Siluet | 02_silhouette.html | Qora boʻlsa ham kim ekanini tanish · bitta ajralib turadigan joy · besh usul · kamida uchta variant |
-| 3 조형 정리 | 03_shape.html | Faqat shaklni koʻrish · ogʻirlikli ball bilan tanlash · xarakterni shaklga aylantirish · bezak miqdori |
+| 3 Shakl tartibi | 03_shape.html | Faqat shaklni koʻrish · ogʻirlikli ball bilan tanlash · xarakterni shaklga aylantirish · bezak miqdori |
 | 4 Uch rang | 04_color.html | 70·25·5 · asosiy rang yordamchi sifatida · avval yorqinlik · keng joydan boshlash |
 | 5 Ikki tomonlama koʻrinish va poza | 05_turn_pose.html | Aylantirib yashiringan joyni belgilash · balandlik oshsa boʻsh joy · personajga xos poza · dizayn rasmining burchagi |
 | 6 Xatolar laboratoriyasi | 06_failure_lab.html | Tashxis tartibi + 8 ta xato + kichik tana va yosh |
@@ -436,7 +436,7 @@ Personajlarning nomlari, sozlamalari va rasmlari huquq egasi Ahn Sangsunning rux
 |---|---|---|
 | 1 Заказ и порядок | 01_order.html | Шесть этапов по порядку · пять строк заказа · от мини-эскиза · серое тело и слои |
 | 2 Силуэт | 02_silhouette.html | Узнаваемость в чёрном · одна выделяющаяся деталь · пять способов · три варианта и больше |
-| 3 조형 정리 | 03_shape.html | Смотреть форму · выбирать по взвешенным баллам · характер через форму · количество украшений |
+| 3 Структурное оформление | 03_shape.html | Смотреть форму · выбирать по взвешенным баллам · характер через форму · количество украшений |
 | 4 Три цвета | 04_color.html | 70·25·5 · акцентный цвет — вспомогательным · сначала яркость · сначала большие области |
 | 5 Вид с двух сторон и поза | 05_turn_pose.html | Перевернуть и найти скрытое · пустые места при росте · поза в духе персонажа · угол дизайн-рисунка |
 | 6 Лаборатория ошибок | 06_failure_lab.html | Порядок диагностики + восемь ошибок + детское телосложение и возраст |
@@ -520,7 +520,7 @@ Vào lễ hội mùa thu của phòng nghiên cứu, năm người sẽ mặc tr
 |---|---|---|
 | 1 Phiếu yêu cầu và trình tự | 01_order.html | Sáu bước theo thứ tự · năm dòng phiếu yêu cầu · từ bản phác chibi · thân xám và lớp phủ |
 | 2 Hình bóng | 02_silhouette.html | Tô đen vẫn nhận ra · một điểm nổi bật · năm cách · từ ba phương án trở lên |
-| 3 조형 정리 | 03_shape.html | Chỉ nhìn hình dáng · chọn bằng điểm có trọng số · đưa tính cách vào hình dạng · lượng trang trí |
+| 3 Tổng hợp hình dáng | 03_shape.html | Chỉ nhìn hình dáng · chọn bằng điểm có trọng số · đưa tính cách vào hình dạng · lượng trang trí |
 | 4 Ba màu | 04_color.html | 70·25·5 · màu đại diện làm màu phụ · độ sáng trước · bắt đầu từ diện tích lớn |
 | 5 Hình hai mặt và dáng đứng | 05_turn_pose.html | Lật mặt và chọn chỗ giấu · chỗ trống khi tăng chiều cao · dáng đặc trưng · góc của bản vẽ thiết kế |
 | 6 Phòng thí nghiệm lỗi | 06_failure_lab.html | Trình tự chẩn đoán + 8 lỗi + thể hình và tuổi của chibi |
