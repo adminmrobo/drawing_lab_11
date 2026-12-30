@@ -67,6 +67,8 @@
 - 9부는 회원님이 보내 준 참고 그림(Then → Now 비교 등)에서 원리만 가져왔고, 참고 그림의 인물·의상·디자인은 쓰지 않았으며 그림 요청에 첨부하지도 않습니다.
 - 받은 그림은 `python3 build/import_images.py <out 폴더>`로 WebP로 바꿔 넣습니다. 그림이 없으면 '그림 준비 중' 자리로 두며, 실험은 그림 없이도 모두 동작합니다.
 
+- 인형으로 직접 돌려 보기: 2·3·5·8부 끝에 그 부의 자세나 표정을 한 일곱 인형을 두고 [캐릭터 엔진](https://adminmrobo.github.io/drawing_lab_engine_part01/)의 같은 장면으로 연결합니다(한국어판). 자료 `build/dolls.json`, 그림 `assets/dolls/`, 넣는 코드 `build/add_dolls.py`
+
 ## 빌드와 점검
 
 ```
