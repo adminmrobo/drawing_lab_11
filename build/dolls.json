@@ -52,7 +52,33 @@
     "w": 270,
     "h": 360
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "Seven characters in solid black. Hairstyle, hat and hem of the skirt tell them apart.",
+    "Change the full outfit in the Clothes panel and look at the outline again. Check whether you can still recognize the character."
+   ],
+   "zh": [
+    "涂黑的七个人。凭发型、帽子、裙摆线条区分是谁。",
+    "在服装面板换一整套，再看轮廓，确认换了衣服是否仍能认出。"
+   ],
+   "ja": [
+    "黒く塗った七人です。髪型・帽子・スカートの裾の線で誰か見分けられます。",
+    "服の操作パネルで一式を変え、もう一度輪郭を見てください。服が変わっても見分けられるか確かめます。"
+   ],
+   "uz": [
+    "Qoraga boʻyalgan yetti personaj. Soch, shapka va yubka etagidan kimligi ajraladi.",
+    "Kiyim panelida toʻliq kiyimni almashtirib, konturga yana qarang. Kiyim oʻzgarsa ham tanib boʻladimi, tekshiring."
+   ],
+   "ru": [
+    "Семь персонажей в сплошном чёрном. Их различают причёска, шляпа и край юбки.",
+    "Смените весь наряд на панели одежды и снова посмотрите на контур. Узнаётся ли персонаж в другой одежде?"
+   ],
+   "vi": [
+    "Bảy nhân vật tô đen. Nhìn kiểu tóc, mũ và gấu váy để phân biệt là ai.",
+    "Đổi cả bộ trong bảng trang phục rồi xem lại đường viền. Kiểm tra xem đổi áo rồi có còn nhận ra không."
+   ]
+  }
  },
  "03_shape.html": {
   "see": "옷과 색을 빼고 몸의 덩어리만 남긴 모습입니다.",
@@ -107,7 +133,33 @@
     "w": 270,
     "h": 360
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "Clothes and color removed, leaving only the blocks of the body.",
+    "Switch between \"Clothes\" and \"Structure\" and see how much color hides the form."
+   ],
+   "zh": [
+    "去掉衣服和颜色，只留下身体的体块。",
+    "在“服装”和“结构”之间切换，看颜色遮住了多少形体。"
+   ],
+   "ja": [
+    "服と色を除き、体のかたまりだけを残した姿です。",
+    "表示を「服」と「構造」で交互に変え、色が形をどれだけ隠すか見てください。"
+   ],
+   "uz": [
+    "Kiyim va rang olib tashlanib, faqat tana boʻlaklari qolgan.",
+    "Koʻrinishni «Kiyim» va «Tuzilish» orasida almashtirib, rang shaklni qancha yashirishini koʻring."
+   ],
+   "ru": [
+    "Без одежды и цвета: остались только крупные части тела.",
+    "Переключайте «Одежда» и «Строение» и посмотрите, насколько цвет скрывает форму."
+   ],
+   "vi": [
+    "Bỏ trang phục và màu, chỉ còn các khối của cơ thể.",
+    "Chuyển qua lại \"Trang phục\" và \"Cấu trúc\", xem màu sắc che hình khối bao nhiêu."
+   ]
+  }
  },
  "05_turn_pose.html": {
   "see": "정확히 뒤에서 본 모습입니다. 리본이나 앞치마 매듭처럼 뒤에만 있는 것이 드러납니다.",
@@ -162,7 +214,33 @@
     "w": 270,
     "h": 360
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "Seen exactly from behind. Things found only at the back, such as a ribbon or apron knot, appear.",
+    "Press \"Front, side, back\" to compare the three directions on one screen."
+   ],
+   "zh": [
+    "正背面的样子。丝带、围裙结等只在背后的东西显现出来。",
+    "点击“前·侧·后”，在一个画面里比较三个方向。"
+   ],
+   "ja": [
+    "真後ろから見た姿です。リボンやエプロンの結び目のように、後ろにだけあるものが分かります。",
+    "「前・横・後ろ」を押し、三方向を一つの画面に並べて比べてください。"
+   ],
+   "uz": [
+    "Aniq orqadan koʻrinish. Lenta yoki fartuk tuguni kabi faqat orqada boʻlgan narsalar koʻrinadi.",
+    "«Old, yon, orqa»ni bosib, uch tomonni bitta ekranda solishtiring."
+   ],
+   "ru": [
+    "Вид точно сзади. Видно то, что есть только на спине: бант, узел фартука.",
+    "Нажмите «Спереди, сбоку, сзади» и сравните три стороны на одном экране."
+   ],
+   "vi": [
+    "Nhìn đúng từ phía sau. Những thứ chỉ có ở lưng như nơ hay nút buộc tạp dề hiện ra.",
+    "Bấm \"Trước, bên, sau\" để so sánh ba hướng trên một màn hình."
+   ]
+  }
  },
  "08_next_version.html": {
   "see": "몸은 정면에 두고 팔짱만 낀 자세입니다. 팔의 모양으로 성격이 드러납니다.",
@@ -217,6 +295,32 @@
     "w": 270,
     "h": 360
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "The body faces front and only the arms are crossed. The shape of the arms shows personality.",
+    "Change the pose to \"Waving\" and see how the same design shows a different personality."
+   ],
+   "zh": [
+    "身体朝正面，只是抱着双臂。从手臂的姿态能看出性格。",
+    "把姿势换成“挥手”，看同一设计的性格有何不同。"
+   ],
+   "ja": [
+    "体は正面のまま、腕だけを組んだポーズです。腕の形から性格が見えます。",
+    "ポーズを「手を振る」に変えて、同じデザインの性格がどう違って見えるか見てください。"
+   ],
+   "uz": [
+    "Tana old tomonda, faqat qoʻllar qovushtirilgan. Qoʻl holatidan feʼl-atvor seziladi.",
+    "Pozani «Qoʻl silkish»ga oʻzgartirib, oʻsha dizaynning feʼli qanday boshqacha koʻrinishini kuzating."
+   ],
+   "ru": [
+    "Тело прямо, скрещены только руки. По положению рук виден характер.",
+    "Смените позу на «Машет рукой» и посмотрите, как у того же дизайна меняется характер."
+   ],
+   "vi": [
+    "Thân hướng thẳng, chỉ khoanh tay. Dáng tay cho thấy tính cách.",
+    "Đổi tư thế sang \"Vẫy tay\" và xem cùng một thiết kế mà tính cách trông khác thế nào."
+   ]
+  }
  }
 }
