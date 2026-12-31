@@ -6,7 +6,7 @@
   "baseline": [
     {
       "id": "adult",
-      "rule": "All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is a woman in her late thirties, the Professor is an adult man. Draw people about seven heads tall with adult proportions.",
+      "rule": "All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is a woman in her late twenties, the Professor is an adult man. Draw people about seven heads tall with adult proportions.",
       "ko": "모든 인물은 성인. 사람은 약 7두신, 성인 비율"
     },
     {
@@ -38,7 +38,7 @@
   "characters": {
     "teacher": {
       "name": "Drawing Teacher",
-      "marks": "woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses",
+      "marks": "woman in her late twenties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses",
       "ko": "짙은 남색 단발, 왼쪽 귀(보는 쪽에서 오른쪽)에 꽂은 노란 연필, 안경 없음"
     },
     "haru": {

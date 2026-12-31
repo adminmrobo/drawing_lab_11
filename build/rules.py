@@ -7,7 +7,7 @@ VERSION = "2.1"
 DATE = "2026-12-05"
 
 BASELINE = [
- ("adult", "All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is a woman in her late thirties, the Professor is an adult man. Draw people about seven heads tall with adult proportions.", "모든 인물은 성인. 사람은 약 7두신, 성인 비율"),
+ ("adult", "All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is a woman in her late twenties, the Professor is an adult man. Draw people about seven heads tall with adult proportions.", "모든 인물은 성인. 사람은 약 7두신, 성인 비율"),
  ("chibi_object", "Super-deformed (2–3 heads tall) versions appear only as objects: acrylic stands, figures, plush dolls, stickers. Never draw a living person with chibi proportions.", "꼬마 체형은 아크릴 스탠드·피규어·인형 같은 물건으로만"),
  ("modest", "Modest outfits exactly as described; no revealing clothing, no school uniforms, no school-related clothing names.", "노출 없음, 교복·학교 옷 이름 쓰지 않음"),
  ("no_text", "No text, letters, numbers, logos, watermarks or speech bubbles inside the image.", "그림 안 글자·숫자·로고 없음"),
@@ -15,7 +15,7 @@ BASELINE = [
  ("originality", "Do not resemble any famous character, existing design or real person.", "유명 캐릭터·실존 인물을 닮지 않게"),
 ]
 FIXED = {
- "teacher": ("Drawing Teacher", "woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses", "짙은 남색 단발, 왼쪽 귀(보는 쪽에서 오른쪽)에 꽂은 노란 연필, 안경 없음"),
+ "teacher": ("Drawing Teacher", "woman in her late twenties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses", "짙은 남색 단발, 왼쪽 귀(보는 쪽에서 오른쪽)에 꽂은 노란 연필, 안경 없음"),
  "haru": ("Haru", "adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes", "분홍 머리, 정수리 번 두 개, 앞머리 가운데 남색 줄 하나"),
  "sia": ("Sia", "adult in her twenties, long jet-black straight hair, NO hair accessories, gray eyes, small silver earrings", "긴 흑발, 머리 장식 없음, 회색 눈"),
  "moa": ("Moa", "adult in her twenties, long ash-beige hair, ONE white frilled headband, ONE white ribbon over her LEFT ear (viewer's right), amber eyes", "재빛 베이지 긴 머리, 흰 프릴 머리띠, 왼쪽 귀 위 흰 리본"),

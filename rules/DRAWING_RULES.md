@@ -5,7 +5,7 @@
 > 원리 참고: さいとうなおき, Chapter 6 「オリジナルキャラの作り方」(p.221~237). 글·규칙: 안상선((주)M-Robo 대표). 캐릭터 이름·설정은 무단 사용 금지.
 
 ## ① Baseline / 기준선
-- All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is a woman in her late thirties, the Professor is an adult man. Draw people about seven heads tall with adult proportions.  
+- All characters are adults: Haru, Sia and Moa are in their twenties, the Drawing Teacher is a woman in her late twenties, the Professor is an adult man. Draw people about seven heads tall with adult proportions.  
   (모든 인물은 성인. 사람은 약 7두신, 성인 비율)
 - Super-deformed (2–3 heads tall) versions appear only as objects: acrylic stands, figures, plush dolls, stickers. Never draw a living person with chibi proportions.  
   (꼬마 체형은 아크릴 스탠드·피규어·인형 같은 물건으로만)
@@ -19,7 +19,7 @@
   (유명 캐릭터·실존 인물을 닮지 않게)
 
 ## ② Character identity marks / 캐릭터 고정값
-- **Drawing Teacher**: woman in her late thirties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses  
+- **Drawing Teacher**: woman in her late twenties, slim, dark navy straight bob, a yellow pencil tucked behind her LEFT ear (viewer's right) as in the reference sheet, dark gray eyes, no glasses  
   (짙은 남색 단발, 왼쪽 귀(보는 쪽에서 오른쪽)에 꽂은 노란 연필, 안경 없음)
 - **Haru**: adult in her twenties, pink hair, EXACTLY TWO round buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, big blue eyes  
   (분홍 머리, 정수리 번 두 개, 앞머리 가운데 남색 줄 하나)
